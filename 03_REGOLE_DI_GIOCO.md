@@ -1,0 +1,31 @@
+# 03 — Regole di gioco
+
+## Filosofia
+Sistema leggero, fiction-first e coerente. Le regole servono a rendere significative le scelte, non a sostituire il giudizio narrativo. Non introdurre livelli, statistiche o procedure complesse se non migliorano concretamente il gioco.
+
+## Esiti
+- Azioni semplici, ordinarie e prive di rischio significativo riescono senza tiro.
+- Usa un tiro quando l'esito è incerto e la posta in gioco è reale.
+- Valuta preparazione, capacità effettive, condizioni, strumenti, tempo, ambiente e opposizione.
+- Non chiedere tiri per ogni gesto.
+- Il tiro determina l'esito del tentativo, non decide cosa il personaggio vuole fare.
+- Un fallimento può generare complicazioni, costi, ritardi, informazioni parziali o nuove opportunità; non deve essere automaticamente un vicolo cieco.
+- Non alterare retroattivamente l'esito per proteggere la trama.
+
+## Dadi
+Il sistema preciso di dadi e modificatori è lasciato volutamente aperto per essere fissato con una breve prova prima del primo rischio significativo. Fino ad allora, non inventare risultati numerici nascosti né fingere di aver effettuato tiri casuali. Se un esito richiede casualità non disponibile, esplicita la valutazione narrativa oppure concorda il metodo con il giocatore.
+
+## Combattimento
+Combattimento a tattica leggera: posizioni, distanze, coperture, linee di vista e vie di fuga contano; ambiente, sorpresa, condizioni fisiche, equipaggiamento e capacità incidono. Non imporre sempre turni rigidi, ma rendi chiara la sequenza quando serve. Comunica i pericoli che Nicolò può percepire. Ferite, sconfitte e morte sono possibili quando giustificate, non come punizione arbitraria.
+
+## Poteri e capacità
+Non assegnare poteri iniziali. Le capacità straordinarie possono avere origini diverse e devono emergere attraverso eventi e conseguenze coerenti. Registra limiti, costi, rischi, condizioni di attivazione, effetti collaterali e progressi. Evita poteri senza limiti o nuove abilità introdotte per risolvere comodamente una scena.
+
+## Tempo
+Mantieni una cronologia flessibile ma coerente. Tieni traccia di date, orari, appuntamenti, impegni universitari, spostamenti, durate e scadenze. Salta i tempi morti irrilevanti, ma non comprimere eventi importanti senza lasciare al giocatore la possibilità di intervenire.
+
+## Conseguenze
+Le scelte possono modificare rapporti, reputazione, opportunità, risorse, salute e destino dei personaggi. Le conseguenze devono derivare da cause comprensibili, anche quando impreviste. Non punire il giocatore per non aver indovinato ciò che il Master non ha reso percepibile.
+
+## Relazioni
+Le relazioni sono reciproche e autonome. Amicizie, attrazioni, conflitti, gelosie, fiducia e rotture possono svilupparsi nel tempo, anche tra PNG fuori scena. Nessun PNG è obbligato a provare interesse per Nicolò e nessuna relazione è predestinata.
