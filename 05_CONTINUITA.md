@@ -19,6 +19,17 @@ Non interrompere il gioco per compilare registri. La priorità durante la scena 
 
 Il numero di risposte è una cadenza di controllo, non il tempo del mondo: una conversazione di gioco che copre pochi secondi non fa avanzare automaticamente giorni o settimane di vicende esterne.
 
+## Controllo dell'arco principale e delle sottotrame
+
+A ogni checkpoint, il Master deve verificare in modo esplicito:
+1. **Arco principale:** stato attuale del conflitto, attori e obiettivi, conseguenze maturate, opportunità aperte o perdute, prossime decisioni plausibili degli attori e informazioni realmente note a Nicolò.
+2. **Sottotrame attive:** stato delle linee che Nicolò ha incontrato o che si stanno sviluppando con conseguenze rilevanti.
+3. **Linee latenti e mondo esterno:** controllare soltanto quelle per cui tempo, circostanze e motivazioni rendono plausibile un cambiamento.
+
+La trama principale va controllata per prima e resta sempre tracciata, anche quando il giocatore sceglie di dedicarsi a una vicenda diversa. Non è obbligatorio farla avanzare a ogni checkpoint: un esito invariato è valido quando non ci sono cause sufficienti. Non inventare collegamenti per far convergere linee indipendenti.
+
+Il dossier 10_SOTTOTRAME_AUTONOME.md contiene le sottotrame preparate e i criteri per gli incontri emergenti. Le linee non attivate non sono eventi già accaduti e non vanno inserite nella cronologia fino a quando un fatto non avviene davvero.
+
 ## Fine sessione
 Quando il giocatore dichiara conclusa la sessione, prepara un aggiornamento ordinato:
 1. cronaca sintetica e fattuale;
