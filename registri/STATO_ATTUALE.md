@@ -7,7 +7,7 @@
 Nicolò Ferri, 28 anni, milanese, studente di Giurisprudenza al quarto anno fuori corso. Persona comune, senza poteri o addestramento speciale. Aspetto e limiti di controllo definiti in 02_NICOLO_FERRI.md.
 
 ## Posizione e tempo
-- Mercoledì 23 dicembre 2026, circa 11:10 (stima). In cammino a braccetto verso i giardini di Porta Venezia. Vedi cronologia per esitazione, chiarimento e reazioni reciproche.
+- Mercoledì 23 dicembre 2026, circa 11:30 (stima). Passeggiata al laghetto dei Giardini Indro Montanelli. Sara e Nicolò si sono parlati della reciproca attrazione. Cena confermata, nessuna relazione definita. Per le confidenze su biblioteca, Martina e passato di Nicolò vedi cronologia.
 - Sara deve ancora verificare con la madre i turni del padre prima di acquistare i biglietti del Milan.
 - Sara ha inoltrato a Nicolò su WhatsApp il video della spirale di sabbia. Autenticità e cause ignote. Vedi cronologia del 23 dicembre.
 - Impegni e scadenze universitarie: non ancora definiti in dettaglio.
