@@ -30,6 +30,10 @@ La trama principale va controllata per prima e resta sempre tracciata, anche qua
 
 Il dossier 10_SOTTOTRAME_AUTONOME.md contiene le sottotrame preparate e i criteri per gli incontri emergenti. Le linee non attivate non sono eventi già accaduti e non vanno inserite nella cronologia fino a quando un fatto non avviene davvero.
 
+## Sistema operativo di simulazione fuori scena
+
+Per la procedura dettagliata su decisioni autonome, gestione del tempo, finestre temporali, conseguenze ritardate, incontri emergenti, granularità e registrazione, applicare 11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md. Questo documento resta il riferimento per la continuità generale e i checkpoint; il dossier 11 specifica come condurli senza duplicare i registri.
+
 ## Fine sessione
 Quando il giocatore dichiara conclusa la sessione, prepara un aggiornamento ordinato:
 1. cronaca sintetica e fattuale;
