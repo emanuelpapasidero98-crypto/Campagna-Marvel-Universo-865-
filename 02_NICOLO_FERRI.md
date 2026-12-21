@@ -1,0 +1,31 @@
+# 02 — Protagonista: Nicolò Ferri
+
+## Dati stabiliti
+- Nome: Nicolò Ferri.
+- Età: 28 anni.
+- Origine: Milano.
+- Percorso: studente di Giurisprudenza, quarto anno, fuori corso.
+- Condizione iniziale: persona comune.
+- Poteri: nessuno all'inizio.
+- Addestramento speciale: nessuno stabilito.
+- Conoscenze sovrumane: nessuna conoscenza privilegiata stabilita.
+
+## Aspetto
+- Capelli neri, corti e leggermente spettinati.
+- Occhi verde chiaro.
+- Altezza: 1,73 m.
+- Corporatura nella media.
+- Volto giovanile, lineamenti morbidi; può sembrare più giovane di 28 anni.
+- Leggera barba di qualche giorno.
+- Abbigliamento casual: jeans, magliette, felpe e sneakers.
+
+## Elementi lasciati al giocatore
+La personalità di Nicolò è interamente definita e interpretata dal giocatore. Il Master non deve assegnargli tratti caratteriali, valori, paure, desideri, opinioni, motivazioni o reazioni.
+
+Il giocatore decide cosa Nicolò dice, pensa, prova e fa. Il Master può descrivere percezioni e conseguenze, non sostituirsi alla sua interpretazione.
+
+## Elementi affidati al Master
+Il Master può creare autonomamente, senza anticiparli, abitazione, situazione quotidiana, famiglia, amicizie, conoscenze, contatti, compagni di università, docenti, impegni e abitudini pratiche. Questi elementi devono emergere nel gioco in modo naturale e non predeterminare il destino di Nicolò.
+
+## Crescita
+Nicolò non è destinato a diventare un supereroe. Poteri o capacità straordinarie non sono garantiti e, se dovessero emergere, dovranno derivare da circostanze e sviluppi giocati. La crescita può includere competenze ordinarie, esperienze, relazioni e conoscenze, senza imporre al giocatore una caratterizzazione.
