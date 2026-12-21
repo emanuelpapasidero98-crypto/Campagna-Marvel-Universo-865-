@@ -7,7 +7,7 @@
 Nicolò Ferri, 28 anni, milanese, studente di Giurisprudenza al quarto anno fuori corso. Persona comune, senza poteri o addestramento speciale. Aspetto e limiti di controllo definiti in 02_NICOLO_FERRI.md.
 
 ## Posizione e tempo
-- Mercoledì 23 dicembre 2026, poco dopo le 11:32. Passeggiata al laghetto dei Giardini Indro Montanelli. Sara e Nicolò si sono parlati della reciproca attrazione. Cena confermata, nessuna relazione definita. Per le confidenze su biblioteca, Martina e passato di Nicolò vedi cronologia.
+- Mercoledì 23 dicembre 2026, circa 11:48. Abbraccio di saluto davanti alla metropolitana di Palestro. Sara deve prendere la M1 entro le 12:15 circa. Sara e Nicolò si sono parlati della reciproca attrazione. Cena confermata, nessuna relazione definita. Per le confidenze su biblioteca, Martina e passato di Nicolò vedi cronologia.
 - Sara deve ancora verificare con la madre i turni del padre prima di acquistare i biglietti del Milan.
 - Sara ha inoltrato a Nicolò su WhatsApp il video della spirale di sabbia. Autenticità e cause ignote. Vedi cronologia del 23 dicembre.
 - Impegni e scadenze universitarie: non ancora definiti in dettaglio.
@@ -29,7 +29,7 @@ Il messaggio ricevuto da Nicolò alla fine della prima sessione proveniva da Luc
 - **Nicolò ↔ Luca / Giulia:** conoscenti del gruppo universitario; interazioni finora limitate alla chat collettiva.
 
 ## Impegni e appuntamenti
-- **Domenica 27 dicembre 2026, sera:** cena proposta da Nicolò e accettata da Sara. Luogo e ora da definire. Sara vorrebbe offrire, Nicolò ha risposto «vediamo chi offrirà».
+- **Domenica 27 dicembre 2026, sera:** cena proposta da Nicolò e accettata da Sara. Accettata la proposta di Sara di andare al ristorante sui Navigli. Le 20:30 proposte da lei attendono conferma. Sara intende mandare l'indirizzo e chiamare nel pomeriggio per prenotare. Sara vorrebbe offrire, Nicolò ha risposto «vediamo chi offrirà».
 - **Mercoledì 23 dicembre 2026, ore 10:30:** appuntamento al bar Sprizzami concluso; Nicolò ha pagato 10,80 euro. Sara ha proposto una passeggiata e Nicolò ha accettato. Lei deve acquistare un regalo per il padre e ha detto che offrirà lei la prossima volta.
 - Martina ha chiesto a Nicolò di raccontarle com'è andato l'incontro con Sara.
 
