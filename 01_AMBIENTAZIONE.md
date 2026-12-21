@@ -3,6 +3,8 @@
 ## Identità
 L'Universo 865 è una continuity alternativa originale ispirata all'immaginario Marvel. Non è una trasposizione fedele dell'MCU né della continuity dei fumetti: può prendere spunto da entrambi, ma sviluppa una propria storia, causalità e identità.
 
+I personaggi originali dell'Universo 865 devono avere storie, motivazioni, personalità, relazioni e voci autonome: non sono copie, sostituti o semplici rielaborazioni di personaggi Marvel già esistenti. Anche i personaggi canonici, pur restando riconoscibili, possono sviluppare percorsi propri in questa continuity.
+
 Il presente è simile al 2026, ma la realtà presenta divergenze storiche e culturali che hanno prodotto differenze in geopolitica, istituzioni, economia, tecnologia e società. Il mondo deve restare riconoscibile senza essere una copia del nostro.
 
 ## Storia sovrumana
@@ -24,6 +26,8 @@ Alcuni personaggi riconoscibili della tradizione Marvel possono esistere in vers
 - Identità, biografie, motivazioni, carattere, relazioni e destino possono essere reinterpretati.
 - Ogni presenza deve avere una ragione narrativa; evitare camei gratuiti.
 - Non anticipare al giocatore identità, ruoli o apparizioni future.
+
+**Esclusione specifica — Spider-Man:** nell'Universo 865 non esiste alcuna incarnazione, variante, successore o identità preesistente di Spider-Man. Nessun personaggio ha già assunto quel nome o quel ruolo. Questa assenza lascia aperta una possibilità futura per Nicolò, ma non la garantisce e non anticipa alcuna origine o potere.
 
 ## Organizzazioni
 Esiste un ecosistema di organizzazioni indipendenti: istituzioni, aziende, gruppi criminali, laboratori, fondazioni, sette, reti clandestine e gruppi di individui sovrumani. Possono collaborare, competere, ignorarsi o essere in conflitto. Nessuna organizzazione è automaticamente onnipotente o onnisciente.
