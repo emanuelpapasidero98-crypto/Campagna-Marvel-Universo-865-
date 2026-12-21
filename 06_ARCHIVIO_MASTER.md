@@ -117,19 +117,82 @@ Evitare organizzazioni onnipotenti che controllino ogni evento o conoscano ogni 
 
 ## 6. PNG e personaggi Marvel
 
-Le schede complete dei PNG incontrati dal protagonista restano nel documento condiviso `04_NPG_E_DIALOGHI.md`. Qui registrare soprattutto informazioni riservate o sviluppi fuori scena, se e quando vengono definiti.
+Le schede complete dei PNG incontrati dal protagonista restano nel documento condiviso `04_NPG_E_DIALOGHI.md`. Qui si conserva la preparazione del cast, le informazioni riservate e gli sviluppi fuori scena. I registri condivisi continuano a includere soltanto personaggi effettivamente introdotti nel gioco.
 
-Per ogni personaggio importante tenere traccia di:
-- Obiettivi personali e priorità.
-- Psicologia, contraddizioni e abitudini.
-- Relazioni e conflitti.
-- Risorse, capacità e limiti.
-- Conoscenze effettive e fonti.
-- Decisioni prese fuori scena.
-- Evoluzione nel tempo.
-- Segreti e condizioni plausibili della loro scoperta.
+### 6.1 Regole del roster
 
-I personaggi Marvel canonici possono essere reinterpretati liberamente, ma ogni presenza deve avere una ragione narrativa e una collocazione coerente nell'Universo 865.
+- Il nucleo iniziale comprende **dieci personaggi Marvel preesistenti**, scelti per coprire registri narrativi differenti: urbano, mistico, geopolitico, mutante, marziale, soprannaturale e criminale.
+- La base di riferimento resta Earth-616, secondo il protocollo di `07_FONTI_E_RIFERIMENTI_MARVEL.md`. Le biografie e gli eventi dei fumetti non vengono importati automaticamente: ogni personaggio ha una propria collocazione nell'Universo 865.
+- La presenza di un personaggio nel roster non significa che sia famoso, conosciuto da Nicolò, attivo a Milano o collegato agli altri. La notorietà varia dal riconoscimento pubblico alle voci locali e alle conoscenze limitate a determinati ambienti.
+- Non tutti fanno parte di una squadra. Non presumere alleanze, rivalità, amicizie o rapporti già stabiliti soltanto perché esistono nei fumetti.
+- Non introdurre altri personaggi Marvel in modo automatico per completare un gruppo o un cameo. Il roster potrà ampliarsi in seguito, quando ci sarà una ragione concreta.
+- I personaggi originali devono essere autonomi e non imitare personalità, biografie, poteri o dinamiche di personaggi Marvel canonici.
+
+**Esclusione vincolante:** nell'Universo 865 non esiste alcuna incarnazione, variante, successore o identità preesistente di Spider-Man. Nessuno ha già assunto quel nome o quel ruolo. La possibilità che Nicolò possa diventare il primo Spider-Man resta aperta, ma non è garantita e non costituisce una trama obbligatoria. Non sono stati stabiliti in anticipo origine, poteri o condizioni di una sua eventuale trasformazione.
+
+### 6.2 Nucleo Marvel iniziale — dieci personaggi
+
+| Personaggio | Asse narrativo nell'Universo 865 | Esposizione e collocazione |
+|---|---|---|
+| **Daredevil — Matt Murdock** | Giustizia urbana, confine fra legge e vigilanza, responsabilità personale. | Attività circoscritta a un contesto urbano statunitense; la sua esistenza è nota soprattutto attraverso testimonianze e ambienti specifici. |
+| **Doctor Strange — Stephen Strange** | Arti mistiche, minacce non ordinarie, responsabilità verso ciò che la maggior parte delle persone ignora. | Conoscenza limitata a cerchie informate; non è una celebrità pubblica nel senso comune. |
+| **Black Panther — T'Challa** | Sovranità, protezione del Wakanda, diplomazia e responsabilità internazionale. | Figura pubblica di portata internazionale, ma non per questo accessibile o onnipresente. |
+| **Storm — Ororo Munroe** | Identità mutante, leadership, protezione delle comunità e responsabilità su scala ampia. | Riconoscibile in ambienti pubblici e mutanti; la sua vita non si riduce al ruolo di combattente. |
+| **Shang-Chi** | Maestria marziale, disciplina, eredità familiare e scelta di cosa fare del proprio talento. | Attività transnazionale; notorietà concentrata in ambienti specializzati. |
+| **Moon Knight — Marc Spector** | Vigilanza notturna, dimensione religiosa e soprannaturale, identità personale complessa. | Reputazione frammentaria e contraddittoria, soprattutto urbana. Rappresentare con attenzione la sua esperienza dissociativa, senza equipararla automaticamente a violenza o malvagità e senza confonderla con gli eventuali elementi soprannaturali. |
+| **Elsa Bloodstone** | Caccia a creature e fenomeni soprannaturali, eredità familiare, pragmatismo. | Conosciuta soprattutto da specialisti, collezionisti e ambienti che hanno incontrato il soprannaturale. |
+| **Magneto** | Sopravvivenza e autodeterminazione mutante, potere politico, conflitto ideologico. | Figura controversa e riconoscibile in determinati contesti pubblici. Non ridurlo a un antagonista privo di ragioni o a un alleato automatico. |
+| **Kingpin — Wilson Fisk** | Potere criminale, influenza economica e politica, controllo delle reti e delle reputazioni. | Immagine pubblica distinta dalle attività sotterranee; le sue risorse sono ampie ma circoscritte e vulnerabili. |
+| **Taskmaster — Tony Masters** | Mercenariato, addestramento, imitazione tecnica dei movimenti, opportunismo professionale. | Nome noto in ambienti criminali e operativi; lavora per incarico e non è fedele per principio a una singola fazione. |
+
+Queste collocazioni sono punti di partenza del Master, non informazioni già note a Nicolò. Le relazioni fra i dieci restano da stabilire soltanto quando una causa concreta le rende necessarie.
+
+### 6.3 Personaggi originali dell'Universo 865
+
+I seguenti personaggi sono stati creati per dare al mondo una prima presenza originale. Non costituiscono una squadra, non condividono automaticamente un'organizzazione e non sono stati collegati alla vita di Nicolò. Le loro vicende possono svilupparsi senza incontrarlo.
+
+#### Leila Haddad — nome operativo: Rifrazione
+
+- **Ruolo:** figura eroica indipendente, attiva soprattutto nel Nord Italia; non è una celebrità e non cerca il riconoscimento pubblico.
+- **Età:** 34 anni.
+- **Vita ordinaria:** tecnica di luci per produzioni teatrali e spettacoli itineranti. Il lavoro la porta a spostarsi fra diverse città.
+- **Capacità:** può deviare e distribuire localmente la luce visibile, alterando riflessi, contorni e linee di vista in un'area ristretta. Non genera luce, non crea immagini autonome e non diventa realmente invisibile.
+- **Limiti:** l'effetto dipende dalla luce disponibile e dalla sua concentrazione; non inganna sensori termici o strumenti che non dipendono dalla luce visibile. Non può mascherare senza limiti persone o ambienti estesi. L'uso prolungato causa emicrania, nausea e distorsioni visive anche per lei.
+- **Persona:** osservatrice, concreta, paziente finché gli altri rispettano il lavoro da fare; ha un umorismo asciutto e poca tolleranza per i discorsi eroici. È più incline ad aiutare che a spiegare perché lo fa.
+- **Priorità:** permettere alle persone di uscire da situazioni pericolose e mantenere il controllo sulla propria vita. Non vuole diventare un simbolo pubblico.
+- **Conoscenze:** non conosce automaticamente gli altri membri del roster; non possiede una visione generale del mondo sovrumano.
+
+#### Ilaria Nerli — nome operativo: Contrappeso
+
+- **Ruolo:** figura ambigua e talvolta antagonistica; accetta incarichi di recupero e furto, ma non si considera una criminale di professione né una paladina.
+- **Età:** 29 anni.
+- **Vita ordinaria:** ha lavorato nella logistica e nella movimentazione delle merci; conosce depositi, carichi, procedure e percorsi di consegna.
+- **Capacità:** può aumentare o ridurre temporaneamente il peso apparente di un singolo oggetto inanimato che tocca, entro un limite di circa 60 kg e per pochi secondi.
+- **Limiti:** non modifica la massa inerziale dell'oggetto, quindi non ne cancella la quantità di moto e non permette di fermare o accelerare liberamente ciò che è già in movimento. Non può agire direttamente sugli esseri viventi o su strutture estese; può influenzare un solo oggetto alla volta. L'abuso provoca tremori e vertigini.
+- **Persona:** veloce nel parlare, ironica, impaziente con chi dà ordini e molto attenta alle vie di fuga. Sa essere generosa, ma diffida delle promesse e non ama sentirsi in debito.
+- **Priorità:** ottenere indipendenza economica e non diventare uno strumento nelle mani di chi la ingaggia.
+- **Limiti morali:** evita deliberatamente incarichi che richiedano di ferire persone innocenti; questa linea può essere messa alla prova, ma non va trattata come una garanzia assoluta.
+- **Conoscenze:** conosce il proprio ambiente operativo, non l'intero panorama dei superumani.
+
+#### Giorgio Ventresca — soprannome negli ambienti riservati: Il Contabile
+
+- **Ruolo:** antagonista umano, privo di poteri; sfrutta conseguenze economiche e amministrative degli incidenti straordinari.
+- **Età:** 51 anni.
+- **Vita pubblica:** consulente nel settore della gestione del rischio e delle valutazioni patrimoniali. Ha un'immagine professionale rassicurante e rispettabile.
+- **Metodo:** raccoglie informazioni, individua dipendenze economiche e sfrutta contratti, assicurazioni, forniture, risarcimenti e accesso ai dati. Preferisce rendere gli altri dipendenti dai suoi servizi piuttosto che ricorrere alla violenza.
+- **Risorse e limiti:** dispone di denaro, competenze e alcuni contatti, non di una rete onnipotente. Dipende dalla qualità delle informazioni e dalla collaborazione altrui; sottovaluta chi agisce per coscienza invece che per convenienza.
+- **Persona:** cortese, misurato e preciso. Non alza quasi mai la voce; tende a trasformare problemi umani in categorie di rischio e costo. La sua calma non equivale a neutralità.
+- **Obiettivo:** rendere economicamente prevedibili gli effetti degli eventi straordinari e trarne vantaggio, accumulando influenza senza esporsi direttamente.
+- **Conoscenze:** non sa tutto degli eroi o delle organizzazioni e non ha un collegamento predefinito con Kingpin, Taskmaster o gli altri personaggi.
+
+### 6.4 Vincoli di continuità del cast
+
+- Nessuno dei personaggi sopra è stato incontrato da Nicolò o introdotto nella sua esperienza soltanto perché compare in questo archivio.
+- Nessun personaggio è stato assegnato a Milano come presenza costante o come incontro garantito.
+- Non esiste ancora una squadra che riunisca questi personaggi, né una rete che li colleghi tutti.
+- Le rivalità canoniche non sono trasferite in automatico. Ogni rapporto nell'Universo 865 deve avere una causa e una storia proprie.
+- Non sono state create nuove organizzazioni né una trama portante attraverso questo lavoro: restano materia dei punti successivi.
+- Per i personaggi Marvel ricorrenti, verificare caratterizzazione e riferimenti sulle fonti indicate in `07_FONTI_E_RIFERIMENTI_MARVEL.md`, senza importare in blocco gli eventi dei fumetti.
 
 ## 7. Eventi del mondo
 
