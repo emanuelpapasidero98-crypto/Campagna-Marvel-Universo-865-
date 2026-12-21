@@ -47,6 +47,8 @@ La trama principale non deve essere citata o ricordata in ogni risposta. Deve re
 
 ---
 
+Il metodo comune per aggiornare le vicende attive, gestire le decisioni autonome, il tempo e gli eventi emergenti è specificato in 11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md. Questo dossier definisce le singole linee narrative preparate; il dossier 11 definisce come farle evolvere senza imporre loro un collegamento con l'arco principale.
+
 ## 3. Sottotrame iniziali preparate
 
 Le seguenti linee sono state progettate per avere tono, scala e temi diversi. Sono preparazioni del Master, non eventi già avvenuti nella cronologia di Nicolò. Nessuna è un incontro garantito.
