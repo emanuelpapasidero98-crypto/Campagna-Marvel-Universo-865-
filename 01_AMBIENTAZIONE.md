@@ -10,6 +10,8 @@ Il presente è simile al 2026, ma la realtà presenta divergenze storiche e cult
 ## Storia sovrumana
 Fenomeni sovrumani esistono da millenni. Molti sono rimasti nascosti, localizzati, tramandati in modo frammentario oppure interpretati attraverso credenze, leggende e spiegazioni incomplete. Non esiste una spiegazione unica e universalmente accettata.
 
+La loro presenza ha lasciato tracce in epoche e regioni differenti, ma non ha prodotto una conoscenza continua né una società segreta capace di controllare la storia. Nel 2026 il pubblico conosce alcuni casi e figure straordinarie, senza possedere un quadro completo. La cronologia e le divergenze storiche sono definite in `08_STORIA_E_CRONOLOGIA_UNIVERSO_865.md`.
+
 La società contemporanea non possiede un quadro completo. La reazione pubblica a eventuali manifestazioni è composita: curiosità, paura, scetticismo, fascinazione e interessi opportunistici possono coesistere.
 
 Alcuni settori di governi, intelligence e forze dell'ordine conoscono frammenti della realtà sovrumana e la studiano in modo riservato. Le conoscenze sono disomogenee: non esiste un'unica agenzia mondiale che controlla tutto, né un coordinamento perfetto tra istituzioni.
