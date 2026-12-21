@@ -70,35 +70,51 @@ Ultima posizione nota: pianerottolo del proprio palazzo a Milano. Ha ricevuto un
 
 Appuntamento concordato: caffè con Sara, mercoledì 23 dicembre 2026 alle 10:30, al bar Sprizzami in centro a Milano. L'appuntamento è un impegno narrativo possibile, non un evento garantito: la decisione di rispettarlo spetta al giocatore.
 
-## 4. Linee narrative
+## 4. Archi narrativi e vicende autonome
 
-Questa sezione va aggiornata quando vengono definite o attivate nuove linee. Non inventare retroattivamente eventi già accaduti per riempire le categorie.
+Questa sezione distingue la storia che Nicolò sta vivendo dalle altre vicende che esistono nel mondo. Non inventare retroattivamente eventi già accaduti per riempire le categorie.
 
-### 4.1 Linea principale
+### 4.1 Arco principale della campagna — le origini di Nicolò
 
-**Stato:** non ancora definita come arco che coinvolga direttamente Nicolò.
+**Stato:** impostazione approvata; arco non ancora sviluppato in una sequenza di scene e non ancora avviato nel gioco.
 
-L'Universo 865 possiede una storia e dinamiche più ampie della vicenda personale del protagonista. La linea principale del mondo può essere composta da più conflitti e trasformazioni che non necessariamente convergono in un'unica trama.
+Il primo arco narrativo sarà quello delle origini di Nicolò. Avrà una propria situazione iniziale, uno sviluppo, un'escalation, un climax e una conclusione riconoscibile, come una storia completa. La preparazione del Master dovrà definire attori, motivazioni, obiettivi, risorse, limiti, conflitti, posta in gioco, informazioni disponibili e conseguenze plausibili.
 
-### 4.2 Sottotrame attive
+Questa struttura non è una sceneggiatura. Non stabilire una catena obbligatoria di incontri o scene, non imporre tappe e non proteggere un finale prestabilito. Le scelte di Nicolò possono modificare profondamente il percorso e l'esito, fino a rendere necessario cambiare direzione o chiudere l'arco in modo inatteso.
 
-Al momento della chiusura della prima sessione non è stata stabilita alcuna sottotrama sovrumana o cospirativa attiva collegata a Nicolò.
+Il tema delle origini non garantisce una trasformazione supereroistica. Non sono stati stabiliti poteri, origine, momento o condizioni di una possibile trasformazione; resta aperta anche la possibilità auspicata dal giocatore che Nicolò diventi il primo Spider-Man dell'Universo 865, senza che ciò sia un destino o un risultato garantito.
 
-Le vicende personali e quotidiane dei PNG introdotti sono registrate nelle rispettive schede e possono svilupparsi autonomamente, senza essere trasformate automaticamente in misteri o complotti.
+### 4.2 Eventi occasionali, fili narrativi e archi secondari
 
-### 4.3 Linee latenti e sviluppi futuri
+Le situazioni che Nicolò può incontrare esplorando il mondo possono avere dimensioni diverse:
 
-Da compilare quando vengono progettati elementi concreti. Per ogni linea indicare:
+- **Eventi occasionali:** incontri, notizie, incidenti, discussioni, piccoli imprevisti o fatti locali. Possono restare episodi isolati e non devono nascondere per forza un segreto o avere un seguito.
+- **Fili narrativi:** situazioni che possono aprire domande, relazioni, indagini o conseguenze. Possono svilupparsi se Nicolò vi presta attenzione, se le circostanze lo coinvolgono o se la vicenda procede autonomamente; possono anche interrompersi, risolversi altrove o non diventare mai accessibili.
+- **Archi secondari:** storie complete, con attori, conflitti, sviluppo e conclusione propri. Possono durare una o più sessioni, intrecciarsi con l'arco principale oppure restare indipendenti.
+
+Non ogni evento occasionale deve diventare un filo narrativo. Non ogni filo deve diventare un arco. Non ogni arco deve essere scoperto o completato da Nicolò. Un incontro ordinario può rimanere semplicemente un incontro ordinario.
+
+### 4.3 Vicende autonome del mondo
+
+Il mondo contiene attività, interessi e conflitti che non dipendono dalla presenza di Nicolò. Eroi, antagonisti, organizzazioni, istituzioni e persone comuni possono perseguire obiettivi distinti, ottenere risultati, fallire, cambiare alleanze o concludere le proprie vicende fuori dalla sua esperienza.
+
+Non è necessario definire una singola mega-trama mondiale che spieghi tutto. Le vicende autonome possono essere di scala locale, nazionale o internazionale; alcune possono produrre conseguenze visibili, altre restare sconosciute al protagonista. Non devono essere collegate automaticamente all'arco delle origini.
+
+### 4.4 Scheda minima per ogni arco o filo attivo
+
+Quando una vicenda viene definita in modo concreto, registra soltanto ciò che serve:
 - Identificativo e titolo interno.
-- Stato: latente, attiva, in pausa per cause interne, conclusa o fallita.
+- Tipo: evento occasionale, filo narrativo, arco secondario, arco principale o vicenda autonoma non ancora percepibile.
+- Stato: latente, attivo, in pausa per cause interne, concluso, fallito o divenuto impossibile.
 - Area geografica e soggetti coinvolti.
-- Obiettivi e motivazioni.
-- Risorse e limiti.
-- Cronologia prevista, senza forzare date arbitrarie.
-- Eventi già avvenuti e prossime decisioni autonome.
-- Conseguenze possibili e condizioni che potrebbero modificarle.
+- Obiettivi, motivazioni, informazioni possedute, risorse e limiti degli attori.
+- Causa iniziale e fatti già avvenuti, con date quando pertinenti.
+- Prossime decisioni che gli attori potrebbero prendere, non una sequenza obbligatoria.
+- Conseguenze plausibili e condizioni che potrebbero cambiare la direzione.
 - Informazioni pubbliche, riservate e conoscenze dei singoli PNG.
-- Modalità plausibili con cui la linea potrebbe diventare percepibile da Nicolò, senza garantirne l'incontro.
+- Modalità plausibili con cui la vicenda potrebbe diventare percepibile da Nicolò, senza garantirne l'incontro.
+
+Non compilare schede per ogni dettaglio quotidiano: approfondisci ciò che ha conseguenze o può sostenere una continuità futura.
 
 ## 5. Organizzazioni e istituzioni
 
@@ -220,18 +236,31 @@ Non ogni evento deve essere straordinario o collegato a una trama. La quotidiani
 
 Aggiungere voci solo quando gli eventi sono stati effettivamente stabiliti nella continuity.
 
-## 9. Simulazione e aggiornamento
+## 9. Simulazione e aggiornamento fuori scena
 
-A intervalli ragionevoli e alla fine delle sessioni:
-1. Verificare quanto tempo è trascorso nel mondo.
-2. Valutare quali PNG e organizzazioni avevano motivi e possibilità di agire.
-3. Aggiornare le linee narrative in base a decisioni e conseguenze, non per semplice necessità di trama.
-4. Registrare eventi avvenuti fuori scena e distinguere ciò che è noto da ciò che resta riservato.
-5. Verificare se opportunità o finestre temporali si sono aperte o chiuse.
-6. Controllare che gli sviluppi non contraddicano la continuity condivisa.
-7. Aggiornare anche i documenti pubblici quando Nicolò acquisisce informazioni o quando eventi diventano di dominio pubblico.
+L'aggiornamento è frequente e causale, non una simulazione minuto per minuto.
 
-Non è necessario simulare ogni singola persona o ogni ora. Dare priorità agli sviluppi che hanno cause, risorse e conseguenze concrete.
+### 9.1 Cadenza di controllo
+
+1. Dopo ogni risposta del giocatore, verifica se il tempo effettivamente trascorso o le azioni giocate abbiano effetti sulle vicende autonome.
+2. Effettua un checkpoint complessivo almeno ogni circa due risposte del giocatore.
+3. Anticipa il checkpoint dopo salti temporali, lunghe pause nella finzione, cambi di scena rilevanti, decisioni importanti di PNG o organizzazioni e conseguenze che non possono attendere.
+4. La cadenza stabilisce quando ricontrollare lo stato, non obbliga il mondo a produrre un evento. Se mancano tempo, motivazione, informazioni o possibilità concreta, non far avanzare la linea.
+5. Quando qualcosa cambia, aggiorna subito l'archivio e il registro pertinente; non lasciare sviluppi significativi soltanto nella memoria della conversazione fino alla fine di molte sessioni.
+
+Il numero di risposte non equivale al tempo in gioco. Se Nicolò sta sostenendo una conversazione che copre pochi minuti, le vicende lontane non devono avanzare come se fossero trascorsi giorni.
+
+### 9.2 Procedura per ogni checkpoint
+
+1. Verificare data, ora e durata trascorsa nel mondo.
+2. Esaminare gli attori autonomi che hanno motivi, informazioni, risorse e opportunità per agire.
+3. Considerare le decisioni che prenderebbero in base alla propria psicologia e ai propri obiettivi, senza orientarle per comodità della trama.
+4. Aggiornare stato, cronologia, opportunità, finestre temporali e conseguenze delle sole linee interessate.
+5. Registrare gli eventi fuori scena con data, soggetti, cause, azioni, esito, conseguenze e livello di conoscenza.
+6. Verificare che gli sviluppi non contraddicano gli eventi giocati o i registri.
+7. Aggiornare i documenti condivisi solo quando Nicolò acquisisce informazioni o quando un fatto diventa pubblico.
+
+Non è necessario simulare ogni singola persona o ogni ora. Dare priorità agli sviluppi che hanno cause, risorse e conseguenze concrete. Non rivelare nel gioco ciò che Nicolò non può sapere e non trasformare ogni attività fuori scena in un indizio destinato a lui.
 
 ## 10. Registro delle decisioni di continuity
 
@@ -252,6 +281,14 @@ Annotare qui le decisioni che vincolano gli sviluppi futuri, specificando data e
 La cronologia stabilisce alcune divergenze storiche e sociali, fra cui l'apertura diplomatica controllata del Wakanda dal 2011 e la crescente discussione pubblica sui mutanti nella seconda metà degli anni 2010. Non definisce organizzazioni specifiche, una squadra globale, una trama portante o un collegamento con Nicolò: questi elementi restano ai punti successivi.
 
 Il riferimento canonico è `08_STORIA_E_CRONOLOGIA_UNIVERSO_865.md`. In caso di conflitto, prevalgono gli eventi giocati e le decisioni di continuity già confermate.
+
+### Decisione 3 — archi narrativi e aggiornamento fuori scena (21 dicembre 2026)
+
+La campagna sarà organizzata in archi narrativi compiuti, non in una sceneggiatura a tappe obbligate. Il primo arco sarà quello delle origini di Nicolò e avrà inizio, sviluppo, escalation, climax e conclusione; i suoi dettagli e soprattutto il suo esito resteranno aperti alle scelte del giocatore. Non è garantito che Nicolò acquisisca poteri o diventi Spider-Man.
+
+Gli eventi esplorabili si distinguono in eventi occasionali, fili narrativi che possono svilupparsi e archi secondari completi. Le vicende autonome del mondo non devono necessariamente appartenere all'arco principale né incrociare Nicolò.
+
+Il Master controlla gli sviluppi fuori scena a ogni risposta e compie un checkpoint complessivo almeno ogni circa due risposte del giocatore, anticipandolo in caso di salti temporali o eventi importanti. È una cadenza di verifica, non un timer che impone eventi: si aggiornano e si registrano soltanto cambiamenti causalmente plausibili. Gli sviluppi significativi vanno riportati con regolarità nell'archivio e nei registri pertinenti, mantenendo separate le informazioni riservate da quelle accessibili a Nicolò.
 
 ## 11. Nota operativa
 
