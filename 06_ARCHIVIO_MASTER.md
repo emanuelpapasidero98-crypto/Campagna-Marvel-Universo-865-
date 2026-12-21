@@ -76,11 +76,13 @@ Questa sezione distingue la storia che Nicolò sta vivendo dalle altre vicende c
 
 ### 4.1 Arco principale della campagna — le origini di Nicolò
 
-**Stato:** impostazione approvata; arco non ancora sviluppato in una sequenza di scene e non ancora avviato nel gioco.
+**Stato:** dossier drammatico definito in 09_PRIMO_ARCO_ORIGINI_NICOLO.md; arco preparato ma non ancora iniziato nella finzione.
 
 Il primo arco narrativo sarà quello delle origini di Nicolò. Avrà una propria situazione iniziale, uno sviluppo, un'escalation, un climax e una conclusione riconoscibile, come una storia completa. La preparazione del Master dovrà definire attori, motivazioni, obiettivi, risorse, limiti, conflitti, posta in gioco, informazioni disponibili e conseguenze plausibili.
 
 Questa struttura non è una sceneggiatura. Non stabilire una catena obbligatoria di incontri o scene, non imporre tappe e non proteggere un finale prestabilito. Le scelte di Nicolò possono modificare profondamente il percorso e l'esito, fino a rendere necessario cambiare direzione o chiudere l'arco in modo inatteso.
+
+La premessa, gli attori, il conflitto centrale, le fasi drammatiche alternative, le possibilità di origine e le condizioni di conclusione sono sviluppati nel dossier riservato 09_PRIMO_ARCO_ORIGINI_NICOLO.md. Il dossier non registra eventi già avvenuti e non autorizza a modificare la cronologia della prima sessione.
 
 Il tema delle origini non garantisce una trasformazione supereroistica. Non sono stati stabiliti poteri, origine, momento o condizioni di una possibile trasformazione; resta aperta anche la possibilità auspicata dal giocatore che Nicolò diventi il primo Spider-Man dell'Universo 865, senza che ciò sia un destino o un risultato garantito.
 
@@ -289,6 +291,14 @@ La campagna sarà organizzata in archi narrativi compiuti, non in una sceneggiat
 Gli eventi esplorabili si distinguono in eventi occasionali, fili narrativi che possono svilupparsi e archi secondari completi. Le vicende autonome del mondo non devono necessariamente appartenere all'arco principale né incrociare Nicolò.
 
 Il Master controlla gli sviluppi fuori scena a ogni risposta e compie un checkpoint complessivo almeno ogni circa due risposte del giocatore, anticipandolo in caso di salti temporali o eventi importanti. È una cadenza di verifica, non un timer che impone eventi: si aggiornano e si registrano soltanto cambiamenti causalmente plausibili. Gli sviluppi significativi vanno riportati con regolarità nell'archivio e nei registri pertinenti, mantenendo separate le informazioni riservate da quelle accessibili a Nicolò.
+
+### Decisione 4 — sviluppo del primo arco narrativo (21 dicembre 2026)
+
+Il primo arco, intitolato internamente **Il costo dell'impossibile**, è stato sviluppato nel dossier 09_PRIMO_ARCO_ORIGINI_NICOLO.md. È un thriller urbano con un conflitto locale attorno a una ricerca bioattiva anomala, interessi economici e responsabilità concrete. La struttura ha inizio, sviluppo, escalation, climax e risoluzione, ma non una sequenza obbligatoria di scene.
+
+Sono stati definiti attori e motivazioni, fra cui Nadir Biotecnologie, Mara Bellini, Tommaso Rizzi e Andrea Maffei, con possibili ruoli per Giorgio Ventresca e Ilaria Nerli. Nessuno di questi personaggi è stato introdotto nella storia di Nicolò. La preparazione non stabilisce un evento già accaduto, non modifica la mattinata del 21 dicembre e non coinvolge automaticamente Martina, Sara, Luca o Giulia.
+
+La possibile origine di Nicolò resta aperta: nessun potere, esito biologico, identità o contatto con il campione è garantito o predeterminato. La vicenda può cambiare radicalmente in base alle scelte del giocatore o proseguire e concludersi fuori scena se Nicolò non vi prende parte.
 
 ## 11. Nota operativa
 
