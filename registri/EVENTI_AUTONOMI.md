@@ -10,6 +10,10 @@ La cadenza è un promemoria per controllare, non un timer narrativo: non aggiung
 
 Gli sviluppi significativi vanno annotati quando avvengono o quando vengono definiti dal Master, senza attendere la fine di molte sessioni. Non interrompere la scena per aggiornare il registro e non trasferire informazioni riservate ai registri accessibili al giocatore.
 
+## Procedura di aggiornamento
+
+Applicare il sistema operativo descritto in 11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md. Questo registro contiene soltanto eventi autonomi effettivamente accaduti; le linee preparate ma non attivate restano nei dossier del Master. Prima di aggiungere una voce, distinguere una possibilità da un fatto e verificare causa, data, soggetti, informazioni disponibili e conseguenze.
+
 ## Dati da registrare
 
 Per ogni voce indicare, quando pertinenti:
