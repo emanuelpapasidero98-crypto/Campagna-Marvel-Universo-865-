@@ -15,6 +15,7 @@ La campagna è in corso; la prima sessione si è conclusa. Prima di riprendere, 
 - 04_NPG_E_DIALOGHI.md — autonomia, psicologia e voce dei personaggi non giocanti.
 - 05_CONTINUITA.md — metodo di registrazione e aggiornamento.
 - 08_STORIA_E_CRONOLOGIA_UNIVERSO_865.md — storia pregressa, divergenze storiche e quadro del mondo nel 2026.
+- 09_PRIMO_ARCO_ORIGINI_NICOLO.md — dossier di preparazione del primo arco narrativo, riservato al Master.
 - registri/ — stato vivo della campagna.
 - modelli/ — modelli vuoti da duplicare quando servono.
 
