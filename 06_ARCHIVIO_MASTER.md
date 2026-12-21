@@ -62,6 +62,8 @@ Un segreto non deve essere rivelato solo perché è stato preparato. Le informaz
 
 La prima sessione si è conclusa senza eventi sovrumani, misteri, incidenti straordinari o rivelazioni riguardanti Nicolò.
 
+Il contesto storico generale fino al 21 dicembre 2026 è definito in `08_STORIA_E_CRONOLOGIA_UNIVERSO_865.md`. Tale cronologia descrive il passato del mondo e non implica che Nicolò conosca gli eventi riservati o che essi costituiscano una trama attiva collegata a lui.
+
 Nicolò Ferri è uno studente universitario di Giurisprudenza, 28 anni, al quarto anno e fuori corso. All'inizio della campagna non possiede poteri, addestramento speciale o conoscenze privilegiate.
 
 Ultima posizione nota: pianerottolo del proprio palazzo a Milano. Ha ricevuto un messaggio di Luca nel gruppo WhatsApp universitario, ancora senza risposta.
@@ -242,6 +244,14 @@ Annotare qui le decisioni che vincolano gli sviluppi futuri, specificando data e
 È stato definito un nucleo iniziale di dieci personaggi Marvel, insieme a tre personaggi originali. Il roster non costituisce una squadra e non implica una trama comune, incontri con Nicolò o legami automatici fra i suoi membri. Nessuna nuova organizzazione è stata istituita in questa fase.
 
 È esclusa ogni incarnazione preesistente di Spider-Man. Il giocatore auspica che Nicolò possa diventare il primo Spider-Man dell'Universo 865, ma l'esito resta aperto e non garantito; nessun potere o origine è stato deciso in anticipo.
+
+### Decisione 2 — storia pregressa dell'Universo 865 (21 dicembre 2026)
+
+È stata definita una cronologia generale dal passato remoto al 21 dicembre 2026. La presenza sovrumana è antica, globale e composta da fenomeni di origini differenti; le conoscenze storiche sono frammentarie e non coordinate. Nel mondo contemporaneo alcuni fenomeni e individui sono pubblicamente documentati, ma non esiste una comprensione completa né un'autorità mondiale che coordini tutti i casi.
+
+La cronologia stabilisce alcune divergenze storiche e sociali, fra cui l'apertura diplomatica controllata del Wakanda dal 2011 e la crescente discussione pubblica sui mutanti nella seconda metà degli anni 2010. Non definisce organizzazioni specifiche, una squadra globale, una trama portante o un collegamento con Nicolò: questi elementi restano ai punti successivi.
+
+Il riferimento canonico è `08_STORIA_E_CRONOLOGIA_UNIVERSO_865.md`. In caso di conflitto, prevalgono gli eventi giocati e le decisioni di continuity già confermate.
 
 ## 11. Nota operativa
 
