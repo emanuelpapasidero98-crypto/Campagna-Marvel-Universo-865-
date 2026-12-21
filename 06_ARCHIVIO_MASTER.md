@@ -105,13 +105,13 @@ Le linee iniziali e il metodo per gli incontri emergenti sono raccolti in 10_SOT
 
 **Stato di tutte e tre:** preparate, non ancora attivate nella continuity giocata. Non sono stati stabiliti eventi scatenanti già avvenuti, incontri con Nicolò o legami con l'arco principale. Consultare il dossier 10 per attori, conflitti, possibili accessi e regole di sviluppo. Non anticiparne i contenuti al giocatore.
 
-### 4.3 Vicende autonome del mondo
+### 4.4 Vicende autonome del mondo
 
 Il mondo contiene attività, interessi e conflitti che non dipendono dalla presenza di Nicolò. Eroi, antagonisti, organizzazioni, istituzioni e persone comuni possono perseguire obiettivi distinti, ottenere risultati, fallire, cambiare alleanze o concludere le proprie vicende fuori dalla sua esperienza.
 
 Non è necessario definire una singola mega-trama mondiale che spieghi tutto. Le vicende autonome possono essere di scala locale, nazionale o internazionale; alcune possono produrre conseguenze visibili, altre restare sconosciute al protagonista. Non devono essere collegate automaticamente all'arco delle origini.
 
-### 4.4 Scheda minima per ogni arco o filo attivo
+### 4.5 Scheda minima per ogni arco o filo attivo
 
 Quando una vicenda viene definita in modo concreto, registra soltanto ciò che serve:
 - Identificativo e titolo interno.
@@ -249,29 +249,9 @@ Aggiungere voci solo quando gli eventi sono stati effettivamente stabiliti nella
 
 ## 9. Simulazione e aggiornamento fuori scena
 
-L'aggiornamento è frequente e causale, non una simulazione minuto per minuto.
+La procedura dettagliata è definita in 11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md. Questo archivio conserva la situazione narrativa e i retroscena; il dossier 11 stabilisce il metodo per valutare tempo, decisioni autonome, risorse, finestre temporali, conseguenze ed eventi emergenti.
 
-### 9.1 Cadenza di controllo
-
-1. Dopo ogni risposta del giocatore, verifica se il tempo effettivamente trascorso o le azioni giocate abbiano effetti sulle vicende autonome.
-2. Effettua un checkpoint complessivo almeno ogni circa due risposte del giocatore.
-3. Anticipa il checkpoint dopo salti temporali, lunghe pause nella finzione, cambi di scena rilevanti, decisioni importanti di PNG o organizzazioni e conseguenze che non possono attendere.
-4. La cadenza stabilisce quando ricontrollare lo stato, non obbliga il mondo a produrre un evento. Se mancano tempo, motivazione, informazioni o possibilità concreta, non far avanzare la linea.
-5. Quando qualcosa cambia, aggiorna subito l'archivio e il registro pertinente; non lasciare sviluppi significativi soltanto nella memoria della conversazione fino alla fine di molte sessioni.
-
-Il numero di risposte non equivale al tempo in gioco. Se Nicolò sta sostenendo una conversazione che copre pochi minuti, le vicende lontane non devono avanzare come se fossero trascorsi giorni.
-
-### 9.2 Procedura per ogni checkpoint
-
-1. Verificare data, ora e durata trascorsa nel mondo.
-2. Esaminare gli attori autonomi che hanno motivi, informazioni, risorse e opportunità per agire.
-3. Considerare le decisioni che prenderebbero in base alla propria psicologia e ai propri obiettivi, senza orientarle per comodità della trama.
-4. Aggiornare stato, cronologia, opportunità, finestre temporali e conseguenze delle sole linee interessate.
-5. Registrare gli eventi fuori scena con data, soggetti, cause, azioni, esito, conseguenze e livello di conoscenza.
-6. Verificare che gli sviluppi non contraddicano gli eventi giocati o i registri.
-7. Aggiornare i documenti condivisi solo quando Nicolò acquisisce informazioni o quando un fatto diventa pubblico.
-
-Non è necessario simulare ogni singola persona o ogni ora. Dare priorità agli sviluppi che hanno cause, risorse e conseguenze concrete. Non rivelare nel gioco ciò che Nicolò non può sapere e non trasformare ogni attività fuori scena in un indizio destinato a lui.
+L'arco principale delle origini viene controllato per primo a ogni checkpoint, seguito dalle vicende attive e dal mondo autonomo. Il checkpoint è una verifica, non un obbligo di far accadere qualcosa. Registrare soltanto sviluppi effettivi e causalmente plausibili, mantenendo separate le informazioni riservate da quelle che Nicolò può conoscere.
 
 ## 10. Registro delle decisioni di continuity
 
@@ -314,6 +294,14 @@ La possibile origine di Nicolò resta aperta: nessun potere, esito biologico, id
 Sono state preparate tre sottotrame iniziali, documentate in 10_SOTTOTRAME_AUTONOME.md: una vicenda sociale e urbana a Milano, un filo narrativo relativo a una persona mutante nel Nord Italia e una vicenda soprannaturale sulla costa ligure. Sono possibilità narrative distinte e opzionali; nessuna è stata avviata retroattivamente o collegata al primo arco.
 
 È stata esplicitata una regola di tenuta narrativa: l'arco principale delle origini resta la linea di riferimento e deve essere monitorato a ogni risposta e ricontrollato per primo durante i checkpoint. Le sottotrame possono occupare il centro del gioco quando il giocatore le sceglie, ma non sostituiscono né cancellano la trama principale. La priorità riguarda la continuità e l'attenzione del Master, non l'obbligo di far avanzare la trama o di trascinare Nicolò verso di essa a ogni scena.
+
+### Decisione 6 — sistema di avanzamento fuori scena (21 dicembre 2026)
+
+È stato definito il sistema operativo dettagliato in 11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md. La simulazione è causale e a granularità variabile: considera il tempo effettivo, gli obiettivi e le conoscenze dei singoli attori, le risorse e i limiti, le finestre temporali, le conseguenze delle azioni di Nicolò e gli eventi emergenti compatibili con il contesto.
+
+L'arco principale viene monitorato a ogni risposta e controllato per primo a ogni checkpoint; seguono le vicende attive e il mondo autonomo. I checkpoint completi avvengono almeno ogni circa due risposte, con verifiche anticipate quando necessario. La cadenza non impone eventi e non equivale al tempo trascorso nella finzione.
+
+Il sistema non simula ogni individuo o attività: la granularità cresce con rilevanza e conseguenze. Gli eventi significativi vengono registrati con cause, date, azioni, esiti e livelli di conoscenza. La creazione del sistema non introduce nuovi fatti nella cronologia di Nicolò.
 
 ## 11. Nota operativa
 
