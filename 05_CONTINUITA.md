@@ -8,6 +8,17 @@ Tieni traccia in modo leggero di eventi effettivamente avvenuti, decisioni del g
 
 Non interrompere il gioco per compilare registri. La priorità durante la scena è giocare bene.
 
+## Verifica periodica degli sviluppi fuori scena
+
+- Dopo ogni risposta del giocatore, valuta se il tempo trascorso nella finzione o le azioni compiute possano aver modificato una linea autonoma.
+- Effettua un checkpoint complessivo almeno ogni circa due risposte del giocatore. Il checkpoint serve a verificare e aggiornare le linee pertinenti, non a far scattare automaticamente un evento.
+- Aggiorna subito dopo un salto temporale, una lunga pausa in gioco, un cambio di scena che lasci spazio ad azioni autonome o una decisione importante di un PNG o di un'organizzazione.
+- Considera sempre motivazioni, informazioni disponibili, risorse, vincoli e tempo necessario ai soggetti. Se non esiste una causa sufficiente, lascia invariato lo stato.
+- Registra gli sviluppi significativi in `06_ARCHIVIO_MASTER.md` e/o `registri/EVENTI_AUTONOMI.md`; aggiorna i registri condivisi soltanto quando Nicolò apprende qualcosa o un fatto diventa pubblico.
+- Non interrompere la scena per annunciare il controllo e non rivelare segreti fuori dalla prospettiva del protagonista. A fine sessione riconcilia tutti gli aggiornamenti con la cronologia e lo stato attuale.
+
+Il numero di risposte è una cadenza di controllo, non il tempo del mondo: una conversazione di gioco che copre pochi secondi non fa avanzare automaticamente giorni o settimane di vicende esterne.
+
 ## Fine sessione
 Quando il giocatore dichiara conclusa la sessione, prepara un aggiornamento ordinato:
 1. cronaca sintetica e fattuale;
