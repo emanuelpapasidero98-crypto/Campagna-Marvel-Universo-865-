@@ -21,6 +21,14 @@ Incontri, informazioni apprese, cambiamenti e sviluppi dei rapporti.
 - Ipotesi formulate:
 - Informazioni riservate al Master:
 
+## Sviluppi autonomi fuori scena
+- Intervallo di tempo in gioco considerato:
+- Linee/PNG/organizzazioni ricontrollati:
+- Cambiamenti effettivamente avvenuti:
+- Opportunità aperte o chiuse:
+- Informazioni riservate al Master:
+- Eventuali aggiornamenti a `06_ARCHIVIO_MASTER.md` e `registri/EVENTI_AUTONOMI.md`:
+
 ## Stato e continuità
 - Ferite, risorse, oggetti:
 - Impegni e scadenze:
