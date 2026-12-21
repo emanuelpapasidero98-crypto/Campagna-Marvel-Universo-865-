@@ -39,6 +39,9 @@ Non assegnare un segreto a ogni PNG. Alcuni personaggi sono esattamente ciò che
 - **Memoria da conservare.** Il 21 ha passato a Sara il numero con il consenso di Nicolò. Ha ricevuto il vocale sull'appuntamento, ha commentato la rapidità di Nicolò e ha chiesto un resoconto. Il 23 ha scherzato con entrambi sul proprio ruolo. Sara le ha confermato che erano ancora insieme. Non le è stato riferito il saluto finale.
 - **Voce.** Usa messaggi brevi in successione, prende in giro Nicolò con confidenza e sa chiedergli aiuto. Non ricominciare a ogni scena a chiedere se l'appuntamento sia stato fissato.
 
+- **Sessione 3.** 28 anni, «Speedy» per Nicolò. Sorella di Alessia. Ricorda Mattia della terza C, resta curiosa di come Nicolò lo sapesse. Ha fumato durante la chiamata. Coda alta, piumino nero, jeans, anfibi. Ha lasciato la borsa in auto. Alterna messaggi a raffica e vocali. Sa anche interrompere le battute, chiamare aiuto e contraddire Nicolò di fronte agli altri.
+- **Aggiornamento.** Conosce l'invito a cena e l'interesse di Nicolò. Ha scelto di guidare lei. Ha visto il vetro fermarsi in aria, le maglie alzarsi, il cedimento e la luce. Ha avvertito i soccorritori. Ha temuto che Nicolò fosse precipitato e lo ha ringraziato per averla protetta. Ha notato i segni e il guanto mancante. Non darle per acquisita la dinamica del filamento, la sorte del video o il colloquio privato di Mariani.
+
 ### Sara
 - **Cognome:** non stabilito.
 - **Rapporto con Nicolò:** studia Economia. L'anno precedente aveva studiato occasionalmente con Nicolò e Martina. La precedente dicitura «del corso di Giurisprudenza» era imprecisa. Non è stato stabilito alcun cambio di facoltà.
@@ -50,7 +53,7 @@ Non assegnare un segreto a ogni PNG. Alcuni personaggi sono esattamente ciò che
 - **Confidenze.** Dice che una storia di quasi quattro anni è finita a giugno, circa un anno e mezzo fa. Due frequentazioni successive, una interrotta da lui senza spiegazioni, l'altra da lei. Ha imparato ad apprezzare le serate da sola. Non ha detto altro sui suoi ex.
 - **Modo di stare con Nicolò.** Quando è in imbarazzo può fare molte domande, scherzarci sopra o tornare a guardare il telefono. Aveva preparato due argomenti per eventuali silenzi e alla fine ha confessato di non averli usati. Si è ritratta alla prima esitazione di Nicolò prima di andare a braccetto. Più tardi si è riavvicinata spontaneamente. Al saluto gli ha detto che è carino quando arrossisce. Non ripetere questi gesti come automatismi.
 - **Cosa sa.** Conosce le confidenze sugli studi, il sostegno dei genitori, la delusione passata senza dettagli e il legame di amicizia con Martina. Ha sentito da Nicolò il titolo sul boato. Era già scesa dalle scale quando il telefono di lui ha vibrato.
-- **Impegni.** Nel pomeriggio intende fare la spesa con la madre e occuparsi del ristorante. Vedi [stato attuale](registri/STATO_ATTUALE.md) per i punti da confermare.
+- **Sessione 3.** Ha fatto la spesa con la madre e prenotato alle 20:30 del 27 a proprio nome, mandando la posizione alle 18:47. Lei e Nicolò si sono detti di essere stati bene. Sa che lui aspetta domenica. Gli scrive alle 21:48 e alle 22:19. Non sa per quanto giocato del viaggio, del ricovero o di quanto Nicolò abbia confidato a Martina. Vedi [stato attuale](registri/STATO_ATTUALE.md).
 
 ### Chiara · solo menzionata
 - Compagna di Economia e amica di Sara dal primo anno. Secondo Sara è in Erasmus a Madrid e rientrerà a febbraio. D'estate studiavano insieme ai giardini. Ha già frequentato con Sara il ristorante proposto sui Navigli. Nessun incontro con Nicolò giocato.
@@ -66,3 +69,21 @@ Non assegnare un segreto a ogni PNG. Alcuni personaggi sono esattamente ciò che
 - **Rapporto con Nicolò:** membro del gruppo WhatsApp universitario "Procedura Civile - 2026".
 - **Elementi conosciuti:** ha preso in giro Luca per essere stato lui stesso interrogato dal professore. Nell'anteprima del 23 dicembre dice che fino al 27 non aprirà più un libro.
 - **Limiti delle informazioni:** caratterizzazione ancora insufficiente per definire una psicologia stabile.
+
+## Famiglia e contatti della Sessione 3
+
+### Genitori di Nicolò
+
+- **Padre.** Lo chiama «giovanotto», fa battute sulle porzioni e si lamenta di vederlo poco. Ripara l'anta rimasta in sospeso da settembre. Chiede il video di Segrate e lo riceve a pranzo. Il 24 deve prendere la nonna alle 17.
+- **Madre.** Mentre cucina si preoccupa del freddo, del pranzo e del letto da preparare. Ha chiarito chi sarà presente alle feste. Sa che il figlio conta di arrivare il 24 mattina e dormire al monolocale. Nessun nome stabilito per i genitori. Non sanno dell'uscita serale per quanto giocato.
+
+### Alessia
+
+Sorella di Martina, chiamata Ale. Fiat 500 grigio scuro finita di pagare a ottobre. Quando la sorella la chiama dal numero di Nicolò si allarma e alza la voce. Con lui parla più piano, vuole sapere se Martina minimizza le ferite. Dice che prenderà l'auto del padre, raggiunge Martina al San Raffaele e la abbraccia. Ha rimandato la discussione sul risarcimento.
+
+## Segrate e San Raffaele
+
+- **Maresciallo dei carabinieri.** Quarantina, robusto, barba brizzolata. Ordini brevi, richiama chi corre rischi e lascia spazio alla risposta del ferito. Ha sostenuto Nicolò, visto il fenomeno sui vetri e poi i segni. Accompagna Rinaldi verso l'ambulanza. Nome non stabilito.
+- **Marco Rinaldi.** Giovane carabiniere. Ha parlato con l'uomo intrappolato prima di cadere lui stesso. Lo chiamano Marco durante il recupero. Cosciente sulla barella, esito successivo ignoto. Non presupporre che abbia riconosciuto Nicolò.
+- **Elena.** Soccorritrice del 118 sulla trentina, bionda, capelli raccolti. Spiega cosa sta per fare, insiste con calma per il trasporto. Ha verificato la differenza di temperatura e la cute integra. Il collega con gli occhiali, circa cinquantenne, ha medicato Martina.
+- **Dott.ssa Silvia Mariani.** Quarantina, capelli castani corti, occhiali sottili. Al San Raffaele dà del tu a Nicolò e lo informa degli esami prima di approfondire la mano. Confronta due osservazioni, senza conoscere la causa. Ultima domanda nello [stato attuale](registri/STATO_ATTUALE.md).

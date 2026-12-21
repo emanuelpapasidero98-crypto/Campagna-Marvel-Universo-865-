@@ -195,3 +195,9 @@ Aggiornare i registri quando una vicenda cambia davvero. Le possibilità prepara
 S-01, S-02 e S-03 rimangono preparate. La notizia sull'operaio veronese e il filmato della spiaggia non identificano i soggetti di queste linee. Nessuna attivazione, scadenza o occasione perduta accertata. Il rapporto con Sara prosegue nel registro relazioni.
 
 **Ultima verifica narrativa:** 23 dicembre 2026.
+
+### Verifica alla fine della Sessione 3 · 24 dicembre 2026, ore 00:18
+
+**Segrate è un filo emerso dalle azioni di Nicolò.** Le informazioni diurne hanno portato alla scelta di andarci con Martina. E-007–E-009 hanno conseguenze in corso per testimoni, soccorsi e feriti. Non subordinare il destino delle persone nel sottosuolo a una decisione del protagonista. La sorte del telefono di Martina e dell'auto di Alessia rimane aperta. Per limiti e fonti vedere [indizi](registri/MISTERI_E_INDIZI.md) e [sviluppi autonomi](registri/EVENTI_AUTONOMI.md).
+
+S-01, S-02 e S-03 restano preparate. Nessun elemento permette di identificarle con questa vicenda. La linea distinta del dossier 09 continua a essere controllata per prima.

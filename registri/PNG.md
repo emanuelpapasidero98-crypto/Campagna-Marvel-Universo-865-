@@ -10,3 +10,12 @@ Per ogni PNG, annotare il nome e rimandare alla scheda dedicata in caso di rilev
 - **A distanza:** Martina per messaggio, Giulia tramite anteprima del gruppo. Resta aperto il quesito precedente di Luca. Tutti e quattro erano già noti nella Sessione 1.
 - **Solo menzionati:** Chiara, amica di Sara in Erasmus, i familiari di Sara, i genitori di Nicolò. Non presumere incontri, conoscenze o comunicazioni ulteriori.
 - **Solo fuori scena:** Tommaso Rizzi e Giorgio Ventresca hanno agito in E-001 ed E-002. Profili nel dossier 09, stato in [eventi autonomi](EVENTI_AUTONOMI.md). Nessuno dei due è stato presentato a Nicolò o ai suoi conoscenti. Non trasferire loro il resto del roster.
+
+## Sessione 3 conclusa · 24 dicembre 2026, ore 00:18
+
+[Profili e voci](../04_NPG_E_DIALOGHI.md) · [Relazioni](RELAZIONI.md)
+
+- **Interazioni dirette.** Martina, il maresciallo, Marco Rinaldi, vigili del fuoco, Elena del 118, il collega e Silvia Mariani. L'uomo sentito dal sottosuolo resta senza nome e distinto da Rinaldi. Non si identificano gli altri quattro sulla sola base della testimonianza.
+- **A distanza.** Genitori di Nicolò al telefono, Sara in chat, Alessia al telefono e poi in ospedale con Martina. Nessuna successiva conversazione in presenza fra Alessia e Nicolò giocata.
+- **Menzioni.** Nonna, zia Roberta, zio Paolo, Mattia della terza C, padre di Alessia e Martina. Nessuna nuova interazione con Luca, Giulia o Chiara.
+- **Solo Master.** Rizzi e Ventresca hanno parlato. Bellini è destinataria di una richiesta circoscritta. In E-009 il secondo riscontro riguarda un vigile del fuoco, ma Mariani ha descritto a Nicolò soltanto un'altra persona intervenuta nei soccorsi. Nessuna identificazione con Rinaldi.

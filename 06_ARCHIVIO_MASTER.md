@@ -58,7 +58,16 @@ Un segreto non deve essere rivelato solo perché è stato preparato. Le informaz
 
 ## 3. Stato della campagna
 
-### Chiusura Sessione 2 · 23 dicembre 2026, ore 11:49
+### Chiusura Sessione 3 · 24 dicembre 2026, ore 00:18
+
+**Ripresa.** [Stato attuale](registri/STATO_ATTUALE.md) e [resoconto](sessioni/SESSIONE_03.md). Mariani ha posto una domanda in osservazione. L'eventuale racconto del filamento spetta a Nicolò. Nessun salto automatico fino a casa.
+
+1. **Arco delle origini.** E-004 e E-005 sostituiscono la proposta ancora aperta in E-002. Il contatto preliminare è avvenuto. Attendere cause concrete per le prossime decisioni. Nicolò ha incontrato un fenomeno straordinario ma non ha identificato il conflitto del dossier 09.
+2. **Segrate.** Vicenda emersa in gioco e attiva. Le ricerche delle persone nel sottosuolo, l'esposizione possibile e le conseguenze personali restano aperte. Consultare [indizi](registri/MISTERI_E_INDIZI.md) e [fatti fuori scena](registri/EVENTI_AUTONOMI.md). Nessuna origine predeterminata, nessun collegamento retroattivo.
+3. **Vite autonome.** S-01, S-02 e S-03 restano separate. Verificare quando passa tempo i soccorsi, le comunicazioni, gli impegni familiari e la gestione dell'auto. Non anticipare reazioni alla Vigilia. Cena di domenica confermata.
+4. **Informazioni.** E-009 è più preciso della comunicazione ricevuta da Nicolò. Martina e il maresciallo sono testimoni parziali. Neppure il personale sanitario sa automaticamente cosa è successo al guanto. Vedi [PNG](registri/PNG.md).
+
+### Stato storico alla chiusura della Sessione 2 · 23 dicembre 2026, ore 11:49
 
 - **Punto di ripresa:** esterno M1 Palestro. Sara è scesa. Il telefono vibra in tasca. Per i fatti accessibili a Nicolò vedere [stato attuale](registri/STATO_ATTUALE.md).
 - **Arco delle origini:** attivo fuori scena. E-001 ed E-002 hanno aperto uno scambio preliminare. Al momento del salvataggio la proposta di colloquio è senza conferma. Nessuna esposizione, contatto, indagine o scelta informata di Nicolò rispetto al conflitto centrale. Nessuna finestra a lui nota è scaduta.
@@ -85,13 +94,13 @@ Questa sezione distingue la storia che Nicolò sta vivendo dalle altre vicende c
 
 ### 4.1 Arco principale della campagna — le origini di Nicolò
 
-**Stato al 23 dicembre, ore 11:49:** iniziato fuori scena. Stato operativo in 09_PRIMO_ARCO_ORIGINI_NICOLO.md, sezione 11.
+**Stato al 24 dicembre, ore 00:18.** Attivo fuori scena, trattativa preliminare senza mandato. Stato operativo in 09_PRIMO_ARCO_ORIGINI_NICOLO.md, sezione 11.
 
 Il primo arco narrativo riguarda le origini di Nicolò. Ha una propria situazione iniziale, uno sviluppo, un'escalation, un climax e una conclusione riconoscibile, come una storia completa. La preparazione del Master definisce attori, motivazioni, obiettivi, risorse, limiti, conflitti, posta in gioco, informazioni disponibili e conseguenze plausibili.
 
 Questa struttura non è una sceneggiatura. Non stabilire una catena obbligatoria di incontri o scene, non imporre tappe e non proteggere un finale prestabilito. Le scelte di Nicolò possono modificare profondamente il percorso e l'esito, fino a rendere necessario cambiare direzione o chiudere l'arco in modo inatteso.
 
-La premessa, gli attori, il conflitto centrale, le fasi drammatiche alternative, le possibilità di origine e le condizioni di conclusione sono sviluppati nel dossier riservato 09_PRIMO_ARCO_ORIGINI_NICOLO.md. Il dossier non registra eventi già avvenuti e non autorizza a modificare la cronologia della prima sessione.
+La premessa, gli attori, il conflitto centrale, le fasi drammatiche alternative, le possibilità di origine e le condizioni di conclusione sono sviluppati nel dossier riservato 09_PRIMO_ARCO_ORIGINI_NICOLO.md. Gli aggiornamenti operativi del dossier sono datati. La preparazione non modifica gli eventi già giocati.
 
 Il tema delle origini non garantisce una trasformazione supereroistica. Non sono stati stabiliti poteri, origine, momento o condizioni di una possibile trasformazione; resta aperta anche la possibilità auspicata dal giocatore che Nicolò diventi il primo Spider-Man dell'Universo 865, senza che ciò sia un destino o un risultato garantito.
 
@@ -137,6 +146,8 @@ Quando una vicenda viene definita in modo concreto, registra soltanto ciò che s
 Non compilare schede per ogni dettaglio quotidiano: approfondisci ciò che ha conseguenze o può sostenere una continuità futura.
 
 ## 5. Organizzazioni e istituzioni
+
+**Sessione 3.** Sviluppi delle organizzazioni in E-004–E-009. Distinguere comunicazioni pubbliche, soccorsi e informazioni cliniche.
 
 **Sessione 2.** Nadir Biotecnologie è operativa fuori scena. Vedi [registro organizzazioni](registri/ORGANIZZAZIONI.md).
 
@@ -256,6 +267,12 @@ Non ogni evento deve essere straordinario o collegato a una trama. La quotidiani
 | 23/12, 10:52 | E-001 | Rizzi → Ventresca | Richiesta preliminare. | Riservata. |
 | 23/12, 11:21 | E-003 | Cronaca locale | Notifica sul boato letta alle 11:32. | Segnalazioni pubbliche, causa ignota. |
 | 23/12, 11:28 | E-002 | Ventresca → Rizzi | Richiesta di chiarimenti e proposta di telefonata. | Riservata. |
+| 23/12, 12:16–14:14 | E-004 | Rizzi e Ventresca | Telefonata preliminare, nessuna delega confermata. | Riservata. |
+| 23/12, 16:40 | E-005 | Rizzi → Bellini | Richiesta sui presidi fino al 6 gennaio. | Interna. |
+| 23/12, 18:25 | E-006 | Comune | Riapertura parziale prima del cedimento. | Pubblica. |
+| 23/12, 22:26–22:34 | E-007 | Testimoni e soccorsi | Cedimento e scoperta della sala. | Scoppio e crollo nei notiziari, dettagli non pubblici. |
+| 23/12, 22:35–22:47 | E-008 | Vigili del fuoco e carabinieri | Recupero di Rinaldi, altri esiti ignoti. | Feriti segnalati senza identificazione. |
+| 23/12, 22:50 – 24/12, 00:18 | E-009 | Soccorsi e ospedale | Confronto clinico. | Comunicazione sanitaria, solo parziale a Nicolò. |
 
 Aggiungere voci solo quando gli eventi sono stati effettivamente stabiliti nella continuity.
 

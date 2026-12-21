@@ -1,32 +1,37 @@
-# Stato attuale · Sessione 2 conclusa
+# Stato attuale · Sessione 3 conclusa
 
-**Mercoledì 23 dicembre 2026, ore 11:49 · Milano, corso Venezia, ingresso della M1 Palestro.**
+**Giovedì 24 dicembre 2026, ore 00:18 · San Raffaele, pronto soccorso, area di osservazione.**
 
-## Ripresa della Sessione 3
+## Ripresa della Sessione 4
 
-Nicolò è all'esterno, davanti alle scale. Sara è scesa e non è più in vista. Dall'altro lato della strada alcuni operai scaricano casse da un furgone. In lontananza si distinguono sirene di mezzi di soccorso. **Il telefono vibra nella tasca del cappotto. Nicolò non l'ha estratto.** Origine e contenuto della vibrazione sono ignoti. Nessun nesso accertato fra queste osservazioni. Nessuno spostamento o salto temporale dopo le 11:49.
+Nicolò è sul lettino dietro una tenda azzurra. La dott.ssa Silvia Mariani, seduta accanto a lui, ha riferito di un altro soccorritore con striature simili all'avambraccio e freddo localizzato. L'ultima battuta è sua.
 
-Alla ripresa lasciare al giocatore la prima azione. Non ripetere il saluto e non presupporre che Nicolò guardi il telefono, prenda la metro o contatti qualcuno.
+> «Nicolò, riesci a raccontarmi cos'hai visto dentro quella voragine?»
 
-## Nicolò
+**La risposta spetta al giocatore.** Nessun assenso, rifiuto, silenzio o gesto già giocato. Il salto temporale si è fermato a questa domanda. Nessuna dimissione o decisione sul rientro. Non collocare Martina o Alessia nel box senza un ingresso in scena.
 
-- 28 anni, milanese, studente al quarto anno di Giurisprudenza, fuori corso. Nessun potere, addestramento speciale, danno o condizione nuova. Nessun tiro in questa sessione.
-- Cappotto nero, maglioncino bianco a girocollo, sciarpa grigio chiaro, jeans blu e scarponcini marroni. Ha pagato 10,80 € per le due colazioni da Sprizzami. Saldo complessivo ignoto.
-- Nessun fenomeno sovrumano osservato direttamente. In edicola ha visto una notizia sul lavoro e i mutanti. Ha ricevuto da Sara il video non verificato della spiaggia. Alle 11:32 ha letto solo la notifica delle 11:21 sul boato di Segrate. Non ha aperto l'articolo. Dettagli nel [resoconto](../sessioni/SESSIONE_02.md).
+## Cosa sa e cosa ha detto
 
-## Rapporti e informazioni condivise
+- Nicolò ha visto i frammenti sospesi, gli impulsi, la sala sotto il parcheggio, il cilindro squarciato, la massa azzurra e i filamenti. Ha segnalato una sala e la probabile sopravvivenza di Rinaldi, poi recuperato vivo. Una voce distinta diceva «Eravamo in cinque». Sorte dei cinque ignota.
+- Ha sentito freddo alle dita mentre portava il guanto. Nel rialzarsi il guanto destro si è sfilato su un ferro. Il filamento ha raggiunto il guanto ormai sfilato, che è stato trascinato nella voragine. Non è accertato il contatto diretto con la pelle. Nicolò ricorda il filamento ma, per timore dichiarato dal giocatore, a Elena ha risposto di non sapere. Non ha riferito la dinamica del guanto ai sanitari.
+- Mariani conosce il riscontro clinico e il confronto con un altro caso. Non ha detto chi sia quella persona. Non attribuirle conoscenza delle cose taciute. Nessun potere, diagnosi straordinaria o causa stabiliti.
 
-- **Sara** studia Economia. L'anno scorso ha studiato occasionalmente con Nicolò e Martina. Ha iniziato a seguirlo su Instagram. Al termine dell'uscita ha ricambiato il desiderio di rivederlo, gli ha dato un bacio sulla guancia dopo l'abbraccio e ha detto che lo trova carino quando arrossisce. Gli ha chiesto di non raccontare proprio tutto a Martina. Interesse espresso da entrambi, nessuna relazione formalizzata. La terza uscita è stata evocata per scherzo, senza accordi.
-- **Martina** è amica di Nicolò dalle medie. Il 21 ha ricevuto il suo vocale sull'appuntamento del 23 e ha già reagito con entusiasmo. Oggi ha scritto a entrambi. Sara le ha confermato che erano ancora insieme e le ha promesso un caffè. Nicolò non le ha ancora risposto in scena. Martina non ha ricevuto in gioco il racconto del saluto o della cena concordata.
-- **Gruppo Procedura Civile - 2026.** Il 21 Luca ha chiesto se una consegna fosse per venerdì. Nessuna risposta di Nicolò giocata, nessuna scadenza confermata. Il 23 fra otto messaggi è visibile l'anteprima di Giulia sullo studio dopo Natale. Non presumere il contenuto degli altri.
+## Condizioni e oggetti
 
-## Impegni aperti
+- Spalla **sinistra** gonfia e dolente, braccio sostenuto, dolore attenuato dopo l'analgesico. Mariani riferisce radiografia senza fratture o lussazioni e TAC senza lesioni acute. Stordimento e udito ovattato dopo l'onda, perdita di coscienza incerta. Prelievo eseguito, risultati non comunicati.
+- Mano **destra** mobile, freddo persistente. Tre segni ramificati dalla base dell'indice verso il polso, cute integra, rossore attenuato.
+- Uscito con cappello di lana, scaldacollo, giubbotto pesante, guanti e scarponcini. Giubbotto sfilato in ambulanza, guanto destro perso. Chiavi ritrovate nel giubbotto. Telefono funzionante, pellicola crepata in alto a destra, silenzioso impostato. Il 43% è la lettura delle 22:47, non quella attuale. Ultimo uso nella chiamata con Alessia.
+- Spesa certa precedente di 10,80 € per le colazioni. Biglietto urbano fatto, importo e saldo ignoti. Nessun pagamento per l'auto.
 
-| Quando | Quanto concordato | Da verificare |
-|---|---|---|
-| 23 dicembre, pomeriggio | Sara ha detto che scriverà a Nicolò e proverà a prenotare. | Indirizzo, disponibilità e prenotazione. Deve anche fare la spesa per la Vigilia con la madre. |
-| Natale | Nicolò ha detto che sarà con i suoi, in sei. Ha scelto due pigiamoni per i genitori. | Nessun orario o spostamento giocato. |
-| Domenica 27 dicembre, sera | Nicolò e Sara hanno concordato una cena nel ristorante sui Navigli suggerito da lei. | Le 20:30 sono una proposta di Sara. Chi pagherà resta aperto. |
-| Senza scadenza | Martina vorrebbe un resoconto. Sara valuta due biglietti del Milan per suo padre. | Nessun obbligo di rispondere. Sara vuole controllare i turni del padre prima dell'acquisto. |
+## Persone e impegni
 
-Per gesti, battute e limiti delle conoscenze consultare [cronologia](CRONOLOGIA.md), [schede dei PNG](../04_NPG_E_DIALOGHI.md) e [resoconto della Sessione 2](../sessioni/SESSIONE_02.md).
+| Quando | Fatti confermati e questioni aperte |
+|---|---|
+| Ora | Martina, medicata allo zigomo destro, ha ricevuto controlli al San Raffaele. La sorella Alessia l'ha raggiunta. Telefono di Martina disperso con possibile video, borsa lasciata nella Fiat 500 grigia di Alessia, finestrini laterali rotti. Nicolò si è offerto di pagare. Alessia ha rinviato il discorso. |
+| Comunicazioni | Nicolò ha scelto di non avvisare subito i suoi. Nessuna comunicazione dell'incidente a genitori o Sara giocata. Sara ha scritto alle 21:48 e alle 22:19 del 23. Nessuna risposta serale giocata. Non presumere letture o notizie ricevute da altri. |
+| Vigilia, oggi | I genitori aspettano Nicolò **in mattinata**. Cena in quattro con la nonna. Il padre conta di prenderla alle 17. Lei resta a dormire, Nicolò prevedeva di tornare al monolocale. Le conseguenze dell'ospedale sui piani restano aperte. |
+| 25–27 dicembre | Pranzi dai genitori tutti e tre i giorni. Il 25 in sei, con la nonna, zia Roberta e zio Paolo. Due pigiamoni scelti per i genitori. |
+| Domenica 27, sera | Cena con Sara **prenotata per due alle 20:30 a nome di Sara**. Posizione su Alzaia Naviglio Grande già ricevuta. Chi paga resta aperto. Nessuna terza uscita fissata. |
+| Altro | Promessa a Martina di inoltrare aggiornamenti, caffè promesso da Sara a Martina, regalo per il padre di Sara da verificare. Gruppo Procedura Civile, quesito di Luca e anteprima di Giulia invariati. |
+
+[Resoconto](../sessioni/SESSIONE_03.md) · [Cronologia](CRONOLOGIA.md) · [Relazioni](RELAZIONI.md) · [Schede](../04_NPG_E_DIALOGHI.md) · [Tiri](TIRI.md)

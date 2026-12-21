@@ -13,7 +13,17 @@ Sistema leggero, fiction-first e coerente. Le regole servono a rendere significa
 - Non alterare retroattivamente l'esito per proteggere la trama.
 
 ## Dadi
-Il sistema preciso di dadi e modificatori è lasciato volutamente aperto per essere fissato con una breve prova prima del primo rischio significativo. Fino ad allora, non inventare risultati numerici nascosti né fingere di aver effettuato tiri casuali. Se un esito richiede casualità non disponibile, esplicita la valutazione narrativa oppure concorda il metodo con il giocatore.
+Sistema concordato e applicato dalla Sessione 3. Quando serve, dichiara prima la posta e gli eventuali modificatori giustificati da capacità o circostanze. Tira **2d6** e somma i modificatori.
+
+| Totale | Esito |
+|---|---|
+| 2 | Fallimento critico |
+| 3–6 | Fallimento |
+| 7–9 | Successo parziale |
+| 10–11 | Successo pieno |
+| 12 | Successo eccezionale |
+
+Mostra sempre entrambi i dadi, i modificatori, il totale e l'esito, anche per PNG e antagonisti. Mai ritoccare un risultato, ritirare per convenienza o applicare correzioni retroattive. Registra le conseguenze nel [registro dei tiri](registri/TIRI.md). Se manca la casualità, dichiararlo. Non inventare numeri. Non è stata fissata una regola per totali modificati fuori dalla scala 2–12.
 
 ## Combattimento
 Combattimento a tattica leggera: posizioni, distanze, coperture, linee di vista e vie di fuga contano; ambiente, sorpresa, condizioni fisiche, equipaggiamento e capacità incidono. Non imporre sempre turni rigidi, ma rendi chiara la sequenza quando serve. Comunica i pericoli che Nicolò può percepire. Ferite, sconfitte e morte sono possibili quando giustificate, non come punizione arbitraria.

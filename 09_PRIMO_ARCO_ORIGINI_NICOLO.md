@@ -8,7 +8,7 @@
 ## 1. Stato e funzione dell'arco
 
 **Tipo:** primo arco principale della campagna; storia delle origini di Nicolò.  
-**Stato alla fine della Sessione 2, 23 dicembre 2026, 11:49:** attivo fuori scena. Ingresso di Nicolò nella vicenda ancora aperto. Vedi § 11.  
+**Stato alla fine della Sessione 3, 24 dicembre 2026, 00:18.** Trattativa preliminare attiva fuori scena. Vedi § 11.
 **Area di riferimento:** Milano e hinterland lombardo, con possibili ricadute altrove soltanto se causate dagli sviluppi.  
 **Tono:** thriller urbano e umano che si apre progressivamente al sovrumano; alternanza di quotidianità, indagine, tensione, pericolo e meraviglia.  
 **Tema centrale:** responsabilità in una situazione in cui la verità è incompleta, il rischio è reale e le persone hanno interessi incompatibili.
@@ -252,7 +252,7 @@ Un seguito non è automatico. Se resta un filo aperto, potrà diventare una vice
 
 ---
 
-## 10. Stato di partenza e continuità
+## 10. Stato di partenza e continuità · quadro storico, aggiornamenti al § 11
 
 Alla chiusura della prima sessione:
 - Nicolò è sul pianerottolo di casa a Milano, lunedì 21 dicembre 2026 alle 12:39.
@@ -266,7 +266,9 @@ Il dossier non autorizza a modificare questi fatti né ad aggiungere indizi alla
 **Preparazione iniziale:** 21 dicembre 2026.
 
 
-## 11. Checkpoint operativo — 23 dicembre 2026, ore 10:52
+## 11. Checkpoint operativi
+
+### 23 dicembre 2026, ore 10:52
 
 Avvio del conflitto fuori scena: Rizzi ha richiesto una valutazione preliminare a Ventresca per un possibile trasferimento del progetto (E-001). Nessuna risposta accertata, nessun accordo o trasferimento, nessun coinvolgimento di Nicolò. Gli altri attori non hanno ricevuto nuove informazioni confermate. Consultare registri/EVENTI_AUTONOMI.md per lo sviluppo effettivo.
 
@@ -280,3 +282,9 @@ Ventresca ha risposto chiedendo chiarimenti sui poteri negoziali e proponendo un
 Lo scambio E-001/E-002 ha aperto una possibilità di trattativa. L'ultimo atto resta la risposta di Ventresca. Ricezione e decisione di Rizzi non accertate. Nessun contatto ulteriore assegnato a Bellini, Maffei o Nerli. Nessun accesso di Ventresca ai materiali. Alla prossima verifica valutare se e come Rizzi risponde in base alle sue risorse e all'autorità effettiva. Non dare per svolta la telefonata.
 
 La fase I dal punto di vista del protagonista non è ancora stabilita. Nicolò non ha incontrato gli attori né riconosciuto una pista del conflitto. Non classificare la mancata apertura di E-003 come rifiuto della vicenda. Nessun potere deciso, nessuna opportunità determinante già preclusa.
+
+### 24 dicembre, 00:18 · chiusura della Sessione 3
+
+[Eventi E-004 ed E-005](registri/EVENTI_AUTONOMI.md). Il colloquio delle 14 si è tenuto. Ventresca ha richiesto la conferma scritta dei limiti dell'incarico e i costi della custodia. Rizzi ha chiesto a Bellini i presidi necessari fino al 6 gennaio. Non c'è risposta accertata. Nessun mandato, trasferimento o nuovo accesso. Al prossimo controllo valutare disponibilità e motivazioni di Bellini, informazioni effettive di ciascun attore e tempi festivi.
+
+Rispetto al § 10, Nicolò è ora testimone di fenomeni anomali e ha affrontato conseguenze fisiche delle sue scelte. Non ha identificato Nadir, il progetto o i soggetti della trattativa. Non classificare Segrate come prova di esposizione a L-9 o tappa obbligata della fase I. Nessuna occasione relativa al conflitto centrale risulta consapevolmente rifiutata. Nessuna capacità attribuita.

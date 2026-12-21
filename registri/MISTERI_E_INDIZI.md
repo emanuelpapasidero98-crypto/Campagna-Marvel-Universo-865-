@@ -21,3 +21,18 @@ Alla chiusura della Sessione 1 non erano emersi indizi. In Sessione 2 Nicolò si
 | Segrate · E-003 | MilanoToday, notifica delle 11:21 letta alle 11:32. Segnalazioni di residenti per un boato nella zona industriale, accertamenti in corso. Nicolò ne parla a Sara e ripone il telefono senza aprire l'articolo. | L'esplosione è una domanda di Sara. Causa, danni e collegamenti ignoti. Non attribuire a Nicolò la lettura dell'articolo. |
 
 **Ultimo istante.** Sirene lontane, scarico delle casse e telefono che vibra sono percezioni distinte. Nessuna è di per sé una pista. Non stabilire retroattivamente un collegamento. Nessuno di questi elementi identifica agli occhi di Nicolò il conflitto del dossier 09.
+
+## Sessione 3 · al 24 dicembre 2026, 00:18
+
+La vibrazione a Palestro era l'aggiornamento di MilanoToday. Nicolò ha aperto l'articolo **dopo** il saluto e ha poi osservato il luogo in prima persona. Gli elementi della Sessione 2 restano datati al momento in cui erano noti.
+
+| Elemento | Riscontro | Limite |
+|---|---|---|
+| Primo boato | Articolo delle 11:47, testimone dei bancali, filmato di 37 s. La catena sale prima del rumore. Corriere delle 12:07, fotografia dell'auto rossa e del camion bianco. | Il filmato non riprende la salita dell'auto. Verifiche iniziali sulla rete del gas, causa ignota. Aneddoti sui motori fermi di Facebook non riscontrati. |
+| Vetri e catena | Nicolò e Martina vedono due frammenti sospesi, poi oscillazioni e sollevamento. Nicolò avverte pressione e vibrazione attraverso il guanto. | Striscia di rame compatibile con l'ipotesi di Martina sul lunotto. Nessuna prova del veicolo d'origine. Video di Martina iniziato, recuperabilità ignota. |
+| Due manifestazioni serali | Prima onda e cedimento. Poi moto verso la fenditura, trascinamento dell'Opel, lampo e ricaduta. Anche il maresciallo vede i vetri alzarsi. | Distinguere le due fasi serali dal boato della mattina. Ipotesi mutante, meteorite o altre spiegazioni non provate. |
+| Sala | Nicolò vede passerelle, porta deformata, cilindro squarciato, massa pulsante e frammenti in orbita. Una voce riferisce cinque persone. | Natura e gestore della struttura ignoti. Spegnimento apparente dalla strada, sicurezza non accertata. Rinaldi è un soccorritore caduto dopo la richiesta d'aiuto. |
+| Mano destra | Freddo prima della perdita del guanto. Scarica visibile sul guanto ormai sfilato. Tre segni ramificati, nessun sanguinamento, mobilità conservata. Elena e Mariani li osservano. | Meccanismo e durata ignoti. Nessuna prova del contatto diretto sulla pelle o di poteri. Nicolò ha taciuto il dettaglio a Elena. |
+| Confronto clinico | Mariani riferisce un altro soccorritore con striature all'avambraccio e freddo. | L'identità specifica in E-009 resta riservata. Nessuna esposizione comune dimostrata. |
+
+Non sono emersi elementi che colleghino l'incidente al dossier 09, all'operaio veronese o al filmato della spiaggia. Il dubbio di Nicolò su Mantova non riscrive il titolo già letto.

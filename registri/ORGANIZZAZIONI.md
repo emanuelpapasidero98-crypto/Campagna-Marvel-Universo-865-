@@ -11,3 +11,11 @@ Nessuna organizzazione coinvolta alla chiusura della prima sessione. Nella secon
 - **Atti confermati.** Rizzi ha chiesto una valutazione preliminare a Ventresca. Quest'ultimo ha chiesto chi abbia potere di trattare e ha proposto un colloquio. Vedi E-001 ed E-002.
 - **Limiti.** Nessun mandato, accordo, passaggio di materiali o accesso ai dati. Non risulta che il resto del personale sia al corrente dello scambio. Nessun collegamento accertato con il boato.
 - **Nicolò.** Nessun incontro, informazione o rapporto con l'impresa. Il coinvolgimento nella vicenda non è pubblico.
+
+## Aggiornamento · 24 dicembre 2026, 00:18
+
+- **Nadir e interlocutori.** E-004 ed E-005. Ventresca e Rizzi hanno svolto il colloquio preliminare. Mancano conferma dei poteri negoziali e stima di custodia. Rizzi ha chiesto a Bellini solo i presidi necessari fino al 6 gennaio. Nessuna adesione o consegna. Nicolò non ne sa nulla.
+- **Comune di Segrate.** L'avviso di riapertura parziale precede il cedimento serale. Non usare quella cartina come stato della viabilità dopo E-007.
+- **Carabinieri e vigili del fuoco.** La pattuglia presidia la strada. Il maresciallo ordina di arretrare e tenta di chiedere l'evacuazione fra interferenze. I pompieri recuperano Rinaldi e cercano altri accessi. La voce sulla gamba e sul gruppo di cinque è una testimonianza. Nessuna attribuzione di proprietà della sala.
+- **118 e San Raffaele.** Le osservazioni di Elena seguono Nicolò nel percorso di cura. E-009 arriva al pronto soccorso. Non propagare informazioni cliniche a media, parenti o altri attori senza un canale.
+- **Cronaca pubblica.** I notiziari riferiscono un secondo scoppio, crollo, feriti fra le forze dell'ordine ed evacuazione delle aziende limitrofe. Non confermano al pubblico la natura della sala o i nomi dei feriti.

@@ -5,7 +5,7 @@ Repository di riferimento per una campagna narrativa Play by Chat ambientata in 
 ## Avvio rapido
 Leggere nell'ordine: 00_MASTER.md, 01_AMBIENTAZIONE.md, 02_NICOLO_FERRI.md, 03_REGOLE_DI_GIOCO.md, 04_NPG_E_DIALOGHI.md e 05_CONTINUITA.md.
 
-La Sessione 2 è conclusa. Prima della Sessione 3 consultare lo [stato attuale](registri/STATO_ATTUALE.md), la [cronologia](registri/CRONOLOGIA.md) e il [resoconto della Sessione 2](sessioni/SESSIONE_02.md). Punto di ripresa al 23 dicembre 2026, ore 11:49, M1 Palestro. Non avviare una nuova scena finché il giocatore non dà il via esplicito.
+**Sessione 3 conclusa.** Per la Sessione 4 leggere [stato attuale](registri/STATO_ATTUALE.md), [cronologia](registri/CRONOLOGIA.md), [resoconto della Sessione 3](sessioni/SESSIONE_03.md), [schede dei PNG](04_NPG_E_DIALOGHI.md) e archivio Master. Riprendere il 24 dicembre 2026 alle 00:18, al San Raffaele. La domanda di Mariani è in sospeso. Attendere il via del giocatore e lasciare a lui la prima risposta.
 
 ## Struttura
 - 00_MASTER.md — istruzioni e priorità del Master.
@@ -20,7 +20,7 @@ La Sessione 2 è conclusa. Prima della Sessione 3 consultare lo [stato attuale](
 - 09_PRIMO_ARCO_ORIGINI_NICOLO.md — dossier di preparazione del primo arco narrativo, riservato al Master.
 - 10_SOTTOTRAME_AUTONOME.md — sottotrame opzionali e metodo per gli incontri emergenti, riservato al Master.
 - 11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md — simulazione causale del mondo, decisioni autonome, gestione del tempo e checkpoint, riservato al Master.
-- registri/ — stato vivo della campagna.
+- registri/ — stato vivo della campagna e [registro dei tiri](registri/TIRI.md).
 - sessioni/ — resoconti delle sessioni concluse.
 - modelli/ — modelli vuoti da duplicare quando servono.
 

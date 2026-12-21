@@ -38,3 +38,9 @@ Nicolò abita in un monolocale a Milano. È amico di Martina dalle medie. Nel gr
 Durante l'uscita con Sara ha detto che i genitori gli pagano le spese, che ha proseguito gli studi anche per inerzia e che considera sua la responsabilità della scelta. Ha citato il carabiniere come esempio di lavoro pratico, senza dichiarare una decisione professionale. Ha accennato a una passata delusione, senza raccontarne i dettagli. Non dedurre ulteriori precedenti o una posizione definitiva sui rapporti sentimentali.
 
 Alla chiusura della Sessione 2 non sono emerse capacità nuove. Per appuntamenti, risorse, abbigliamento e posizione fa fede [lo stato attuale](registri/STATO_ATTUALE.md).
+
+## Aggiornamento del 24 dicembre 2026, ore 00:18
+
+Nicolò ha assistito direttamente a fenomeni anomali a Segrate. Ha coperto Martina, cercato di afferrare Rinaldi e avvisato i soccorritori della sua posizione. Sono scelte giocate, senza attribuzione automatica di competenze o cambiamenti di personalità. Nessuna capacità sovrumana dimostrata.
+
+È in osservazione al San Raffaele. Spalla sinistra ferita e sostenuta, mano destra mobile ma fredda con tre segni ramificati. Resta a lui la decisione di raccontare o meno ciò che ha visto. Per condizioni, oggetti e impegni consultare lo [stato attuale](registri/STATO_ATTUALE.md), per gli esiti il [registro dei tiri](registri/TIRI.md).
