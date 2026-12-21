@@ -8,7 +8,7 @@
 ## 1. Stato e funzione dell'arco
 
 **Tipo:** primo arco principale della campagna; storia delle origini di Nicolò.  
-**Stato al 21 dicembre 2026, ore 12:39:** preparato, non ancora iniziato nella finzione.  
+**Stato alla fine della Sessione 2, 23 dicembre 2026, 11:49:** attivo fuori scena. Ingresso di Nicolò nella vicenda ancora aperto. Vedi § 11.  
 **Area di riferimento:** Milano e hinterland lombardo, con possibili ricadute altrove soltanto se causate dagli sviluppi.  
 **Tono:** thriller urbano e umano che si apre progressivamente al sovrumano; alternanza di quotidianità, indagine, tensione, pericolo e meraviglia.  
 **Tema centrale:** responsabilità in una situazione in cui la verità è incompleta, il rischio è reale e le persone hanno interessi incompatibili.
@@ -263,7 +263,7 @@ Alla chiusura della prima sessione:
 
 Il dossier non autorizza a modificare questi fatti né ad aggiungere indizi alla prima sessione. La prima occasione narrativa deve emergere dopo il punto temporale raggiunto, con modalità coerenti con il seguito del gioco.
 
-**Ultima revisione:** 21 dicembre 2026.
+**Preparazione iniziale:** 21 dicembre 2026.
 
 
 ## 11. Checkpoint operativo — 23 dicembre 2026, ore 10:52
@@ -273,3 +273,10 @@ Avvio del conflitto fuori scena: Rizzi ha richiesto una valutazione preliminare 
 ### 23 dicembre, ore 11:28 — E-002
 
 Ventresca ha risposto chiedendo chiarimenti sui poteri negoziali e proponendo una telefonata alle 14. Rizzi non ha ancora confermato. Nessun mandato conferito. Vedi registri/EVENTI_AUTONOMI.md.
+
+
+### 23 dicembre, ore 11:49 — chiusura della Sessione 2
+
+Lo scambio E-001/E-002 ha aperto una possibilità di trattativa. L'ultimo atto resta la risposta di Ventresca. Ricezione e decisione di Rizzi non accertate. Nessun contatto ulteriore assegnato a Bellini, Maffei o Nerli. Nessun accesso di Ventresca ai materiali. Alla prossima verifica valutare se e come Rizzi risponde in base alle sue risorse e all'autorità effettiva. Non dare per svolta la telefonata.
+
+La fase I dal punto di vista del protagonista non è ancora stabilita. Nicolò non ha incontrato gli attori né riconosciuto una pista del conflitto. Non classificare la mancata apertura di E-003 come rifiuto della vicenda. Nessun potere deciso, nessuna opportunità determinante già preclusa.

@@ -56,7 +56,16 @@ Non trasferire automaticamente informazioni tra questi livelli.
 
 Un segreto non deve essere rivelato solo perché è stato preparato. Le informazioni emergono tramite indizi, testimonianze, documenti, eventi e conseguenze plausibili. Gli indizi possono essere incompleti, ambigui o contraddittori. Non tutte le piste devono necessariamente essere risolvibili.
 
-## 3. Stato iniziale della continuity
+## 3. Stato della campagna
+
+### Chiusura Sessione 2 · 23 dicembre 2026, ore 11:49
+
+- **Punto di ripresa:** esterno M1 Palestro. Sara è scesa. Il telefono vibra in tasca. Per i fatti accessibili a Nicolò vedere [stato attuale](registri/STATO_ATTUALE.md).
+- **Arco delle origini:** attivo fuori scena. E-001 ed E-002 hanno aperto uno scambio preliminare. Al momento del salvataggio la proposta di colloquio è senza conferma. Nessuna esposizione, contatto, indagine o scelta informata di Nicolò rispetto al conflitto centrale. Nessuna finestra a lui nota è scaduta.
+- **Linee autonome:** nessuna delle tre sottotrame preparate attivata. Il rapporto con Sara si è evoluto autonomamente. Non dedurre collegamenti dalle notizie o dalla sequenza delle percezioni a Palestro.
+- **Separazione delle informazioni:** il giocatore può sapere che l'arco è partito fuori scena. Nicolò non ne conosce soggetti o circostanze. Per gli attori consultare i registri degli eventi e delle organizzazioni.
+
+### Stato storico alla chiusura della Sessione 1
 
 **Data di riferimento:** 21 dicembre 2026, ore 12:39 (Milano).
 
@@ -66,7 +75,7 @@ Il contesto storico generale fino al 21 dicembre 2026 è definito in `08_STORIA_
 
 Nicolò Ferri è uno studente universitario di Giurisprudenza, 28 anni, al quarto anno e fuori corso. All'inizio della campagna non possiede poteri, addestramento speciale o conoscenze privilegiate.
 
-Ultima posizione nota: pianerottolo del proprio palazzo a Milano. Ha ricevuto un messaggio di Luca nel gruppo WhatsApp universitario, ancora senza risposta.
+Posizione alla fine della Sessione 1: pianerottolo del proprio palazzo a Milano. Ha ricevuto un messaggio di Luca nel gruppo WhatsApp universitario, ancora senza risposta.
 
 Appuntamento concordato: caffè con Sara, mercoledì 23 dicembre 2026 alle 10:30, al bar Sprizzami in centro a Milano. L'appuntamento è un impegno narrativo possibile, non un evento garantito: la decisione di rispettarlo spetta al giocatore.
 
@@ -76,9 +85,9 @@ Questa sezione distingue la storia che Nicolò sta vivendo dalle altre vicende c
 
 ### 4.1 Arco principale della campagna — le origini di Nicolò
 
-**Stato:** dossier drammatico definito in 09_PRIMO_ARCO_ORIGINI_NICOLO.md; arco preparato ma non ancora iniziato nella finzione.
+**Stato al 23 dicembre, ore 11:49:** iniziato fuori scena. Stato operativo in 09_PRIMO_ARCO_ORIGINI_NICOLO.md, sezione 11.
 
-Il primo arco narrativo sarà quello delle origini di Nicolò. Avrà una propria situazione iniziale, uno sviluppo, un'escalation, un climax e una conclusione riconoscibile, come una storia completa. La preparazione del Master dovrà definire attori, motivazioni, obiettivi, risorse, limiti, conflitti, posta in gioco, informazioni disponibili e conseguenze plausibili.
+Il primo arco narrativo riguarda le origini di Nicolò. Ha una propria situazione iniziale, uno sviluppo, un'escalation, un climax e una conclusione riconoscibile, come una storia completa. La preparazione del Master definisce attori, motivazioni, obiettivi, risorse, limiti, conflitti, posta in gioco, informazioni disponibili e conseguenze plausibili.
 
 Questa struttura non è una sceneggiatura. Non stabilire una catena obbligatoria di incontri o scene, non imporre tappe e non proteggere un finale prestabilito. Le scelte di Nicolò possono modificare profondamente il percorso e l'esito, fino a rendere necessario cambiare direzione o chiudere l'arco in modo inatteso.
 
@@ -129,7 +138,7 @@ Non compilare schede per ogni dettaglio quotidiano: approfondisci ciò che ha co
 
 ## 5. Organizzazioni e istituzioni
 
-**Stato iniziale:** nessuna organizzazione segreta specifica è stata ancora stabilita come elemento canonico della campagna.
+**Sessione 2.** Nadir Biotecnologie è operativa fuori scena. Vedi [registro organizzazioni](registri/ORGANIZZAZIONI.md).
 
 Per ogni organizzazione futura registrare:
 - Nome e natura.
@@ -220,7 +229,7 @@ I seguenti personaggi sono stati creati per dare al mondo una prima presenza ori
 - Nessun personaggio è stato assegnato a Milano come presenza costante o come incontro garantito.
 - Non esiste ancora una squadra che riunisca questi personaggi, né una rete che li colleghi tutti.
 - Le rivalità canoniche non sono trasferite in automatico. Ogni rapporto nell'Universo 865 deve avere una causa e una storia proprie.
-- Non sono state create nuove organizzazioni né una trama portante attraverso questo lavoro: restano materia dei punti successivi.
+- Il roster originario non stabiliva da solo alcuna organizzazione o trama. Per gli sviluppi successivi si vedano il dossier 09 e gli eventi E-001 ed E-002.
 - Per i personaggi Marvel ricorrenti, verificare caratterizzazione e riferimenti sulle fonti indicate in `07_FONTI_E_RIFERIMENTI_MARVEL.md`, senza importare in blocco gli eventi dei fumetti.
 
 ## 7. Eventi del mondo
@@ -244,6 +253,9 @@ Non ogni evento deve essere straordinario o collegato a una trama. La quotidiani
 | Data | Evento | Soggetti coinvolti | Conseguenze | Stato della conoscenza pubblica |
 |---|---|---|---|---|
 | 21/12/2026 | Prima sessione conclusa; nessun evento sovrumano o mistero è emerso nella vita di Nicolò. | Nicolò, Martina, Sara e conoscenti universitari | Stato iniziale della campagna. | Nessun fatto straordinario da registrare. |
+| 23/12, 10:52 | E-001 | Rizzi → Ventresca | Richiesta preliminare. | Riservata. |
+| 23/12, 11:21 | E-003 | Cronaca locale | Notifica sul boato letta alle 11:32. | Segnalazioni pubbliche, causa ignota. |
+| 23/12, 11:28 | E-002 | Ventresca → Rizzi | Richiesta di chiarimenti e proposta di telefonata. | Riservata. |
 
 Aggiungere voci solo quando gli eventi sono stati effettivamente stabiliti nella continuity.
 

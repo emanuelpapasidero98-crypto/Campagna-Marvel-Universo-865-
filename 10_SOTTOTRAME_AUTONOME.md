@@ -190,4 +190,8 @@ Per ogni linea attivata, annotare:
 
 Aggiornare i registri quando una vicenda cambia davvero. Le possibilità preparate ma non attivate restano in questo dossier e non devono essere presentate come eventi già accaduti.
 
-**Ultima revisione:** 21 dicembre 2026.
+### Verifica alla fine della Sessione 2 · 23 dicembre, 11:49
+
+S-01, S-02 e S-03 rimangono preparate. La notizia sull'operaio veronese e il filmato della spiaggia non identificano i soggetti di queste linee. Nessuna attivazione, scadenza o occasione perduta accertata. Il rapporto con Sara prosegue nel registro relazioni.
+
+**Ultima verifica narrativa:** 23 dicembre 2026.

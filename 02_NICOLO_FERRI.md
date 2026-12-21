@@ -29,3 +29,12 @@ Il Master può creare autonomamente, senza anticiparli, abitazione, situazione q
 
 ## Crescita
 Nicolò non è destinato a diventare un supereroe. Poteri o capacità straordinarie non sono garantiti e, se dovessero emergere, dovranno derivare da circostanze e sviluppi giocati. La crescita può includere competenze ordinarie, esperienze, relazioni e conoscenze, senza imporre al giocatore una caratterizzazione.
+
+
+## Elementi emersi in gioco al 23 dicembre 2026
+
+Nicolò abita in un monolocale a Milano. È amico di Martina dalle medie. Nel gruppo universitario di procedura civile ci sono anche Luca e Giulia.
+
+Durante l'uscita con Sara ha detto che i genitori gli pagano le spese, che ha proseguito gli studi anche per inerzia e che considera sua la responsabilità della scelta. Ha citato il carabiniere come esempio di lavoro pratico, senza dichiarare una decisione professionale. Ha accennato a una passata delusione, senza raccontarne i dettagli. Non dedurre ulteriori precedenti o una posizione definitiva sui rapporti sentimentali.
+
+Alla chiusura della Sessione 2 non sono emerse capacità nuove. Per appuntamenti, risorse, abbigliamento e posizione fa fede [lo stato attuale](registri/STATO_ATTUALE.md).

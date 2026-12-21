@@ -30,7 +30,7 @@ Non trasformare automaticamente un evento autonomo in una trama destinata a incr
 
 ## Stato iniziale
 
-La prima sessione è stata giocata, ma non è stato ancora fissato alcun evento autonomo significativo. Gli eventi vissuti da Nicolò sono registrati in `registri/CRONOLOGIA.md` e non vanno riclassificati come autonomi senza una ragione. Aggiungere qui soltanto sviluppi del mondo o dei PNG avvenuti indipendentemente dal protagonista.
+Alla chiusura della prima sessione non erano stati fissati eventi autonomi significativi. Gli eventi vissuti da Nicolò sono registrati in `registri/CRONOLOGIA.md` e non vanno riclassificati come autonomi senza una ragione. Aggiungere qui soltanto sviluppi del mondo o dei PNG avvenuti indipendentemente dal protagonista.
 
 ## Sviluppi – 23 dicembre 2026
 
@@ -39,3 +39,11 @@ La prima sessione è stata giocata, ma non è stato ancora fissato alcun evento 
 - **E-002 — 23 dicembre, ore 11:28.** Ventresca legge la richiesta E-001. Per capire chi può impegnare l'impresa prima di dedicare tempo alla valutazione, risponde a Rizzi chiedendo chi sia autorizzato a trattare e propone una breve telefonata per le 14. Nessuna conferma della telefonata, nessun accesso ai dati. Solo Ventresca ha certamente letto lo scambio completo. Nessuna conseguenza pubblica.
 
 - **E-003 — 23 dicembre, notifica delle 11:21, letta alle 11:32.** MilanoToday riporta segnalazioni di residenti per un boato nella zona industriale di Segrate. Ora del rumore, causa e danni non accertati. Nessun collegamento stabilito con altre vicende. Nicolò ne legge il titolo e lo riferisce a Sara.
+
+## Chiusura della Sessione 2 · 23 dicembre, ore 11:49
+
+- Sequenza oraria del 23: E-001 alle 10:52, notifica E-003 alle 11:21, E-002 alle 11:28, lettura della notifica da parte di Nicolò alle 11:32. Gli identificativi seguono la registrazione, non l'ordine temporale.
+- **Arco principale.** Ultima azione confermata E-002. Non risulta ancora che Rizzi abbia letto o accettato la proposta. Le 14 sono un orario proposto fra gli attori, non una scadenza per Nicolò. Nessuna ulteriore iniziativa stabilita, nessuna occasione identificabile persa dal protagonista.
+- **Contatti autonomi fra PNG.** Martina ha scritto a Sara alle 11:17 e a Nicolò alle 11:18 e 11:19. Sara ha mostrato lo scambio e risposto davanti a Nicolò. Dettagli nel registro relazioni. La telefonata al ristorante e le commissioni del pomeriggio restano intenzioni.
+- **Altre linee.** S-01, S-02 e S-03 restano preparate. Le notizie e il filmato sono censiti in MISTERI_E_INDIZI.md. Nessun nesso dimostrato e nessuna nuova linea attivata per analogia.
+- **Limite temporale.** La simulazione si ferma alle 11:49. Nessuna azione ulteriore attribuita a chi è uscito di scena.
