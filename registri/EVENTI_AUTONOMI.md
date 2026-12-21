@@ -1,7 +1,29 @@
 # Registro eventi autonomi — riservato al Master
 
-Annotare sviluppi del mondo e dei PNG che avvengono indipendentemente da Nicolò e che potrebbero avere conseguenze future. Non è necessario registrare ogni attività ordinaria: selezionare solo ciò che ha rilevanza per la continuità.
+Annotare gli sviluppi del mondo e dei PNG che avvengono indipendentemente da Nicolò e che potrebbero avere conseguenze future. Non è necessario registrare ogni attività ordinaria: selezionare gli eventi che modificano uno stato, aprono o chiudono un'opportunità, cambiano una relazione o possono incidere sulla continuity.
 
-Per ogni voce indicare data, soggetti coinvolti, causa, sviluppo, conseguenze e chi ne è a conoscenza. Non trasformare automaticamente un evento autonomo in una trama destinata a incrociare Nicolò.
+## Cadenza di controllo
 
-La prima sessione è stata giocata, ma non è stato ancora fissato alcun evento autonomo significativo. Gli eventi vissuti da Nicolò sono registrati in registri/CRONOLOGIA.md e non vanno riclassificati come autonomi senza una ragione. Aggiungere qui soltanto sviluppi del mondo o dei PNG avvenuti indipendentemente dal protagonista.
+Il Master verifica le vicende autonome dopo ogni risposta del giocatore e svolge un checkpoint complessivo almeno ogni circa due risposte. Il controllo viene anticipato dopo salti temporali, cambi di scena rilevanti, lunghe pause nella finzione o decisioni importanti di PNG e organizzazioni.
+
+La cadenza è un promemoria per controllare, non un timer narrativo: non aggiungere eventi solo perché sono trascorse due risposte. Il tempo in gioco, le motivazioni, le informazioni, le risorse e le possibilità concrete degli attori determinano se qualcosa può evolvere. Se nulla cambia in modo plausibile, il registro resta invariato.
+
+Gli sviluppi significativi vanno annotati quando avvengono o quando vengono definiti dal Master, senza attendere la fine di molte sessioni. Non interrompere la scena per aggiornare il registro e non trasferire informazioni riservate ai registri accessibili al giocatore.
+
+## Dati da registrare
+
+Per ogni voce indicare, quando pertinenti:
+- Data e ora dell'evento (distinte dalla data in cui Nicolò ne viene a conoscenza).
+- Soggetti coinvolti e luogo/area.
+- Causa e informazioni disponibili agli attori.
+- Decisione o azione autonoma.
+- Esito effettivo e conseguenze.
+- Stato della vicenda e prossime possibilità, senza fissare una sequenza obbligatoria.
+- Chi conosce il fatto: soggetti coinvolti, istituzioni, pubblico, Nicolò o solo Master.
+- Riferimenti ai fili narrativi, agli archi o alle schede PNG interessate.
+
+Non trasformare automaticamente un evento autonomo in una trama destinata a incrociare Nicolò. Non retrodatare sviluppi per farli sembrare già pianificati e non trasformare ogni incontro ordinario in un indizio.
+
+## Stato iniziale
+
+La prima sessione è stata giocata, ma non è stato ancora fissato alcun evento autonomo significativo. Gli eventi vissuti da Nicolò sono registrati in `registri/CRONOLOGIA.md` e non vanno riclassificati come autonomi senza una ragione. Aggiungere qui soltanto sviluppi del mondo o dei PNG avvenuti indipendentemente dal protagonista.
