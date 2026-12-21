@@ -269,3 +269,7 @@ Il dossier non autorizza a modificare questi fatti né ad aggiungere indizi alla
 ## 11. Checkpoint operativo — 23 dicembre 2026, ore 10:52
 
 Avvio del conflitto fuori scena: Rizzi ha richiesto una valutazione preliminare a Ventresca per un possibile trasferimento del progetto (E-001). Nessuna risposta accertata, nessun accordo o trasferimento, nessun coinvolgimento di Nicolò. Gli altri attori non hanno ricevuto nuove informazioni confermate. Consultare registri/EVENTI_AUTONOMI.md per lo sviluppo effettivo.
+
+### 23 dicembre, ore 11:28 — E-002
+
+Ventresca ha risposto chiedendo chiarimenti sui poteri negoziali e proponendo una telefonata alle 14. Rizzi non ha ancora confermato. Nessun mandato conferito. Vedi registri/EVENTI_AUTONOMI.md.
