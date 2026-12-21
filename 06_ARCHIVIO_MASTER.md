@@ -96,6 +96,15 @@ Le situazioni che Nicolò può incontrare esplorando il mondo possono avere dime
 
 Non ogni evento occasionale deve diventare un filo narrativo. Non ogni filo deve diventare un arco. Non ogni arco deve essere scoperto o completato da Nicolò. Un incontro ordinario può rimanere semplicemente un incontro ordinario.
 
+### 4.3 Sottotrame preparate
+
+Le linee iniziali e il metodo per gli incontri emergenti sono raccolti in 10_SOTTOTRAME_AUTONOME.md. Al riferimento temporale del 21 dicembre 2026, ore 12:39, sono state preparate tre possibilità:
+- S-01 — Le chiavi degli altri: arco realistico di quartiere a Milano.
+- S-02 — La frequenza che manca: filo narrativo mutante nel Nord Italia.
+- S-03 — Quello che il mare restituisce: possibile arco soprannaturale lungo la costa ligure.
+
+**Stato di tutte e tre:** preparate, non ancora attivate nella continuity giocata. Non sono stati stabiliti eventi scatenanti già avvenuti, incontri con Nicolò o legami con l'arco principale. Consultare il dossier 10 per attori, conflitti, possibili accessi e regole di sviluppo. Non anticiparne i contenuti al giocatore.
+
 ### 4.3 Vicende autonome del mondo
 
 Il mondo contiene attività, interessi e conflitti che non dipendono dalla presenza di Nicolò. Eroi, antagonisti, organizzazioni, istituzioni e persone comuni possono perseguire obiettivi distinti, ottenere risultati, fallire, cambiare alleanze o concludere le proprie vicende fuori dalla sua esperienza.
@@ -299,6 +308,12 @@ Il primo arco, intitolato internamente **Il costo dell'impossibile**, è stato s
 Sono stati definiti attori e motivazioni, fra cui Nadir Biotecnologie, Mara Bellini, Tommaso Rizzi e Andrea Maffei, con possibili ruoli per Giorgio Ventresca e Ilaria Nerli. Nessuno di questi personaggi è stato introdotto nella storia di Nicolò. La preparazione non stabilisce un evento già accaduto, non modifica la mattinata del 21 dicembre e non coinvolge automaticamente Martina, Sara, Luca o Giulia.
 
 La possibile origine di Nicolò resta aperta: nessun potere, esito biologico, identità o contatto con il campione è garantito o predeterminato. La vicenda può cambiare radicalmente in base alle scelte del giocatore o proseguire e concludersi fuori scena se Nicolò non vi prende parte.
+
+### Decisione 5 — sottotrame e priorità dell'arco principale (21 dicembre 2026)
+
+Sono state preparate tre sottotrame iniziali, documentate in 10_SOTTOTRAME_AUTONOME.md: una vicenda sociale e urbana a Milano, un filo narrativo relativo a una persona mutante nel Nord Italia e una vicenda soprannaturale sulla costa ligure. Sono possibilità narrative distinte e opzionali; nessuna è stata avviata retroattivamente o collegata al primo arco.
+
+È stata esplicitata una regola di tenuta narrativa: l'arco principale delle origini resta la linea di riferimento e deve essere monitorato a ogni risposta e ricontrollato per primo durante i checkpoint. Le sottotrame possono occupare il centro del gioco quando il giocatore le sceglie, ma non sostituiscono né cancellano la trama principale. La priorità riguarda la continuità e l'attenzione del Master, non l'obbligo di far avanzare la trama o di trascinare Nicolò verso di essa a ogni scena.
 
 ## 11. Nota operativa
 
