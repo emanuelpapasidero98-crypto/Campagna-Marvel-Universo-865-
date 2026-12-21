@@ -237,6 +237,12 @@ Annotare qui le decisioni che vincolano gli sviluppi futuri, specificando data e
 
 ---
 
+### Decisione 1 — primo ecosistema di personaggi (21 dicembre 2026)
+
+È stato definito un nucleo iniziale di dieci personaggi Marvel, insieme a tre personaggi originali. Il roster non costituisce una squadra e non implica una trama comune, incontri con Nicolò o legami automatici fra i suoi membri. Nessuna nuova organizzazione è stata istituita in questa fase.
+
+È esclusa ogni incarnazione preesistente di Spider-Man. Il giocatore auspica che Nicolò possa diventare il primo Spider-Man dell'Universo 865, ma l'esito resta aperto e non garantito; nessun potere o origine è stato deciso in anticipo.
+
 ## 11. Nota operativa
 
 Questo archivio parte volutamente con pochi elementi segreti già definiti: la prima sessione ha introdotto una quotidianità ordinaria e non ha ancora rivelato fenomeni straordinari. Non retrodatare complotti, organizzazioni o collegamenti con i PNG già introdotti solo per dare l'impressione che tutto fosse pianificato.
