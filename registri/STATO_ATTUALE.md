@@ -7,9 +7,9 @@
 Nicolò Ferri, 28 anni, milanese, studente di Giurisprudenza al quarto anno fuori corso. Persona comune, senza poteri o addestramento speciale. Aspetto e limiti di controllo definiti in 02_NICOLO_FERRI.md.
 
 ## Posizione e tempo
-- Ultima posizione confermata: tavolino del bar Sprizzami, Milano centro.
-- Ultimo momento giocato: mercoledì 23 dicembre 2026, circa ore 10:52.
-- Nicolò ha terminato la sua colazione con Sara; lei gli propone di fare due passi mentre deve acquistare il regalo di Natale per il padre. La scelta spetta al giocatore.
+- Ultima posizione confermata: davanti a un'edicola nei pressi di Sprizzami, Milano centro.
+- Ultimo momento giocato: mercoledì 23 dicembre 2026, circa ore 10:57.
+- Nicolò ha accettato di accompagnare Sara verso corso Vittorio Emanuele; si sono fermati all'edicola a discutere di una notizia sui mutanti.
 - Impegni e scadenze universitarie: non ancora definiti in dettaglio.
 
 ## Situazione attuale
@@ -29,7 +29,7 @@ Il messaggio ricevuto da Nicolò alla fine della prima sessione proveniva da Luc
 - **Nicolò ↔ Luca / Giulia:** conoscenti del gruppo universitario; interazioni finora limitate alla chat collettiva.
 
 ## Impegni e appuntamenti
-- **Mercoledì 23 dicembre 2026, ore 10:30:** appuntamento al bar Sprizzami in corso; colazione conclusa. Sara propone una passeggiata, deve ancora acquistare il regalo per suo padre. Nicolò aveva offerto la colazione; pagamento non ancora giocato.
+- **Mercoledì 23 dicembre 2026, ore 10:30:** appuntamento al bar Sprizzami concluso; Nicolò ha pagato 10,80 euro. Sara ha proposto una passeggiata e Nicolò ha accettato. Lei deve acquistare un regalo per il padre e ha detto che offrirà lei la prossima volta.
 - Martina ha chiesto a Nicolò di raccontarle com'è andato l'incontro con Sara.
 
 ## Continuità della sessione 2
@@ -42,10 +42,10 @@ Il messaggio ricevuto da Nicolò alla fine della prima sessione proveniva da Luc
 ## Misteri, organizzazioni ed eventi sovrumani
 - Nessun mistero o indizio sovrumano introdotto.
 - Nessuna organizzazione coinvolta.
-- Nessun evento sovrumano osservato o conosciuto da Nicolò.
+- Nessun fenomeno sovrumano osservato direttamente. Nicolò ha letto il titolo e il sommario di una notizia su un operaio veronese allontanato dalla mansione dopo aver manifestato capacità mutanti. Il caso è oggetto di dibattito su discriminazioni e dichiarazione durante le visite di idoneità; nessun ulteriore dettaglio accertato dal PG. Sara ricorda una notizia televisiva del giorno precedente e riferisce una discussione con suo padre, favorevole all'obbligo di dichiarazione all'assunzione. Lei è scettica rispetto a un obbligo indiscriminato, non sa di aver mai conosciuto mutanti e scherza sul desiderio di teletrasportarsi. Nicolò dice di essere affascinato dai mutanti pur non seguendo le notizie.
 
 ## Condizioni e risorse
 - Nessuna ferita o condizione particolare registrata.
-- Nessuna risorsa significativa consumata.
+- Spesa registrata: 10,80 euro per entrambe le colazioni.
 
 Aggiornare solo con eventi avvenuti o confermati. Non inventare dettagli biografici, cognomi, rapporti o retroscena non stabiliti in gioco.
