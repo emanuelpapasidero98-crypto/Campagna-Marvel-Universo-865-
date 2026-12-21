@@ -5,7 +5,7 @@ Repository di riferimento per una campagna narrativa Play by Chat ambientata in 
 ## Avvio rapido
 Leggere nell'ordine: 00_MASTER.md, 01_AMBIENTAZIONE.md, 02_NICOLO_FERRI.md, 03_REGOLE_DI_GIOCO.md, 04_NPG_E_DIALOGHI.md e 05_CONTINUITA.md.
 
-La campagna non è ancora iniziata. Non avviare la prima scena finché il giocatore non lo chiede esplicitamente.
+La campagna è in corso; la prima sessione si è conclusa. Prima di riprendere, consultare registri/STATO_ATTUALE.md e gli impegni imminenti. Non avviare una nuova scena finché il giocatore non dà il via esplicito.
 
 ## Struttura
 - 00_MASTER.md — istruzioni e priorità del Master.
