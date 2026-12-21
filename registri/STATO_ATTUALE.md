@@ -7,7 +7,7 @@
 Nicolò Ferri, 28 anni, milanese, studente di Giurisprudenza al quarto anno fuori corso. Persona comune, senza poteri o addestramento speciale. Aspetto e limiti di controllo definiti in 02_NICOLO_FERRI.md.
 
 ## Posizione e tempo
-- Mercoledì 23 dicembre 2026, circa 11:30 (stima). Passeggiata al laghetto dei Giardini Indro Montanelli. Sara e Nicolò si sono parlati della reciproca attrazione. Cena confermata, nessuna relazione definita. Per le confidenze su biblioteca, Martina e passato di Nicolò vedi cronologia.
+- Mercoledì 23 dicembre 2026, poco dopo le 11:32. Passeggiata al laghetto dei Giardini Indro Montanelli. Sara e Nicolò si sono parlati della reciproca attrazione. Cena confermata, nessuna relazione definita. Per le confidenze su biblioteca, Martina e passato di Nicolò vedi cronologia.
 - Sara deve ancora verificare con la madre i turni del padre prima di acquistare i biglietti del Milan.
 - Sara ha inoltrato a Nicolò su WhatsApp il video della spirale di sabbia. Autenticità e cause ignote. Vedi cronologia del 23 dicembre.
 - Impegni e scadenze universitarie: non ancora definiti in dettaglio.
@@ -34,6 +34,8 @@ Il messaggio ricevuto da Nicolò alla fine della prima sessione proveniva da Luc
 - Martina ha chiesto a Nicolò di raccontarle com'è andato l'incontro con Sara.
 
 ## Continuità della sessione 2
+- Martina ha scritto a entrambi. Sara ha mostrato a Nicolò i messaggi ricevuti e ha scherzato su un finto litigio. Nicolò le ha chiesto di evitare lo scherzo. Sara ha iniziato a seguirlo su Instagram.
+- Nicolò ha visto solo la notifica di MilanoToday sul boato segnalato a Segrate e l’ha riferita a Sara. Nessuna causa nota. Nessuna indagine intrapresa.
 - Martina era già stata avvisata da Nicolò dell'appuntamento (21 dicembre, 12:10–12:14) e ha reagito con entusiasmo; ha chiesto un resoconto dopo l'incontro. Non ripetere la scoperta o attribuirle ignoranza di questo fatto.
 - Sara studia Economia; le interessavano aziende e mercati, ma trova difficili formule ed esami. Avrebbe considerato Psicologia o comunicazione; da piccola voleva fare la veterinaria, ma non sopportava neppure di vedere le punture del suo gatto.
 - Sara è arrivata prima, aveva già preso un cappuccino; ha ordinato cornetto alla crema e succo d'arancia. Nicolò ha consumato bombolone e cappuccino. Ha offerto la colazione. Si sono salutati con abbraccio e due baci ricambiati.
