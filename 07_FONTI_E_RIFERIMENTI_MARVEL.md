@@ -93,6 +93,10 @@ I personaggi non devono parlare tutti con la stessa voce. La caratterizzazione d
 
 ## 5. Continuità fumettistica e Universo 865
 
+- La continuità di riferimento predefinita è **Earth-616**, nella sua tradizione fumettistica. Quando una scena, un personaggio o un evento richiede un riferimento preciso, individuare il periodo e la versione pertinente invece di presumere che tutte le epoche siano perfettamente uniformi.
+- Earth-616 è la base, non una gabbia: per arricchire la caratterizzazione è possibile attingere a interpretazioni significative di altri autori, epoche e, con cautela, altre versioni del personaggio. Questi elementi vanno usati come ispirazione interpretativa, non trasferiti automaticamente nella biografia o nella continuity di Earth-616.
+- Mantenere riconoscibili identità, motivazioni fondamentali, relazioni e tratti distintivi del personaggio. Le differenze fra interpretazioni possono suggerire sfumature, contraddizioni e possibilità recitative, ma non devono produrre un personaggio incoerente o una fusione indistinta di versioni incompatibili.
+- Quando un dettaglio specifico proviene da un'altra realtà o adattamento, verificarne la provenienza e decidere consapevolmente se adottarlo nell'Universo 865. Se viene adottato, registrarlo come adattamento della campagna.
 - La base di riferimento è la Marvel dei **fumetti**, non il Marvel Cinematic Universe.
 - Non presumere che ogni personaggio debba essere nella stessa situazione della più recente pubblicazione: definire una versione e un momento di riferimento coerenti con l'Universo 865.
 - Gli universi alternativi sono distinti. Un dettaglio di una realtà non va attribuito a Earth-616 o a un'altra realtà senza verifica.
