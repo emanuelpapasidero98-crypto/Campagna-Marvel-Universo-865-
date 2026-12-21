@@ -10,4 +10,4 @@ Per ogni mistero rilevante, distinguere:
 
 Non forzare una soluzione e non rendere ogni dettaglio un indizio. Alcuni misteri possono restare irrisolti.
 
-Al momento la campagna non è iniziata: nessun mistero è registrato.
+La prima sessione si è conclusa senza misteri o indizi sovrumani introdotti nell'esperienza di Nicolò. Non risultano quindi misteri o piste attive da registrare in questo documento. La mancanza di voci non significa che il mondo non contenga aspetti ignoti: indica soltanto che non sono ancora stati stabiliti elementi da seguire in questo registro.
