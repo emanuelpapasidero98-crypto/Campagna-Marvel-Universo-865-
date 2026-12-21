@@ -7,9 +7,8 @@
 Nicolò Ferri, 28 anni, milanese, studente di Giurisprudenza al quarto anno fuori corso. Persona comune, senza poteri o addestramento speciale. Aspetto e limiti di controllo definiti in 02_NICOLO_FERRI.md.
 
 ## Posizione e tempo
-- Ultima posizione confermata: all'ingresso di un negozio sportivo in corso Vittorio Emanuele II, Milano.
-- Ultimo momento giocato: mercoledì 23 dicembre 2026, ore 11:05 circa (stima).
-- Sara pensa a due biglietti per andare a vedere il Milan con suo padre. Nicolò ha apprezzato l'idea pur dicendo che il calcio gli piace poco. I due scherzano ancora sulla definizione di «bravo ragazzo».
+- Mercoledì 23 dicembre 2026, circa 11:10 (stima). In cammino a braccetto verso i giardini di Porta Venezia. Vedi cronologia per esitazione, chiarimento e reazioni reciproche.
+- Sara deve ancora verificare con la madre i turni del padre prima di acquistare i biglietti del Milan.
 - Sara ha inoltrato a Nicolò su WhatsApp il video della spirale di sabbia. Autenticità e cause ignote. Vedi cronologia del 23 dicembre.
 - Impegni e scadenze universitarie: non ancora definiti in dettaglio.
 
@@ -30,6 +29,7 @@ Il messaggio ricevuto da Nicolò alla fine della prima sessione proveniva da Luc
 - **Nicolò ↔ Luca / Giulia:** conoscenti del gruppo universitario; interazioni finora limitate alla chat collettiva.
 
 ## Impegni e appuntamenti
+- **Domenica 27 dicembre 2026, sera:** cena proposta da Nicolò e accettata da Sara. Luogo e ora da definire. Sara vorrebbe offrire, Nicolò ha risposto «vediamo chi offrirà».
 - **Mercoledì 23 dicembre 2026, ore 10:30:** appuntamento al bar Sprizzami concluso; Nicolò ha pagato 10,80 euro. Sara ha proposto una passeggiata e Nicolò ha accettato. Lei deve acquistare un regalo per il padre e ha detto che offrirà lei la prossima volta.
 - Martina ha chiesto a Nicolò di raccontarle com'è andato l'incontro con Sara.
 
