@@ -17,6 +17,7 @@ La campagna è in corso; la prima sessione si è conclusa. Prima di riprendere, 
 - 08_STORIA_E_CRONOLOGIA_UNIVERSO_865.md — storia pregressa, divergenze storiche e quadro del mondo nel 2026.
 - 09_PRIMO_ARCO_ORIGINI_NICOLO.md — dossier di preparazione del primo arco narrativo, riservato al Master.
 - 10_SOTTOTRAME_AUTONOME.md — sottotrame opzionali e metodo per gli incontri emergenti, riservato al Master.
+- 11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md — simulazione causale del mondo, decisioni autonome, gestione del tempo e checkpoint, riservato al Master.
 - registri/ — stato vivo della campagna.
 - modelli/ — modelli vuoti da duplicare quando servono.
 
