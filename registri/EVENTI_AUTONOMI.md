@@ -35,3 +35,5 @@ La prima sessione è stata giocata, ma non è stato ancora fissato alcun evento 
 ## Sviluppi – 23 dicembre 2026
 
 - **E-001 — ore 10:52, hinterland milanese.** Rizzi, preoccupato dalle difficoltà finanziarie dell'impresa e dai tempi del periodo festivo, invia a Ventresca una richiesta di valutazione preliminare per un possibile trasferimento del progetto, chiedendo disponibilità per un colloquio riservato. Non allega dati sperimentali né consegna materiali. Ventresca non ha ancora risposto. Conoscenza: Rizzi e destinatario della comunicazione (ricezione non ancora accertata); non pubblica, Nicolò ignaro. Conseguenza: primo contatto operativo, nessun accordo concluso. Riferimento: dossier 09. Le altre linee preparate rimangono invariate al checkpoint.
+
+- **E-002 — 23 dicembre, ore 11:28.** Ventresca legge la richiesta E-001. Per capire chi può impegnare l'impresa prima di dedicare tempo alla valutazione, risponde a Rizzi chiedendo chi sia autorizzato a trattare e propone una breve telefonata per le 14. Nessuna conferma della telefonata, nessun accesso ai dati. Solo Ventresca ha certamente letto lo scambio completo. Nessuna conseguenza pubblica.
