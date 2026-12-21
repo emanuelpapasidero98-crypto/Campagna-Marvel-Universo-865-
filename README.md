@@ -14,6 +14,7 @@ La campagna è in corso; la prima sessione si è conclusa. Prima di riprendere, 
 - 03_REGOLE_DI_GIOCO.md — risoluzione, rischio, combattimenti e crescita.
 - 04_NPG_E_DIALOGHI.md — autonomia, psicologia e voce dei personaggi non giocanti.
 - 05_CONTINUITA.md — metodo di registrazione e aggiornamento.
+- 08_STORIA_E_CRONOLOGIA_UNIVERSO_865.md — storia pregressa, divergenze storiche e quadro del mondo nel 2026.
 - registri/ — stato vivo della campagna.
 - modelli/ — modelli vuoti da duplicare quando servono.
 
