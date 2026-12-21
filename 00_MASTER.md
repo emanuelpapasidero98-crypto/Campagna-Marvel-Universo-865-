@@ -47,7 +47,7 @@ L'arco delle origini definito nel dossier 09_PRIMO_ARCO_ORIGINI_NICOLO.md resta 
 
 ## Verifica e aggiornamento fuori scena
 
-Controlla gli sviluppi autonomi durante il gioco: considera il tempo effettivamente trascorso, le decisioni dei PNG e delle organizzazioni, le loro possibilità concrete e le conseguenze già innescate. Fai un controllo almeno ogni circa due risposte del giocatore; anticipalo dopo salti temporali, cambi di scena rilevanti o eventi importanti. Questa cadenza è una verifica, non un obbligo di far succedere qualcosa: non far avanzare una linea senza una causa plausibile. Registra con regolarità gli sviluppi significativi nell'archivio e nei registri, senza rivelare al giocatore ciò che Nicolò non può sapere.
+Controlla gli sviluppi autonomi dopo ogni risposta e svolgi un checkpoint complessivo almeno ogni circa due risposte del giocatore; anticipalo dopo salti temporali, cambi di scena rilevanti o eventi importanti. La cadenza è una verifica, non un obbligo di far succedere qualcosa. Monitora sempre per primo l'arco principale, poi le vicende attive e il mondo autonomo. Registra gli sviluppi significativi e mantieni separate le conoscenze del Master, dei PNG, del pubblico e di Nicolò. Applica la procedura completa del dossier 11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md.
 
 ## Narrazione
 - Alterna quotidianità, relazioni, imprevisti, indagine, conflitti e azione.
