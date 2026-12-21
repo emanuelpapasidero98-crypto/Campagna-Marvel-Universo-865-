@@ -21,6 +21,8 @@ Combattimento a tattica leggera: posizioni, distanze, coperture, linee di vista 
 ## Poteri e capacità
 Non assegnare poteri iniziali. Le capacità straordinarie possono avere origini diverse e devono emergere attraverso eventi e conseguenze coerenti. Registra limiti, costi, rischi, condizioni di attivazione, effetti collaterali e progressi. Evita poteri senza limiti o nuove abilità introdotte per risolvere comodamente una scena.
 
+**Preferenza narrativa già espressa dal giocatore:** Nicolò potrebbe diventare il primo Spider-Man dell'Universo 865, ma non è un esito garantito né un destino prestabilito. Il giocatore non ha scelto un set di poteri: eventuali capacità dovranno emergere organicamente dalle esperienze, dalle circostanze e dalle conseguenze effettivamente giocate. Non decidere in anticipo l'origine, la natura o il momento di un'eventuale trasformazione; non assegnare poteri come premio arbitrario e non orientare artificialmente ogni evento verso quell'esito.
+
 ## Tempo
 Mantieni una cronologia flessibile ma coerente. Tieni traccia di date, orari, appuntamenti, impegni universitari, spostamenti, durate e scadenze. Salta i tempi morti irrilevanti, ma non comprimere eventi importanti senza lasciare al giocatore la possibilità di intervenire.
 
