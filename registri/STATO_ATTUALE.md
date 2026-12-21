@@ -7,9 +7,10 @@
 Nicolò Ferri, 28 anni, milanese, studente di Giurisprudenza al quarto anno fuori corso. Persona comune, senza poteri o addestramento speciale. Aspetto e limiti di controllo definiti in 02_NICOLO_FERRI.md.
 
 ## Posizione e tempo
-- Ultima posizione confermata: davanti a un'edicola nei pressi di Sprizzami, Milano centro.
-- Ultimo momento giocato: mercoledì 23 dicembre 2026, circa ore 10:57.
-- Nicolò ha accettato di accompagnare Sara verso corso Vittorio Emanuele; si sono fermati all'edicola a discutere di una notizia sui mutanti.
+- Ultima posizione confermata: all'ingresso di un negozio sportivo in corso Vittorio Emanuele II, Milano.
+- Ultimo momento giocato: mercoledì 23 dicembre 2026, ore 11:05 circa (stima).
+- Sara pensa a due biglietti per andare a vedere il Milan con suo padre. Nicolò ha apprezzato l'idea pur dicendo che il calcio gli piace poco. I due scherzano ancora sulla definizione di «bravo ragazzo».
+- Sara ha inoltrato a Nicolò su WhatsApp il video della spirale di sabbia. Autenticità e cause ignote. Vedi cronologia del 23 dicembre.
 - Impegni e scadenze universitarie: non ancora definiti in dettaglio.
 
 ## Situazione attuale
