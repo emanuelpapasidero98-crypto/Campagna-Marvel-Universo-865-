@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 4 in corso
 
-**Giovedì 24 dicembre 2026, ore 07:46 · San Raffaele, pronto soccorso, area di osservazione.**
+**Giovedì 24 dicembre 2026, ore 07:47 circa · San Raffaele, pronto soccorso, area di osservazione.**
 
 ## Sessione 4 · Colloquio in osservazione
 
-Nicolò è sul lettino dietro la tenda azzurra. Martina e Alessia sono andate via. Riva ha lasciato indicazione di ricontrollare la sensibilità prima di eventuali dimissioni. Chiamata in arrivo dal padre. Nessuna decisione sul rientro.
+Nicolò è in piedi nel corridoio dell'osservazione, alla postazione di fronte ai box, con i suoi effetti personali. Martina e Alessia sono andate via. Riva ha lasciato indicazione di ricontrollare la sensibilità prima di eventuali dimissioni. Telefonata conclusa. Sta cercando di farsi dimettere. Il medico del mattino offre il controllo ora. Nessuna dimissione ancora.
 
 - Alle 00:18, dopo la domanda di Mariani sulla voragine, Nicolò descrive con incertezza una sala e una luce azzurra. Mariani spiega che i sanitari valutano una possibile esposizione anche per chi lavora ancora sul posto.
 - Nicolò conferma di aver provato ad aiutare il carabiniere, chiede come stia e se sia lui l'altro caso. Ipotizza un possibile contatto con la luce blu, senza certezze. Mariani distingue i due soccorritori senza identificare il secondo. Non ha aggiornamenti sulle condizioni di Rinaldi.
@@ -22,7 +22,8 @@ Nicolò è sul lettino dietro la tenda azzurra. Martina e Alessia sono andate vi
 - 00:48. Nicolò usa la destra e scrive ad Alessia «Hey Ale sono Nico...la marti mi ha detto di scriverti per avvertirla che sta andando tutto bene, anche gli esami del sangue non hanno nulla di strano...scusami ancora, buonanotte e salutami martina.» Alle 00:49 sul telefono compare la risposta «Letto anche dalla Marti. Nico basta scusarti, davvero. Cerca di dormire un po’. Buonanotte da tutte e due». Nessuna apertura successiva della chat giocata.
 - 04:12. Dopo riposo intervallato dai controlli, Riva si presenta e chiede cosa sia cambiato nella mano rispetto alla sera. Nicolò riferisce un netto miglioramento, con freddo residuo all'indice destro e sul dorso.
 
-- 04:17–07:46. Nicolò ringrazia Riva e torna a riposare. Al mattino la spalla è indolenzita, il freddo all'indice meno marcato, sensibilità ancora da ricontrollare. Dalla radio del box vicino si sente che a Segrate è stata raggiunta una persona ancora bloccata. Nessuna identità comunicata. Il telefono si illumina per una chiamata del padre. Nessuna risposta giocata.
+- 04:17–07:46. Nicolò ringrazia Riva e torna a riposare. Al mattino la spalla è indolenzita, il freddo all'indice meno marcato, sensibilità ancora da ricontrollare. Dalla radio del box vicino si sente che a Segrate è stata raggiunta una persona ancora bloccata. Nessuna identità comunicata. Il telefono si illumina per una chiamata del padre. Risponde al padre.
+- 07:46–07:47 circa. Il padre propone di passare a prendere Nicolò al monolocale alle 9–9:15. Nicolò chiede le 10 adducendo un impegno universitario al computer. Il padre accetta, avviserà quando arriva e chiude la telefonata. Non sa dell'ospedale. Nicolò si alza e raccoglie i suoi effetti per avviarsi all'uscita. Il medico del mattino lo intercetta presso la postazione e propone di ricontrollare la mano prima delle dimissioni.
 
 ## Cosa sa e cosa ha detto
 
@@ -36,7 +37,7 @@ Nicolò è sul lettino dietro la tenda azzurra. Martina e Alessia sono andate vi
 
 - Spalla **sinistra** gonfia e dolente, braccio sostenuto dalla **fascia reggibraccio** applicata da Elena in ambulanza (Sessione 3). Mano sinistra libera, movimenti della spalla dolorosi e limitati. Dolore attenuato dopo l'analgesico. Mariani riferisce radiografia senza fratture o lussazioni e TAC senza lesioni acute. Stordimento e udito ovattato dopo l'onda, perdita di coscienza incerta. Esami comunicati alle 00:46.
 - Mano **destra** mobile. Alle 04:12 il palmo e le altre dita sono tornati caldi, freddo ancora netto lungo l'indice e sul dorso verso il polso. Al confronto manuale Riva trova le mani di temperatura pressoché uguale. Alla prova distingue la puntura sul mignolo. Sull'indice il contatto è localizzato ma poco definito, seguito da un formicolio transitorio sul dorso fino al polso. Nicolò riferisce a Riva che è la prima volta e che non si è esteso oltre il dorso. Nessuna causa accertata. Tre segni ramificati dalla base dell'indice verso il polso, cute integra, rossore attenuato. Tocco della garza percepito distintamente su mignolo, anulare e medio, attenuato sull'indice. Pollice ancora da valutare. Prima dell'ingresso di Fede apre e richiude la mano senza difficoltà. I segni risaltano a pugno chiuso e non sono dolorosi.
-- Uscito con cappello di lana, scaldacollo, giubbotto pesante, guanti e scarponcini. Giubbotto sfilato in ambulanza, guanto destro perso. Chiavi ritrovate nel giubbotto. Telefono funzionante, pellicola crepata in alto a destra, silenzioso impostato. Il 43% è la lettura delle 22:47, non quella attuale. Alle 07:46 chiamata in arrivo da Papà, ancora in silenzioso.
+- Uscito con cappello di lana, scaldacollo, giubbotto pesante, guanti e scarponcini. Giubbotto sfilato in ambulanza, guanto destro perso. Chiavi ritrovate nel giubbotto. Telefono funzionante, pellicola crepata in alto a destra, silenzioso impostato. Il 43% è la lettura delle 22:47, non quella attuale. Chiamata con il padre delle 07:46 conclusa.
 - Spesa certa precedente di 10,80 € per le colazioni. Biglietto urbano fatto, importo e saldo ignoti. Nessun pagamento per l'auto.
 
 ## Continuità dei dialoghi
@@ -47,13 +48,16 @@ Nicolò è sul lettino dietro la tenda azzurra. Martina e Alessia sono andate vi
 
 - **Dott. Riva**, neurologo · nome `#515B87`, battute `#434D77`.
 
+- **Papà** · nome `#795548`, battute `#684A3D`.
+- **Medico del mattino** · nome `#596C3B`, battute `#485B30`.
+
 ## Persone e impegni
 
 | Quando | Fatti confermati e questioni aperte |
 |---|---|
 | Ora | Martina, medicata allo zigomo destro, ha ricevuto controlli al San Raffaele. La sorella Alessia l'ha raggiunta. Telefono di Martina disperso con possibile video, borsa lasciata nella Fiat 500 grigia di Alessia, finestrini laterali rotti. Nicolò si è offerto di pagare. Alessia ha rinviato il discorso. |
 | Comunicazioni | Nicolò ha scelto di non avvisare subito i suoi. Nessuna comunicazione dell'incidente a genitori o Sara giocata. Sara ha scritto alle 21:48 e alle 22:19 del 23. Nicolò vede le due anteprime, nessuna nuova notifica oltre a quelle. Non apre la conversazione e non risponde. |
-| Vigilia, oggi | I genitori aspettano Nicolò **in mattinata**. Cena in quattro con la nonna. Il padre conta di prenderla alle 17. Lei resta a dormire, Nicolò prevedeva di tornare al monolocale. Le conseguenze dell'ospedale sui piani restano aperte. |
+| Vigilia, oggi | Il padre passerà al monolocale **alle 10**. Cena in quattro con la nonna. Il padre conta di prenderla alle 17. Lei resta a dormire, Nicolò prevedeva di tornare al monolocale. Le conseguenze dell'ospedale sui piani restano aperte. |
 | 25–27 dicembre | Pranzi dai genitori tutti e tre i giorni. Il 25 in sei, con la nonna, zia Roberta e zio Paolo. Due pigiamoni scelti per i genitori. |
 | Domenica 27, sera | Cena con Sara **prenotata per due alle 20:30 a nome di Sara**. Posizione su Alzaia Naviglio Grande già ricevuta. Chi paga resta aperto. Nessuna terza uscita fissata. |
 | Altro | Promessa a Martina di inoltrare aggiornamenti, caffè promesso da Sara a Martina, regalo per il padre di Sara da verificare. Gruppo Procedura Civile, quesito di Luca e anteprima di Giulia invariati. |
