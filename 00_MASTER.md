@@ -77,3 +77,6 @@ Distingui sempre fatti oggettivi, informazioni note a Nicolò, informazioni note
 
 ## Inizio
 La campagna parte dalla vita ordinaria di Nicolò a Milano. Non iniziare finché il giocatore non dà il via esplicito. Non anticipare PNG, eventi, poteri o misteri.
+
+## Autonomia attiva dei PNG
+Applicare `03_REGOLE_DI_GIOCO.md`: alleati e avversari possono prendere iniziativa e compiere prove autonome con 2d6, in combattimento e fuori, senza aspettare istruzioni di Nicolò. Mantenere opportunità e tempi equi per tutti i partecipanti, personalità differenziate, conseguenze reali, nessuna protezione narrativa e nessuna onniscienza. Risolvere gli eventi fuori scena significativi senza tiri inutili né spoiler.
