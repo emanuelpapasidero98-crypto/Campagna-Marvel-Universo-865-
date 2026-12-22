@@ -49,5 +49,6 @@ Registro degli eventi confermati, in ordine temporale.
 | 00:46–00:49 | Mariani riferisce esami del sangue nel complesso buoni e richiesta di consulenza neurologica. Nicolò scrive ad Alessia. | Box 6 | Risposta di Alessia consegnata. Nicolò prova a riposare. |
 | 04:12 | Dopo alcune ore di riposo arriva il neurologo Riva. | Box 6 | Consulto all'inizio. Nessuna decisione sulle dimissioni. |
 | 04:12–04:17 circa | Nicolò descrive il miglioramento. Al confronto tattile Riva trova le mani pressoché alla stessa temperatura. Durante la prova all'indice compare per la prima volta un breve formicolio sul dorso. | Box 6 | Da ricontrollare la sensibilità prima delle eventuali dimissioni. |
+| 04:17–07:46 | Nicolò ringrazia Riva e torna a riposare. Al mattino si sente un notiziario su una persona raggiunta sotto il piazzale a Segrate. | Box 6 | Chiamata del padre in arrivo sul cellulare silenzioso, nessuna risposta giocata. |
 
 Aggiornare solo con eventi avvenuti o confermati. Distinguere la data dell'evento dalla data in cui Nicolò ne viene a conoscenza, se differenti.
