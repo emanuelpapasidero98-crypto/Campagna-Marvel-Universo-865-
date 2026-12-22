@@ -20,6 +20,7 @@ Leggere nell'ordine: 00_MASTER.md, 01_AMBIENTAZIONE.md, 02_NICOLO_FERRI.md, 03_R
 - 09_PRIMO_ARCO_ORIGINI_NICOLO.md — dossier di preparazione del primo arco narrativo, riservato al Master.
 - 10_SOTTOTRAME_AUTONOME.md — sottotrame opzionali e metodo per gli incontri emergenti, riservato al Master.
 - 11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md — simulazione causale del mondo, decisioni autonome, gestione del tempo e checkpoint, riservato al Master.
+- 12_INTERFACCE_IMMERSIVE.md — stile grafico ibrido MCU + fumetto moderno e interfacce diegetiche interattive.
 - registri/ — stato vivo della campagna e [registro dei tiri](registri/TIRI.md).
 - sessioni/ — resoconti delle sessioni concluse.
 - modelli/ — modelli vuoti da duplicare quando servono.
