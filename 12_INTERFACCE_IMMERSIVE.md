@@ -24,5 +24,14 @@ Usare 05_CONTINUITA.md e registri/STATO_ATTUALE.md come fonti primarie per dati 
 ## Stato specifico alla chiusura della Sessione 3
 Telefono funzionante, pellicola crepata in alto a destra, modalità silenziosa. Percentuale 43% riferita alle 22:47 del 23 dicembre, non attuale. Ultimo utilizzo nella chiamata con Alessia. Sara ha scritto alle 21:48 e 22:19 del 23 dicembre; non inventare il testo né una lettura o risposta se non risultano dalle cronache. Non modificare la scena sospesa al San Raffaele per introdurre questa funzionalità.
 
+
+## Dadi interattivi e combattimenti
+- Il sistema ufficiale resta quello di `03_REGOLE_DI_GIOCO.md`: **2d6 lanciati insieme**, mostrando separatamente il risultato del primo e del secondo dado, somma, eventuali modificatori ed esito secondo le soglie già definite. Non sostituire il sistema con un singolo d6 o un d20.
+- Quando è Nicolò a compiere una prova, il **giocatore preme personalmente «Lancia 2D6»** su un pannello interattivo. Prima del tiro, il Master comunica posta in gioco e modificatori applicabili. Il pannello permette di comunicare il risultato al Master; il tiro diventa ufficiale solo dopo la sua acquisizione e registrazione. Evitare ripetizioni arbitrarie della stessa prova; non ritoccare mai i risultati.
+- Un generatore casuale nell'interfaccia non è di per sé certificato o verificabile esternamente: non promettere garanzie tecniche inesistenti. Se l'interfaccia non è disponibile, concordare un metodo alternativo trasparente senza inventare tiri.
+- Per prove di PNG o antagonisti, mantenere la trasparenza dei due dadi e il registro come previsto dalle regole.
+- Nei combattimenti complessi si possono mostrare pannelli tattici consultabili con distanze, coperture, pericoli percepibili, condizioni e un breve registro degli eventi. Aggiornarli in base agli eventi giocati; non rivelare dati nascosti né ridurre le azioni del giocatore a pulsanti obbligatori.
+- Nessun pannello deve rallentare inutilmente uno scontro semplice. L'ambiente reagisce causalmente, gli avversari agiscono secondo capacità e obiettivi propri, e la vittoria può dipendere da obiettivi diversi dall'abbattere i nemici.
+
 ## Manutenzione
 Conservare questa guida come specifica stabile. Aggiornare solo i registri quando cambiano fatti o stato del dispositivo. In caso di vincoli tecnici della chat, ripiegare sulla descrizione narrativa senza interrompere la sessione.
