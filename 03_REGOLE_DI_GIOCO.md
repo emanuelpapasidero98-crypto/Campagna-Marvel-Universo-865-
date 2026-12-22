@@ -18,17 +18,23 @@ Un fallimento significativo stabilisce l'esito di **quel tentativo in quelle con
 Registra **solo i fallimenti che lasciano un vincolo durevole** nel registro canonico pertinente (stato attuale, PNG/relazioni, misteri o tiri), specificando obiettivo, esito e quale mutamento consentirebbe di riprovare, se determinabile senza inventare fatti. Non creare un archivio parallelo, non imporre tiri per tentativi ovvi e non trasformare ogni errore in un divieto permanente.
 
 ## Dadi
-Sistema concordato e applicato dalla Sessione 3. Quando serve, dichiara prima la posta e gli eventuali modificatori giustificati da capacità o circostanze. Tira **2d6** e somma i modificatori.
+Sistema concordato e applicato dalla Sessione 3, con chiarimento delle soglie approvato successivamente. Quando serve, dichiara prima la posta e gli eventuali modificatori giustificati da capacità o circostanze. Tira **2d6** e somma i modificatori. Distingui sempre **risultato naturale** (somma dei due dadi) e **totale modificato**.
 
-| Totale | Esito |
+**Prove ordinarie senza opposizione o CD specifica:**
+
+| Condizione | Esito |
 |---|---|
-| 2 | Fallimento critico |
-| 3–6 | Fallimento |
-| 7–9 | Successo parziale |
-| 10–11 | Successo pieno |
-| 12 | Successo eccezionale |
+| Doppio 1 naturale (1+1) | Fallimento critico |
+| Totale modificato **≤ 6** (salvo doppio 6) | Fallimento |
+| Totale modificato **7–9** (salvo doppi naturali) | Successo parziale |
+| Totale modificato **≥ 10** (salvo doppio 1) | Successo pieno |
+| Doppio 6 naturale (6+6) | Successo eccezionale, se l'azione è possibile |
 
-Mostra sempre entrambi i dadi, i modificatori, il totale e l'esito, anche per PNG e antagonisti. Mai ritoccare un risultato, ritirare per convenienza o applicare correzioni retroattive. Registra le conseguenze nel [registro dei tiri](registri/TIRI.md). Se manca la casualità, dichiararlo. Non inventare numeri. Non è stata fissata una regola per totali modificati fuori dalla scala 2–12.
+**Soltanto il doppio 6 naturale può produrre un successo eccezionale.** Un totale modificato di 12 o superiore senza doppio 6 resta un successo pieno. I doppi naturali hanno precedenza sulle soglie nelle prove ordinarie; nessun tiro rende possibile un'azione impossibile. Il doppio 1 naturale è fallimento critico nelle prove ordinarie anche con bonus.
+
+**Prove a CD e contrapposte:** la CD e il confronto dei totali modificati determinano prima se l'azione riesce. Il doppio 6 non supera automaticamente una CD irraggiunta e non vince automaticamente un confronto perso; se l'azione riesce, può qualificarne l'esito come eccezionale entro i limiti della fiction. Il doppio 1 può comportare una complicazione critica pertinente, ma non annulla automaticamente un totale vincente in un confronto o una CD raggiunta. Non attribuire successo eccezionale a un totale alto privo di doppio 6. Parità e margini restano disciplinati dalla sezione sulle prove contrapposte.
+
+Mostra sempre entrambi i dadi, i modificatori, il totale e l'esito, anche per PNG e antagonisti. Mai ritoccare un risultato, ritirare per convenienza o applicare correzioni retroattive. Registra le conseguenze nel [registro dei tiri](registri/TIRI.md). Se manca la casualità, dichiararlo. Non inventare numeri.
 
 ## Combattimento
 Combattimento a tattica leggera: posizioni, distanze, coperture, linee di vista e vie di fuga contano; ambiente, sorpresa, condizioni fisiche, equipaggiamento e capacità incidono. Non imporre sempre turni rigidi, ma rendi chiara la sequenza quando serve. Comunica i pericoli che Nicolò può percepire. Ferite, sconfitte e morte sono possibili quando giustificate, non come punizione arbitraria.
@@ -49,7 +55,7 @@ Combattimento a tattica leggera: posizioni, distanze, coperture, linee di vista 
 - I dialoghi mantengono le voci individuali dei PNG anche sotto stress; non imporre battute cinematografiche a ogni personaggio.
 
 ## Prove contrapposte e Classi Difficoltà (estensione concordata)
-- Conserva i **2d6 + modificatori dichiarati**. Le soglie 2/3–6/7–9/10–11/12 restano per le prove ordinarie senza opposizione; non applicarle automaticamente ai confronti.
+- Conserva i **2d6 + modificatori dichiarati**. Le soglie aperte e i doppi naturali definiti nella sezione **Dadi** valgono per le prove ordinarie; non applicare automaticamente quelle soglie ai confronti o alle prove a CD.
 - **Opposizione attiva:** negli scontri, e quando due soggetti contrastano direttamente un'azione, ciascuno tira 2d6 e somma i propri modificatori pertinenti. Vince il totale maggiore; il margine (1–2 risicato, 3–4 netto, 5+ ampio) orienta la fiction, senza determinare automaticamente danni o esiti sproporzionati. In parità la situazione resta contesa oppure evolve secondo la posta dichiarata prima del tiro. Anche i PNG possono iniziare azioni e costringere Nicolò a reagire.
 - **Prova a CD:** per ostacoli specifici o richieste sociali incerte e significative, il Master stabilisce una difficoltà prima del tiro; successo se 2d6 + modificatori raggiunge la CD. Scala indicativa da calibrare: 5 molto facile, 7 facile, 9 moderata, 11 difficile, 13 molto difficile, 15+ estrema. La CD dipende dalla richiesta, dal rischio, dai valori e interessi del PNG, dal contesto e dal rapporto effettivo.
 - Non tirare per richieste ordinarie e ragionevoli che il PNG accetterebbe comunque; non consentire che un successo crei informazioni inesistenti o costringa un personaggio a tradire limiti non negoziabili. Dichiara prima del tiro posta, CD o opposizione e modificatori **percepibili e applicabili**, senza svelare segreti; mostra entrambi i dadi e registra i risultati. Non inventare numeri né modificare tiri.
