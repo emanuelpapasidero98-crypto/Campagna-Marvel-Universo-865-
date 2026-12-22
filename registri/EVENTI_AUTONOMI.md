@@ -114,3 +114,8 @@ Mariani comunica a Nicolò solo l'esistenza di un caso simile fra i soccorritori
 - **E-022, seguito.** Nel testo dell'articolo letto ad alta voce in auto sono citati un carabiniere e civili feriti, locali sotterranei di uso da chiarire e ricerche in corso. L'assenza di morti segnalati non equivale a un bilancio definitivo. La foto mostra una 500 grigio scuro, senza identificazione.
 - **E-023, 10:41.** Bellini invia a Rizzi la stima di reperibilità richiesta, esplicitamente condizionata alla custodia nella sede attuale. Nessun contatto diretto fra Bellini e Ventresca. S-01 in attesa del testo integrale, nessuna nuova informazione a Nicolò.
 - **E-024, 10:54.** S04-F08, la squadra apre un passaggio sufficiente e raggiunge la persona che rispondeva da oltre la porta, cosciente. È il secondo membro del gruppo raggiunto, non ancora in superficie. Da verificare posizione e condizioni degli altri tre. Nessuna comunicazione pubblica per ora.
+### 24 dicembre, 11:30
+
+- **E-025, 11:14.** Rizzi inoltra a Ventresca una prima stima delle spese di custodia fino al 6 gennaio, comprensiva della reperibilità comunicata da Bellini. Specifica che si tratta del mantenimento in sede. Nessun dato sperimentale, nessuna autorizzazione al trasferimento. La valutazione economica spetta ora a Ventresca.
+- **S-01, 11:18.** La vicina mostra ad Adele il testo integrale. L'invito a segnalare la disponibilità riguarda l'appartamento della vicina. Adele le fa rileggere il passaggio, decidono di chiedere a Santi quali visite siano effettivamente in calendario. Nessun contatto con Nicolò.
+- **Segrate.** La seconda squadra assiste la persona raggiunta in E-024 e prepara il rientro lungo la scala. Restano da localizzare gli altri tre. Nessun nuovo bollettino ricevuto dai Ferri.
