@@ -1,4 +1,4 @@
-# Stato attuale · Sessione 3 conclusa
+# Stato attuale · Sessione 4, apertura
 
 **Giovedì 24 dicembre 2026, ore 00:18 · San Raffaele, pronto soccorso, area di osservazione.**
 
@@ -18,10 +18,16 @@ Nicolò è sul lettino dietro una tenda azzurra. La dott.ssa Silvia Mariani, sed
 
 ## Condizioni e oggetti
 
+- **15/20 HP alla ripresa.** Valore ricostruito all'apertura della Sessione 4 secondo il [regolamento](../03_REGOLE_DI_GIOCO.md). Danno complessivo di 5 HP per l'urto sul marciapiede con trauma alla spalla e stordimento (S03-01). Nessuna ulteriore detrazione per la mano. L'analgesico ha attenuato il dolore. Nessun nuovo tiro o danno alla ripresa.
+
 - Spalla **sinistra** gonfia e dolente, braccio sostenuto, dolore attenuato dopo l'analgesico. Mariani riferisce radiografia senza fratture o lussazioni e TAC senza lesioni acute. Stordimento e udito ovattato dopo l'onda, perdita di coscienza incerta. Prelievo eseguito, risultati non comunicati.
 - Mano **destra** mobile, freddo persistente. Tre segni ramificati dalla base dell'indice verso il polso, cute integra, rossore attenuato.
 - Uscito con cappello di lana, scaldacollo, giubbotto pesante, guanti e scarponcini. Giubbotto sfilato in ambulanza, guanto destro perso. Chiavi ritrovate nel giubbotto. Telefono funzionante, pellicola crepata in alto a destra, silenzioso impostato. Il 43% è la lettura delle 22:47, non quella attuale. Ultimo uso nella chiamata con Alessia.
 - Spesa certa precedente di 10,80 € per le colazioni. Biglietto urbano fatto, importo e saldo ignoti. Nessun pagamento per l'auto.
+
+## Continuità dei dialoghi
+
+- **Silvia Mariani** · verde petrolio, nome `#306A69`, battute `#285C5B`.
 
 ## Persone e impegni
 
