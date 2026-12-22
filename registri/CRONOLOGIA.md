@@ -52,5 +52,6 @@ Registro degli eventi confermati, in ordine temporale.
 | 04:17–07:46 | Nicolò ringrazia Riva e torna a riposare. Al mattino si sente un notiziario su una persona raggiunta sotto il piazzale a Segrate. | Box 6 | Chiamata del padre in arrivo sul cellulare silenzioso, nessuna risposta giocata. |
 | 07:46–07:47 | Risponde al padre e gli chiede di passare alle 10 per un impegno al computer per l'università. Il padre accetta. | Box 6 | Il padre ignora il ricovero. |
 | 07:48–07:52 | Controllo della sensibilità, in miglioramento. Residuo intorpidimento sul dorso. Spalla dolente nella fascia. Nessun disturbo alla testa riferito. | San Raffaele | Dimissioni completate. Tragitto da scegliere. |
+| 07:52–08:51 | Mette in tasca i fogli ed esce di corsa. Rientro con i mezzi via Cascina Gobba e ultimo tratto a piedi. | San Raffaele → monolocale a Milano | Arrivo circa un'ora prima del padre. Spalla ancora dolente. |
 
 Aggiornare solo con eventi avvenuti o confermati. Distinguere la data dell'evento dalla data in cui Nicolò ne viene a conoscenza, se differenti.
