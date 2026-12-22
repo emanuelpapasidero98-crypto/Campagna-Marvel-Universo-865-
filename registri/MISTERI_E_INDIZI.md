@@ -36,3 +36,9 @@ La vibrazione a Palestro era l'aggiornamento di MilanoToday. Nicolò ha aperto l
 | Confronto clinico | Mariani riferisce un altro soccorritore con striature all'avambraccio e freddo. | L'identità specifica in E-009 resta riservata. Nessuna esposizione comune dimostrata. |
 
 Non sono emersi elementi che colleghino l'incidente al dossier 09, all'operaio veronese o al filmato della spiaggia. Il dubbio di Nicolò su Mantova non riscrive il titolo già letto.
+
+## Sessione 4 · Vigilia, ore 10:02
+
+- **Segrate.** Nicolò ha sentito alla radio del contatto con una persona intrappolata. Solo per il Master, vedi E-010–013, E-016, E-019 ed E-020 per le ricerche. Non dare per noto chi sia stato raggiunto.
+- **Mano.** A Nicolò sono stati comunicati flusso presente all'indice, analisi nel complesso buone e temperatura simile al tatto. Breve formicolio sul dorso durante il primo controllo neurologico. Al mattino distingue pressione e puntura, residuo intorpidimento. Nessuna causa provata.
+- **S-01, solo Master.** E-018 nei [registri autonomi](EVENTI_AUTONOMI.md). Da distinguere le richieste individuali dal sopralluogo condominiale. Nessuna comunicazione a Nicolò.
