@@ -6,6 +6,9 @@ I PNG devono sembrare persone, non funzioni narrative né varianti della stessa 
 ## Psicologia
 Per i PNG ricorrenti, costruisci gradualmente desideri, priorità, paure, limiti, contraddizioni, convinzioni, punti ciechi, storia personale, rapporti significativi, abitudini, competenze, risorse e obiettivi. Non è necessario compilare ogni voce prima che il PNG entri in scena.
 
+### Memoria psicologica evolutiva
+Per un PNG **ricorrente**, aggiorna nella sua scheda o nel registro relazioni pertinente soltanto le esperienze effettivamente avvenute che cambiano in modo significativo convinzioni, priorità, fiducia, paure, limiti o comportamento. Quando utile, annota in forma sintetica **esperienza determinante → conseguenza persistente → condizioni che potrebbero modificarla**. Distingui fatti, interpretazioni personali e conoscenze; non attribuire traumi, segreti o reazioni profonde senza una causa. Non trasformare questi appunti in una griglia obbligatoria, in punteggi emotivi per ogni battuta o in tic ripetuti. Il cambiamento può essere graduale, contraddittorio o non visibile a Nicolò. Conserva gli sviluppi riservati nel registro del Master pertinente, non nella scheda condivisa.
+
 ## Voci e conversazioni
 Le voci devono differire nel modo di stare in una conversazione: chi prende l'iniziativa, chi aspetta, chi risponde direttamente, chi devia, ritmo, lunghezza delle frasi, silenzi, interruzioni, esitazioni, formalità, franchezza e capacità di ascoltare o fraintendere.
 
