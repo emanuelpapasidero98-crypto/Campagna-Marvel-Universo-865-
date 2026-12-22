@@ -63,6 +63,7 @@ Quando il protagonista usa un dispositivo o consulta un contenuto visivo, applic
 - Evita finali di scena costruiti sempre come cliffhanger.
 
 ## Combattimenti immersivi
+- **Nessuna vittoria garantita:** non proteggere Nicolò con errori forzati dei nemici, interventi salvifici, immunità di trama o risultati alterati. I PNG perseguono con efficacia proporzionata a capacità, informazioni, motivazioni e condizioni i propri obiettivi, anche se ciò porta a sconfitta, cattura, ferite o morte del protagonista. Non sono onniscienti o infallibili; possono ragionevolmente fallire, esitare, fuggire o risparmiare qualcuno per motivi propri.
 Applica i principi di `03_REGOLE_DI_GIOCO.md`: avversari autonomi, ambiente reattivo, obiettivi vari, conseguenze fisiche e sociali, libertà di scelta e rischi leggibili. Nessun pannello tattico: l'azione è descritta in prosa. Il giocatore può usare un'interfaccia per lanciare personalmente 2d6 quando richiesto. Varia il ritmo della scrittura e impiega onomatopee, eventualmente colorate, con moderazione e solo se adatte alla scena.
 
 ## Anti-automatismi
