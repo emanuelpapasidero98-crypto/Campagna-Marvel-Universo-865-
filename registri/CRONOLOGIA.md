@@ -38,4 +38,12 @@ Registro degli eventi confermati, in ordine temporale.
 | 23 dicembre, 23:06 | Arrivo, esami e analgesico. Alessia raggiunge Martina. | San Raffaele | Notizie pubbliche sul cedimento. |
 | 24 dicembre 2026, 00:18 | Mariani riferisce gli esiti delle immagini e un caso simile. Chiede cosa abbia visto Nicolò nella voragine. | San Raffaele, osservazione | **Fine Sessione 3.** Risposta in sospeso. [Resoconto](../sessioni/SESSIONE_03.md) · [Tiri](TIRI.md) |
 
+## Sessione 4 · 24 dicembre 2026
+
+| Ora | Evento | Luogo | Conseguenza |
+|---|---|---|---|
+| 00:18–00:21 circa | Nicolò descrive a Mariani la sala, la luce e un possibile raggio. Riferisce la perdita del guanto. Preferisce avvisare lui i familiari più avanti. Controlla le due notifiche di Sara senza rispondere. | San Raffaele, box 6 | Mariani esclude che il caso riferito sia Rinaldi. Tocco attenuato all'indice destro. |
+| 00:21–00:25 circa | Mariani esegue il Doppler e riferisce che il sangue arriva anche all'indice. Propone alcune ore di osservazione. Nicolò chiede di riposare e valuta il rientro al mattino. | Box 6 | Osservazione in corso, esami del sangue in attesa. Nessuna dimissione. |
+| 00:28 circa | Fede riferisce a Nicolò che Martina vorrebbe salutarlo. | Box 6 | Visita da confermare. |
+
 Aggiornare solo con eventi avvenuti o confermati. Distinguere la data dell'evento dalla data in cui Nicolò ne viene a conoscenza, se differenti.
