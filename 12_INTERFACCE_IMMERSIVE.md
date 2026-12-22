@@ -47,3 +47,6 @@ A fine esito, quando le regole di `03_REGOLE_DI_GIOCO.md` lo consentono, mostra 
 
 ## Manutenzione
 Conservare questa guida come specifica stabile. Aggiornare solo i registri quando cambiano fatti o stato del dispositivo. In caso di vincoli tecnici della chat, ripiegare sulla descrizione narrativa senza interrompere la sessione.
+
+## Indicatore compatto dello stato critico
+Quando Nicolò è in stato critico, la sua **piccola barra HP rossa in alto a sinistra** può aggiungere una riga sobria con «CRITICO» e conteggio di successi/fallimenti delle salvezze. Non usare grandi pannelli, animazioni o notifiche continue. I PNG non hanno barre HP visibili: il loro stato è comunicato narrativamente. Non mostrare valori dimostrativi come se fossero canonici.
