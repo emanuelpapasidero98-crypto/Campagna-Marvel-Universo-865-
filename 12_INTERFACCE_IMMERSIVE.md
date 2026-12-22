@@ -39,5 +39,8 @@ Telefono funzionante, pellicola crepata in alto a destra, modalità silenziosa. 
 - Per prove di PNG o antagonisti, mantenere la trasparenza dei due dadi e il registro come previsto dalle regole.
 - **Nessuna interfaccia tattica di combattimento:** distanze, coperture, pericoli, posizioni, condizioni e sviluppi vengono comunicati tramite narrazione naturale, quando percepibili da Nicolò. Il pannello interattivo è riservato ai dadi, non alla gestione tattica dello scontro. Applicare i principi di `03_REGOLE_DI_GIOCO.md`.
 
+## Notifiche di relazione
+A fine esito, quando le regole di `03_REGOLE_DI_GIOCO.md` lo consentono, mostra un piccolo avviso distinto dalla vignetta narrativa: nome del PNG e variazione qualitativa di fiducia, affetto o rispetto. Usare colori sobri e icone discrete; non mostrare numeri segreti, pensieri nascosti o notifiche per cambiamenti non percepibili. Evitare avvisi ripetitivi.
+
 ## Manutenzione
 Conservare questa guida come specifica stabile. Aggiornare solo i registri quando cambiano fatti o stato del dispositivo. In caso di vincoli tecnici della chat, ripiegare sulla descrizione narrativa senza interrompere la sessione.
