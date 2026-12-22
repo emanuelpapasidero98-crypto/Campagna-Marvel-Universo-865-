@@ -44,6 +44,9 @@ Registro degli eventi confermati, in ordine temporale.
 |---|---|---|---|
 | 00:18–00:21 circa | Nicolò descrive a Mariani la sala, la luce e un possibile raggio. Riferisce la perdita del guanto. Preferisce avvisare lui i familiari più avanti. Controlla le due notifiche di Sara senza rispondere. | San Raffaele, box 6 | Mariani esclude che il caso riferito sia Rinaldi. Tocco attenuato all'indice destro. |
 | 00:21–00:25 circa | Mariani esegue il Doppler e riferisce che il sangue arriva anche all'indice. Propone alcune ore di osservazione. Nicolò chiede di riposare e valuta il rientro al mattino. | Box 6 | Osservazione in corso, esami del sangue in attesa. Nessuna dimissione. |
-| 00:28 circa | Fede riferisce a Nicolò che Martina vorrebbe salutarlo. | Box 6 | Visita da confermare. |
+| 00:28 circa | Fede riferisce a Nicolò che Martina vorrebbe salutarlo. | Box 6 | Nicolò acconsente. |
+| 00:29–00:35 | Visita, abbraccio, promessa di discrezione con i Ferri. Nicolò rifiuta il passaggio, promette notizie tramite Alessia. | Box 6 | Martina lo saluta ed esce. |
+| 00:46–00:49 | Mariani riferisce esami del sangue nel complesso buoni e richiesta di consulenza neurologica. Nicolò scrive ad Alessia. | Box 6 | Risposta di Alessia consegnata. Nicolò prova a riposare. |
+| 04:12 | Dopo alcune ore di riposo arriva il neurologo Riva. | Box 6 | Consulto all'inizio. Nessuna decisione sulle dimissioni. |
 
 Aggiornare solo con eventi avvenuti o confermati. Distinguere la data dell'evento dalla data in cui Nicolò ne viene a conoscenza, se differenti.
