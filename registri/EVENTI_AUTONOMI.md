@@ -104,3 +104,9 @@ Mariani comunica a Nicolò solo l'esistenza di un caso simile fra i soccorritori
 - **E-019, 09:50.** Oltre la scala di servizio liberata dai detriti la seconda squadra ottiene risposta da una persona dietro una porta bloccata (S04-F07). La voce conferma di essere parte della squadra di cinque. Non si conoscono ancora le condizioni delle altre tre persone. Occorre trovare come entrare.
 - **E-020, 09:58.** Gli strumenti introdotti dal nuovo varco permettono di liberare la gamba dell'uomo che aveva chiamato dalla sala (S04-F06). Il passaggio di ritorno richiede trasporto assistito. Non è ancora fuori dal sito. E-019 ed E-020 sono note ai soccorritori, non ancora al pubblico o a Nicolò.
 - **Famiglia Ferri, 10:02.** Completati gli acquisti, il padre è sotto casa di Nicolò e fa lo squillo concordato. Nessuna notizia del ricovero. Nessuna risposta implicita.
+
+### 24 dicembre, 10:23
+
+- Arco principale in attesa dei costi di reperibilità. Nessun nuovo mandato. E-018 resta una richiesta di chiarimento tra vicine. 
+- **E-021, 10:22.** Completato il trasporto assistito del primo ferito attraverso il passaggio già percorso dai soccorritori dopo E-020. Presa in carico dal personale sanitario in superficie. La seconda squadra sta valutando come accedere oltre la porta di E-019. Nessuna comunicazione a Nicolò.
+- La madre telefona al padre durante la sosta sotto casa per verificare l'acquisto del pane. Nessuna comunicazione dell'incidente alla madre stabilita.
