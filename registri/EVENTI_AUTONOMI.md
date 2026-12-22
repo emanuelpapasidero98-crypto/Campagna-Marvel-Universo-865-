@@ -28,6 +28,9 @@ Per ogni voce indicare, quando pertinenti:
 
 Non trasformare automaticamente un evento autonomo in una trama destinata a incrociare Nicolò. Non retrodatare sviluppi per farli sembrare già pianificati e non trasformare ogni incontro ordinario in un indizio.
 
+### Tracciabilità delle informazioni (integrazione dei campi esistenti)
+Per i **nuovi eventi significativi** indica, quando serve: **fatto accertato**, **testimoni diretti**, **canale e momento della diffusione**, **interpretazioni o voci dei singoli soggetti** (separate dalla verità). Una persona che riceve una notizia non acquisisce automaticamente la fonte originale né la corretta interpretazione. Distingui sempre conoscenza effettiva, possibilità di apprendere e semplice supposizione. Riutilizza i campi già presenti nelle voci: non compilare tabelle doppie, non inventare trasmissioni di informazioni e non riscrivere gli eventi storici per adeguarli al modello. Se il fatto è stato giocato in scena, rimanda al registro canonico anziché duplicarlo.
+
 ## Stato iniziale
 
 Alla chiusura della prima sessione non erano stati fissati eventi autonomi significativi. Gli eventi vissuti da Nicolò sono registrati in `registri/CRONOLOGIA.md` e non vanno riclassificati come autonomi senza una ragione. Aggiungere qui soltanto sviluppi del mondo o dei PNG avvenuti indipendentemente dal protagonista.
