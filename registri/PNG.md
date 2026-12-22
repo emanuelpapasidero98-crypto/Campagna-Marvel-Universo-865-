@@ -19,3 +19,9 @@ Per ogni PNG, annotare il nome e rimandare alla scheda dedicata in caso di rilev
 - **A distanza.** Genitori di Nicolò al telefono, Sara in chat, Alessia al telefono e poi in ospedale con Martina. Nessuna successiva conversazione in presenza fra Alessia e Nicolò giocata.
 - **Menzioni.** Nonna, zia Roberta, zio Paolo, Mattia della terza C, padre di Alessia e Martina. Nessuna nuova interazione con Luca, Giulia o Chiara.
 - **Solo Master.** Rizzi e Ventresca hanno parlato. Bellini è destinataria di una richiesta circoscritta. In E-009 il secondo riscontro riguarda un vigile del fuoco, ma Mariani ha descritto a Nicolò soltanto un'altra persona intervenuta nei soccorsi. Nessuna identificazione con Rinaldi.
+
+## Sessione 4 · al 24 dicembre, 10:02
+
+- **In presenza.** Mariani, Martina, Fede (infermiera del turno di notte), dott. Riva (neurologo, cinquantina, capelli brizzolati, dà del lei), medico del mattino (trentenne, capelli ricci castani e occhiali neri). 
+- **A distanza.** Alessia per messaggio, padre al telefono. Il padre ignora l'incidente di Nicolò.
+- **Solo Master.** Sviluppi di Rizzi, Bellini e Ventresca in E-014, E-015, E-017. Adele Gatti, Riccardo Santi e Lorenzo Valli attivi in E-018, profili nel dossier 10. Nessun contatto con Nicolò.
