@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 4 in corso
 
-**Giovedì 24 dicembre 2026, ore 08:51 · Milano, monolocale di Nicolò.**
+**Giovedì 24 dicembre 2026, ore 10:02 · Milano, monolocale di Nicolò.**
 
 ## Sessione 4 · Osservazione e dimissioni
 
-Nicolò è appena rientrato al monolocale. Il padre passerà alle 10 e ha detto che farà uno squillo all'arrivo. Nessuna azione ulteriore in casa.
+Nicolò è ancora nel monolocale, lavato e vestito. Il padre è arrivato sotto casa, ha fatto lo squillo concordato. Nessuna risposta o uscita già giocata.
 
 - Alle 00:18, dopo la domanda di Mariani sulla voragine, Nicolò descrive con incertezza una sala e una luce azzurra. Mariani spiega che i sanitari valutano una possibile esposizione anche per chi lavora ancora sul posto.
 - Nicolò conferma di aver provato ad aiutare il carabiniere, chiede come stia e se sia lui l'altro caso. Ipotizza un possibile contatto con la luce blu, senza certezze. Mariani distingue i due soccorritori senza identificare il secondo. Non ha aggiornamenti sulle condizioni di Rinaldi.
@@ -28,6 +28,8 @@ Nicolò è appena rientrato al monolocale. Il padre passerà alle 10 e ha detto 
 - 07:48–07:52. Giubbotto infilato a destra, appoggiato sulla spalla sinistra sopra la fascia. Cappello indossato, guanto sinistro e chiavi in tasca. Durante il controllo Nicolò distingue nuovamente puntura e pressione anche sull'indice. Lieve intorpidimento residuo sul dorso, nessun altro formicolio durante la prova. Riferisce di stare bene di testa e di avere soprattutto fastidio alla spalla. Il medico chiude le dimissioni e indica di far ricontrollare la mano se il disturbo persiste. Nessun recupero automatico di HP.
 
 - 07:52–08:51. Ringrazia il medico, mette i fogli di dimissione in tasca ed esce in fretta. Gli scossoni della corsa provocano dolore alla spalla, senza nuovo trauma. Rientro con i mezzi via Cascina Gobba e M2, poi a piedi. Durata narrativa stimata, indirizzo preciso del monolocale non fissato. Nessuna consultazione del telefono giocata nel tragitto.
+
+- Tra le 08:51 e le 09:33 circa si lava e si veste con cautela. Fascia reggibraccio rimessa sopra gli abiti puliti. Il giubbotto ha polvere, abrasioni e una piccola scucitura. I fogli di dimissione sono rimasti nella sua tasca. Nessun nuovo danno. Alle 10:02 il telefono silenzioso si illumina per lo squillo del padre.
 
 ## Cosa sa e cosa ha detto
 
@@ -61,7 +63,7 @@ Nicolò è appena rientrato al monolocale. Il padre passerà alle 10 e ha detto 
 |---|---|
 | Ora | Martina, medicata allo zigomo destro, ha ricevuto controlli al San Raffaele. La sorella Alessia l'ha raggiunta. Telefono di Martina disperso con possibile video, borsa lasciata nella Fiat 500 grigia di Alessia, finestrini laterali rotti. Nicolò si è offerto di pagare. Alessia ha rinviato il discorso. |
 | Comunicazioni | Nicolò ha scelto di non avvisare subito i suoi. Nessuna comunicazione dell'incidente a genitori o Sara giocata. Sara ha scritto alle 21:48 e alle 22:19 del 23. Nicolò vede le due anteprime, nessuna nuova notifica oltre a quelle. Non apre la conversazione e non risponde. |
-| Vigilia, oggi | Il padre passerà al monolocale **alle 10**. Cena in quattro con la nonna. Il padre conta di prenderla alle 17. Lei resta a dormire, Nicolò prevedeva di tornare al monolocale. Le conseguenze dell'ospedale sui piani restano aperte. |
+| Vigilia, oggi | Il padre è arrivato sotto casa alle 10:02. Cena in quattro con la nonna. Il padre conta di prenderla alle 17. Lei resta a dormire, Nicolò prevedeva di tornare al monolocale. Le conseguenze dell'ospedale sui piani restano aperte. |
 | 25–27 dicembre | Pranzi dai genitori tutti e tre i giorni. Il 25 in sei, con la nonna, zia Roberta e zio Paolo. Due pigiamoni scelti per i genitori. |
 | Domenica 27, sera | Cena con Sara **prenotata per due alle 20:30 a nome di Sara**. Posizione su Alzaia Naviglio Grande già ricevuta. Chi paga resta aperto. Nessuna terza uscita fissata. |
 | Altro | Promessa a Martina di inoltrare aggiornamenti, caffè promesso da Sara a Martina, regalo per il padre di Sara da verificare. Gruppo Procedura Civile, quesito di Luca e anteprima di Giulia invariati. |
