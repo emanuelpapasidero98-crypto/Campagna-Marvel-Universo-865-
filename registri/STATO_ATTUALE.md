@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 4 in corso
 
-**Giovedì 24 dicembre 2026, ore 07:52 · San Raffaele, pronto soccorso, dimissioni.**
+**Giovedì 24 dicembre 2026, ore 08:51 · Milano, monolocale di Nicolò.**
 
 ## Sessione 4 · Osservazione e dimissioni
 
-Il medico del mattino ha concluso il controllo e le dimissioni. I fogli sono pronti alla postazione di fronte ai box. Nicolò può uscire. Nessun mezzo o itinerario scelto. Il padre lo aspetterà sotto casa alle 10.
+Nicolò è appena rientrato al monolocale. Il padre passerà alle 10 e ha detto che farà uno squillo all'arrivo. Nessuna azione ulteriore in casa.
 
 - Alle 00:18, dopo la domanda di Mariani sulla voragine, Nicolò descrive con incertezza una sala e una luce azzurra. Mariani spiega che i sanitari valutano una possibile esposizione anche per chi lavora ancora sul posto.
 - Nicolò conferma di aver provato ad aiutare il carabiniere, chiede come stia e se sia lui l'altro caso. Ipotizza un possibile contatto con la luce blu, senza certezze. Mariani distingue i due soccorritori senza identificare il secondo. Non ha aggiornamenti sulle condizioni di Rinaldi.
@@ -26,6 +26,8 @@ Il medico del mattino ha concluso il controllo e le dimissioni. I fogli sono pro
 - 07:46–07:47 circa. Il padre propone di passare a prendere Nicolò al monolocale alle 9–9:15. Nicolò chiede le 10 adducendo un impegno universitario al computer. Il padre accetta, avviserà quando arriva e chiude la telefonata. Non sa dell'ospedale. Nicolò si alza e raccoglie i suoi effetti per avviarsi all'uscita. Il medico del mattino lo intercetta presso la postazione e propone di ricontrollare la mano prima delle dimissioni.
 
 - 07:48–07:52. Giubbotto infilato a destra, appoggiato sulla spalla sinistra sopra la fascia. Cappello indossato, guanto sinistro e chiavi in tasca. Durante il controllo Nicolò distingue nuovamente puntura e pressione anche sull'indice. Lieve intorpidimento residuo sul dorso, nessun altro formicolio durante la prova. Riferisce di stare bene di testa e di avere soprattutto fastidio alla spalla. Il medico chiude le dimissioni e indica di far ricontrollare la mano se il disturbo persiste. Nessun recupero automatico di HP.
+
+- 07:52–08:51. Ringrazia il medico, mette i fogli di dimissione in tasca ed esce in fretta. Gli scossoni della corsa provocano dolore alla spalla, senza nuovo trauma. Rientro con i mezzi via Cascina Gobba e M2, poi a piedi. Durata narrativa stimata, indirizzo preciso del monolocale non fissato. Nessuna consultazione del telefono giocata nel tragitto.
 
 ## Cosa sa e cosa ha detto
 
