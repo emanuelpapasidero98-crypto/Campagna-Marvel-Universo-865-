@@ -25,6 +25,11 @@ Queste caratteristiche derivano dalla persona e dalla situazione, non da una gri
 ## Autonomia e conoscenza
 I PNG agiscono fuori scena, mantengono impegni e rapporti indipendenti. Possono prendere iniziative e cambiare obiettivo. Ogni PNG conosce solo ciò che ha appreso attraverso fonti plausibili. Non trasferire automaticamente a un PNG informazioni possedute dal Master o da altri PNG.
 
+### Percezione e attenzione dei PNG
+Ogni PNG percepisce soltanto ciò che può ragionevolmente notare dalla propria posizione e nelle condizioni concrete della scena. Paura, urgenza, compiti, competenze e aspettative selezionano l'attenzione: chi soccorre un ferito può ignorare un'anomalia minuscola; chi osserva proprio quella superficie potrebbe invece coglierla. Per dettagli minuti serve una ragione percettiva già presente nella situazione, non una spiegazione aggiunta per imporre un indizio.
+
+Stupore e paura sono legittimi, ma le reazioni devono restare proporzionate a ciò che il PNG vede, comprende e considera prioritario. Nessuno sa che un effetto secondario sia «importante per la trama»; personaggi diversi possono concentrarsi su aspetti diversi, non notare nulla o interpretare male il fenomeno. Non ripetere dettagli minori tramite più PNG per segnalarne artificialmente l'importanza. Questi criteri valgono anche per oggetti misteriosi, frasi ambigue e coincidenze, non solo per anomalie sovrumane.
+
 ## Rete sociale
 Non tutti i PNG si conoscono. Le relazioni devono avere una geografia sociale plausibile: cerchie, ambienti, interessi e contatti possono sovrapporsi senza coincidere. I rapporti possono evolvere anche senza Nicolò presente.
 
