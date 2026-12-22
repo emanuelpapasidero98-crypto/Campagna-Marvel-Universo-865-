@@ -75,3 +75,10 @@ Mariani comunica a Nicolò solo l'esistenza di un caso simile fra i soccorritori
 
 - L'arco principale resta a E-005. Nessuna nuova scadenza maturata per le tre sottotrame in questi dieci minuti. A Segrate proseguono le ricerche di accessi alternativi, nessuna nuova informazione per il box.
 - Dopo i controlli, Martina è ancora al San Raffaele con Alessia. Verso le 00:26 Martina si rivolge al personale per salutare Nicolò prima di andare via, chiedendo di lasciarlo dormire se già riposa. Fede porta la richiesta alle 00:28 circa. Non ha comunicato alle sorelle il contenuto del colloquio privato o i risultati degli esami.
+
+### 24 dicembre, 00:35–04:12
+
+- **Arco delle origini.** E-005 resta aperto. Non c'è stata una richiesta di intervento notturno. Nessun mandato, nessun accesso. S-01, S-02 e S-03 restano separate.
+- **Sorelle.** Martina esce dal box e riferisce ad Alessia la richiesta di discrezione con i Ferri. Le sorelle lasciano l'ospedale. Alle 00:48 Alessia legge il messaggio di Nicolò e lo mostra a Martina. Alle 00:49 risponde «Letto anche dalla Marti. Nico basta scusarti, davvero. Cerca di dormire un po’. Buonanotte da tutte e due». Nessun contatto con i genitori di Nicolò. Rientrate, Alessia riferisce al padre del cedimento e della Fiat danneggiata. La zona è interdetta. Recupero dell'auto e telefono ancora pendenti.
+- **E-010, 02:15.** I vigili del fuoco raggiungono l'uomo che aveva chiesto aiuto attraverso un passaggio di servizio laterale (S04-F01). Cosciente, gamba bloccata sotto un elemento metallico. Una squadra lo assiste, un'altra cerca di ricostruire con lui dove si trovassero gli altri quattro al momento del crollo. Nessuna conferma della loro sorte.
+- **E-011, 03:50.** S04-F02. Si sposta il carico durante il tentativo di liberazione. Manovra sospesa, richiesto altro materiale per sostenere la struttura. Al controllo delle 04:12 il ferito è ancora assistito sul posto. Nessun nuovo trauma accertato. I dettagli operativi sono noti ai soccorritori, non a Nicolò. Nessuna nuova prova finché non cambia la configurazione.
