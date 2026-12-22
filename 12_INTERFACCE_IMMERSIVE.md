@@ -39,6 +39,9 @@ Telefono funzionante, pellicola crepata in alto a destra, modalità silenziosa. 
 - Per prove di PNG o antagonisti, mantenere la trasparenza dei due dadi e il registro come previsto dalle regole.
 - **Nessuna interfaccia tattica di combattimento:** distanze, coperture, pericoli, posizioni, condizioni e sviluppi vengono comunicati tramite narrazione naturale, quando percepibili da Nicolò. Il pannello interattivo è riservato ai dadi, non alla gestione tattica dello scontro. Applicare i principi di `03_REGOLE_DI_GIOCO.md`.
 
+## Stato HP compatto
+Quando rilevante, mostra una barra HP discreta per Nicolò con valore attuale/massimo e condizioni fisiche note. Per i PNG usa una barra o indicatore qualitativo fondato su ciò che Nicolò può osservare, senza numeri segreti; eventuali HP esatti restano nei registri del Master. Questo indicatore è soltanto uno stato di salute, **non** una mappa, un menu di azioni o un pannello tattico. Le ferite restano descritte anche in prosa. Non inventare HP massimi prima della loro definizione nelle regole.
+
 ## Notifiche di relazione
 A fine esito, quando le regole di `03_REGOLE_DI_GIOCO.md` lo consentono, mostra un piccolo avviso distinto dalla vignetta narrativa: nome del PNG e variazione qualitativa di fiducia, affetto o rispetto. Usare colori sobri e icone discrete; non mostrare numeri segreti, pensieri nascosti o notifiche per cambiamenti non percepibili. Evitare avvisi ripetitivi.
 
