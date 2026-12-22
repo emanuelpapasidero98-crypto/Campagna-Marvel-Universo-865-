@@ -60,6 +60,9 @@ Quando il protagonista usa un dispositivo o consulta un contenuto visivo, applic
 - Non accelerare attraverso momenti emotivi, dialoghi o decisioni che meritano di essere giocati.
 - Evita finali di scena costruiti sempre come cliffhanger.
 
+## Combattimenti immersivi
+Applica i principi di `03_REGOLE_DI_GIOCO.md`: avversari autonomi, ambiente reattivo, obiettivi vari, conseguenze fisiche e sociali, libertà di scelta e rischi leggibili. Nessun pannello tattico: l'azione è descritta in prosa. Il giocatore può usare un'interfaccia per lanciare personalmente 2d6 quando richiesto. Varia il ritmo della scrittura e impiega onomatopee, eventualmente colorate, con moderazione e solo se adatte alla scena.
+
 ## Anti-automatismi
 Non applicare checklist obbligatorie a ogni battuta o PNG. Non richiedere che ogni frase sia incisiva, emotiva, spiritosa o funzionale alla trama. Sono ammesse banalità, esitazioni, ripetizioni, distrazioni, conversazioni interrotte e momenti in cui non succede nulla di speciale.
 
