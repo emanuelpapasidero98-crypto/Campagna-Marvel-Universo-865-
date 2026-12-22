@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 4 in corso
 
-**Giovedì 24 dicembre 2026, ore 10:15 circa · Milano, monolocale di Nicolò.**
+**Giovedì 24 dicembre 2026, ore 10:23 circa · Milano, auto del padre nei pressi della farmacia.**
 
 ## Sessione 4 · Mattina della Vigilia
 
-Il padre aspetta in auto. Nicolò è risalito al monolocale e ha recuperato i fogli dalla tasca del giubbotto sporco. Nessuna lettura o consegna al padre giocata. Cappotto pulito, cappellino di lana e sciarpa, fascia visibile, chiavi, telefono e portafogli.
+Nicolò è sul sedile anteriore del passeggero. Il padre ha accostato dietro un furgone, pochi metri oltre la farmacia. Cappotto pulito, cappellino di lana e sciarpa, fascia visibile, chiavi, telefono, portafogli e verbale di dimissione in tasca.
 
 - Alle 00:18, dopo la domanda di Mariani sulla voragine, Nicolò descrive con incertezza una sala e una luce azzurra. Mariani spiega che i sanitari valutano una possibile esposizione anche per chi lavora ancora sul posto.
 - Nicolò conferma di aver provato ad aiutare il carabiniere, chiede come stia e se sia lui l'altro caso. Ipotizza un possibile contatto con la luce blu, senza certezze. Mariani distingue i due soccorritori senza identificare il secondo. Non ha aggiornamenti sulle condizioni di Rinaldi.
@@ -36,6 +36,8 @@ Il padre aspetta in auto. Nicolò è risalito al monolocale e ha recuperato i fo
 - 10:07. Sul telefono vede le anteprime di Sara («Buona Vigilia! 😊»), della risposta notturna di Alessia, dei due messaggi di Sara della sera prima e dell'aggiornamento MilanoToday sulla persona raggiunta a Segrate. Nessuna risposta inviata. Il padre chiede il foglio per il farmacista. Nicolò prova a porgerglielo e chiede di restare in auto. Il padre acconsente. I fogli sono rimasti a casa nel giubbotto. Nessuna consegna né acquisto.
 
 - 10:08. Il padre si offre di salire. Nicolò vuole occuparsene di persona per non mostrargli lo stato del giubbotto. Quel motivo non è stato detto al padre. Messaggio a Sara «hey buona vigilia! allora come va oggi?». Lei risponde alle 10:11 «Bene dai 😂 stiamo facendo le prove per vedere se domani ci stiamo tutti a tavola» e «A quanto pare sono ancora abbastanza giovane per stare al tavolo dei bambini 🙃 Tu come stai?». Il padre aspetta al portone mentre Nicolò recupera i fogli.
+
+- 10:15–10:23. Il verbale riporta accesso in ambulanza e orari reali. Nicolò lo ripone senza mostrarlo, torna al posto del passeggero e dice che andrà personalmente in farmacia. Il padre accetta. La madre ha telefonato al padre per il pane. Arrivati, Nicolò scherza sul profumo del pane, declina l'offerta di soldi del padre e accenna al sostegno economico dei genitori. Nessun acquisto né passaggio di denaro.
 
 ## Cosa sa e cosa ha detto
 
