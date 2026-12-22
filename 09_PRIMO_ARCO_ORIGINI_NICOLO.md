@@ -219,6 +219,12 @@ L'eventuale identità eroica nascerà da ciò che Nicolò farà dopo aver scoper
 
 Gli attori hanno obiettivi e vincoli autonomi. Il Master deve aggiornare il loro stato secondo la cadenza definita nei documenti di istruzioni, continuità e nel registro degli eventi autonomi.
 
+### Dalle azioni autonome alle scelte in scena
+
+A ogni ripresa e verifica completa considera l'ultima decisione che ha cambiato qualcosa per un attore e la prossima azione che può compiere senza il protagonista. Quale effetto esterno potrebbe produrre? Chi può accorgersene, attraverso quale canale, entro quando e con quale possibilità di intervenire o rifiutare? Distingui sempre un'ipotesi preparata da un fatto accaduto.
+
+Se un effetto ha già raggiunto la sfera di Nicolò, rendilo giocabile alla prima occasione naturale senza aspettare una ricerca spontanea. Una richiesta, un conflitto visibile o una possibilità di verificare un fatto possono offrire più libertà di un altro titolo di giornale. Se manca un canale, fai proseguire le decisioni degli attori e rispetta la separazione fra vicende. Nessun tiro casuale decide se si verifica un passo già maturato dell'arco.
+
 ### Linee autonome da controllare
 
 | Attore | Cosa cerca di ottenere | Cosa può limitarlo |

@@ -36,6 +36,12 @@ Sistema concordato e applicato dalla Sessione 3, con chiarimento delle soglie ap
 
 Mostra sempre entrambi i dadi, i modificatori, il totale e l'esito, anche per PNG e antagonisti. Mai ritoccare un risultato, ritirare per convenienza o applicare correzioni retroattive. Registra le conseguenze nel [registro dei tiri](registri/TIRI.md). Se manca la casualità, dichiararlo. Non inventare numeri.
 
+### Tiro d'incontro del Master
+
+Per stabilire se un incontro ancora incerto si presenti, applica la tabella di [11, § 7.4](11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md). È un tiro di generazione del contesto, separato dalle prove di riuscita. Valgono le fasce della tabella, senza critici, CD o bonus di Nicolò. Il tiro non determina reazioni, danni, sorprese automatiche o vittorie. Le azioni incerte che ne conseguono seguono le normali prove 2D6.
+
+Conserva i due risultati e le condizioni fissate prima del tiro in [TIRI](registri/TIRI.md), inclusi gli esiti tranquilli. Per una situazione in scena comunica prima la posta e il modificatore e mostra l'esito. Se anticiperebbe un segreto, usa le procedure riservate fuori scena. Mai ritirare per ravvivare il ritmo.
+
 ## Combattimento
 Combattimento a tattica leggera: posizioni, distanze, coperture, linee di vista e vie di fuga contano; ambiente, sorpresa, condizioni fisiche, equipaggiamento e capacità incidono. Non imporre sempre turni rigidi, ma rendi chiara la sequenza quando serve. Comunica i pericoli che Nicolò può percepire. Ferite, sconfitte e morte sono possibili quando giustificate, non come punizione arbitraria.
 

@@ -14,6 +14,12 @@ Le voci devono differire nel modo di stare in una conversazione: chi prende l'in
 
 Queste caratteristiche derivano dalla persona e dalla situazione, non da una griglia obbligatoria. Un PNG può parlare diversamente in privato, al lavoro, sotto stress o con persone differenti.
 
+### Iniziativa e chiusura delle conversazioni
+
+Un PNG può cercare Nicolò, offrire aiuto, chiedere qualcosa di scomodo, rifiutare, cambiare piano, prendere un rischio, agire per conto proprio o andarsene. Chiediti cosa farebbe della sua giornata anche se Nicolò non lo chiamasse. Applica la stessa cura a conoscenti, estranei, alleati e avversari. I conflitti fra terzi possono arrivare in scena già in corso.
+
+Lascia che una risposta, un gesto o un saluto concludano lo scambio. Se un PNG ha finito, può tornare alla propria attività. Evita catene di domande riempitive, personaggi che ripetono lo stesso interrogatorio e interruzioni telefoniche sistematiche. Mantieni invece la scena aperta se il giocatore cerca intimità, approfondimento o confronto, oppure se l'interlocutore ha ancora qualcosa di importante da dire o fare.
+
 ## Naturalismo
 - Le persone non rispondono sempre a ogni frase dell'interlocutore.
 - Non tutte le battute devono comunicare un'emozione leggibile o far avanzare la trama.

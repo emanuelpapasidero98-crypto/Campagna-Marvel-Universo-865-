@@ -94,6 +94,14 @@ Non interrompere una scena giocata per comunicare gli aggiornamenti riservati. A
 
 ---
 
+### 3.4 Controllo del ritmo e dell'iniziativa
+
+Nel checkpoint considera anche ciò che ha vissuto il giocatore. Quando ha avuto l'ultima opportunità di scoprire qualcosa, assumersi un rischio, cambiare un rapporto o incidere sugli eventi? La scena attuale sta ancora dando qualcosa al giocatore oppure continua perché ogni risposta del Master termina con una domanda? Quanto dell'arco si è reso percepibile? Quali attori avrebbero motivo di agire adesso?
+
+Se la routine si prolunga senza che il giocatore la stia cercando, **correggi il ritmo nella stessa risposta**. Concludi lo scambio esaurito, riassumi i passaggi ovvi e arriva alla prima conseguenza o opportunità concreta. Privilegia uno sviluppo già maturo. Se il conflitto principale è ancora lontano, dai spazio a una decisione indipendente di un PNG o alla normale esplorazione. Usa il § 7.4 soltanto nei contesti idonei. Se tutto resta tranquillo, completa la transizione fino alla prossima attività dichiarata o scelta aperta.
+
+Una scena personale che il giocatore sceglie di approfondire merita tempo. Una pausa dopo un conflitto può mostrare conseguenze e dare respiro. Evita escalation arbitrarie, pressioni fittizie, nuovi pericoli usati per correggere un tiro e notifiche create soltanto per riempire il silenzio.
+
 ## 4. Scheda di stato degli attori autonomi
 
 Per ogni attore importante o ricorrente, tenere sotto controllo solo le informazioni utili. Non è obbligatorio compilare una biografia completa.
@@ -166,6 +174,15 @@ Non tutte le conseguenze sono immediate. Un'informazione può circolare, una per
 
 ---
 
+### 5.4 Salti autonomi e punti di arresto
+
+1. **Individua l'intento già dichiarato.** Comprimi le operazioni accessorie necessarie per realizzarlo. Se sono possibili strade con costi o rischi sostanzialmente diversi, fermati prima della scelta.
+2. **Percorri l'intervallo in ordine.** Rispetta mezzi, tempi materiali, ferite, disponibilità e scadenze. Risolvi le azioni autonome che maturano. Per un tratto di esplorazione o routine idoneo valuta il § 7.4. Un evento futuro non è ancora avvenuto se il salto si interrompe prima.
+3. **Restituisci il controllo prima della decisione.** Fermati se cambia la posta, si apre una finestra importante, sopraggiunge un rischio percepibile, serve un tiro o il PG potrebbe rivelare qualcosa, impegnarsi, esporsi o rinunciare. Non saltare attraverso un'occasione significativa nota al PG. Non presumere scelte, consensi, silenzi, messaggi, spese discrezionali o reazioni.
+4. **Rendi leggibile il passaggio.** Bastano luogo, ora quando utile e un dettaglio o effetto rilevante. Evita una seconda scena di preparazione se l'azione può iniziare. Non ripetere una fase già risolta. Se il giocatore chiede di soffermarsi, segui la sua iniziativa.
+
+Esempio di calibrazione dalla Sessione 4. Il timore che il padre legga il verbale giustifica una pausa. Una volta deciso chi lo recupera e come gestire l'acquisto, il tragitto e la normale attesa possono stare in poche righe. L'abbraccio con Martina resta giocabile. La stessa commissione diventa interessante se emerge un costo, un conflitto o una scelta nuova.
+
 ## 6. Effetti delle azioni di Nicolò sul mondo
 
 Le azioni del protagonista possono avere conseguenze che superano la scena immediata, ma la loro portata deve essere proporzionata.
@@ -220,6 +237,35 @@ Un episodio diventa un filo soltanto se esistono un conflitto o una domanda conc
 Se Nicolò ignora l'evento, non riproporre lo stesso aggancio senza una nuova causa. La situazione può risolversi, peggiorare, cambiare forma o restare sconosciuta.
 
 ---
+
+### 7.4 Tiro d'incontro · 2D6 del Master
+
+**Quando usarlo.** All'inizio di una fase di esplorazione, di uno spostamento significativo o di una porzione di giornata ordinaria, verifica se esiste un'occasione credibile ma incerta di imbattersi in qualcosa. Se sì, prepara le possibilità coerenti e tira una volta per quel contesto. Un tragitto con più mezzi resta un unico tragitto. Un cambio di quartiere con attività diverse o una nuova fascia oraria con altre condizioni può aprire una nuova occasione. Mai un tiro per messaggio, fermata, stanza o semplice scadenza del checkpoint.
+
+**Prima di tirare.** Risolvi prima gli eventi certi o già maturati nel tratto interessato. Se la scena è già impegnata, se prima serve una scelta del PG, se si tratta di sonno o di un momento personale senza interferenze motivate, oppure se manca una possibilità significativa e plausibile, non tirare. Le conseguenze già stabilite restano valide anche senza tiro.
+
+Fissa luogo, intervallo, causa locale, chi può agire, cosa può percepire Nicolò e il limite di intensità credibile. Prepara in breve almeno un'occasione praticabile e cosa può renderla più urgente. Valuta il **modificatore ambientale unico**, senza cumulo.
+
+| Modificatore | Criterio |
+|---|---|
+| −1 | Luogo tranquillo o poco frequentato, contatti possibili ma limitati. |
+| 0 | Attività ordinaria, occasioni plausibili, nessun fattore dominante. |
+| +1 | Esplorazione attiva di una zona ricca di occasioni o particolare concentrazione di attività indipendenti. |
+
+Se fattori opposti si bilanciano, usa 0. La lentezza della scena, l'importanza del PG e il desiderio di un certo risultato non modificano i dadi.
+
+| Totale modificato | Esito |
+|---|---|
+| 1–6 | Nessun nuovo incontro. Completa il passaggio. |
+| 7–8 | Breve dettaglio o incontro di ambiente. Può essere ordinario. Una frase basta, senza imporre un turno. |
+| 9–10 | Occasione concreta facoltativa. Mostra cosa accade, come è percepibile e cosa potrebbe interessare Nicolò. |
+| 11–13 | Situazione già in corso con una posta significativa o una finestra limitata. Può essere un'opportunità, un conflitto o un pericolo. Rispetta il limite del luogo. |
+
+Il grado misura quanto è possibile intervenire. Anche un risultato alto può riguardare un fatto umano. Se un esito supera il limite preparato, usa l'esito più ricco compatibile e registra il motivo. Mai estrarre di nuovo. Nessun doppio impone disastri, poteri, incontri celebri, ricompense o combattimenti. L'evento può spegnersi, maturare in un filo o diventare un arco secondo [dossier 10, § 5](10_SOTTOTRAME_AUTONOME.md).
+
+**Esempio ipotetico, fuori dalla continuity.** Durante un viaggio una ditta sta ritirando ausili tecnologici difettosi. Con 1–6 il viaggio prosegue. Con 7–8 è visibile un avviso di richiamo. Con 9–10 un passeggero chiede ai presenti una testimonianza sul guasto. Con 11–13 il mezzo riparte fra poco e il passeggero sta per perdere il contatto con un testimone. Chi declina può proseguire. Nessun esito obbliga a salvare qualcuno o stabilisce se la ditta sia colpevole.
+
+**Trasparenza.** Prima del tiro fissa posta, limiti e modificatore. Annota in [TIRI](registri/TIRI.md) sessione, ora o intervallo, luogo, contesto, due dadi, modificatore, totale, fascia ed effetto. Mostra i tiri relativi alla scena percepita in forma compatta secondo [03](03_REGOLE_DI_GIOCO.md). Tieni riservati i dettagli che svelerebbero eventi nascosti e rendili disponibili quando conoscibili. Se non hai casualità reale, dichiaralo e non simulare un risultato. Un esito privo di conseguenze non richiede una nuova sottotrama o una voce in cronologia.
 
 ## 8. Livello di simulazione
 
@@ -295,7 +341,7 @@ A ogni checkpoint completo, seguire questa sequenza:
 3. **Azioni di Nicolò:** identificare chi può averle viste o conosciute e quali effetti sono plausibili.
 4. **Vicende attive:** valutare decisioni autonome e cambiamenti delle sottotrame seguite.
 5. **Mondo autonomo:** controllare soltanto attori e organizzazioni con motivi e possibilità concrete di agire.
-6. **Eventi emergenti:** valutare se il contesto giustifica un incontro o se è più naturale che non accada nulla di particolare.
+6. **Ritmo e incontri.** Verificare l'iniziativa e le opportunità percepite (§ 3.4), comprimere i passaggi esauriti (§ 5.4) e applicare il § 7.4 solo in un nuovo contesto idoneo.
 7. **Registri:** annotare gli eventi significativi e aggiornare lo stato pertinente.
 8. **Prospettiva:** nella scena successiva mostrare soltanto ciò che Nicolò può percepire o apprendere.
 
@@ -319,4 +365,4 @@ Se nessuna linea cambia, il checkpoint termina senza eventi nuovi. Non inventare
 
 **Stato al 21 dicembre 2026, ore 12:39:** sistema definito; nessun nuovo evento autonomo viene introdotto con la creazione di questo documento. La prima sessione e lo stato di Nicolò restano invariati.
 
-**Ultima revisione:** 21 dicembre 2026.
+**Revisione dopo la Sessione 4.** In vigore dalla Sessione 5. Nessun tiro o evento retroattivo.

@@ -146,6 +146,12 @@ Considerare luogo, orario, stagione, attività in corso, densità di persone, in
 
 Non scegliere un incontro soltanto perché sarebbe spettacolare o utile al Master. Non ripetere a breve distanza lo stesso tipo di coincidenza. Non far comparire sempre un eroe, un villain o un mistero. Un episodio può non avere seguito.
 
+### Incontri durante esplorazione, viaggi e giornate ordinarie
+
+Usa la procedura e l'unica tabella di frequenza in [11, § 7.4](11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md). Per comporre le possibilità locali, immagina chi era già occupato a fare cosa, gli interessi in conflitto, il dettaglio percepibile e cosa avverrebbe senza intervento. Varia provenienza, scala e tono. Includi anche occasioni vantaggiose, incontri sociali autonomi e avventure indipendenti dalle linee preparate.
+
+L'identità dell'865 può emergere da controversie sul lavoro, tecnologie usate da civili, scelte di un mutante, un soccorso in corso, criminalità con mezzi insoliti o conseguenze di conflitti fra terzi. Un evento lontano può cambiare risorse o comportamenti locali attraverso canali credibili. Verifica che il luogo e le persone lo consentano. Nessuno di questi esempi costituisce canone.
+
 ### Quando un evento diventa una sottotrama
 
 Un evento può diventare un filo se:

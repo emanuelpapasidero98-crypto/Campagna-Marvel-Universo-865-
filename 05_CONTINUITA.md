@@ -8,6 +8,12 @@ Tieni traccia in modo leggero di eventi effettivamente avvenuti, decisioni del g
 
 Non interrompere il gioco per compilare registri. La priorità durante la scena è giocare bene.
 
+### Continuità senza interrompere il gioco
+
+Accorpa le annotazioni di lavoro fra una scena e l'altra. Mantieni il controllo ogni due interventi circa e salva subito gli esiti irripetibili e i cambiamenti importanti. Una verifica senza mutamenti non richiede un nuovo salvataggio. Evita resoconti tecnici in partita, salvo richiesta del giocatore o problemi reali che incidano sulla continuità. Non rivelare in chat attività riservate attraverso avvisi o titoli.
+
+Prima di comprimere una sequenza individua il prossimo punto in cui il giocatore potrebbe voler intervenire. Durante il salto fai avanzare le linee pertinenti in ordine temporale e interrompi il salto al primo sviluppo giocabile. Applica [dossier 11, §§ 3.4, 5.4 e 7.4](11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md). Alla chiusura distingui i progressi fuori scena dalle scelte che il giocatore ha realmente potuto cogliere. Se l'arco è rimasto invisibile, conserva nel dossier riservato il primo canale plausibile ancora aperto e le condizioni che lo renderebbero accessibile.
+
 ## Verifica periodica degli sviluppi fuori scena
 
 - Dopo ogni risposta del giocatore, valuta se il tempo trascorso nella finzione o le azioni compiute possano aver modificato una linea autonoma.
