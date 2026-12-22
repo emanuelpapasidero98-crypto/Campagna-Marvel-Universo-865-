@@ -29,3 +29,7 @@ Non dedurre ulteriori relazioni o sentimenti oltre ai fatti confermati in 04_NPG
 - **Nicolò e Sara.** Si confermano il piacere della mattinata e l'attesa per domenica. Prenotazione e posizione ricevute. Non risulta che Sara sia stata aggiornata sull'incidente. Il resoconto di Nicolò sul dubbio di Sara è la sua interpretazione, non una nuova confidenza di lei.
 - **Nicolò, Martina e Alessia.** Nicolò si assume la colpa e si offre di pagare la macchina. Martina insiste di avere scelto liberamente. Alessia chiede a lui la verità sulla sorella, viene rassicurata, rinvia la questione economica. Non è stato stabilito un debito né un importo.
 - **Famiglia Ferri.** Nicolò ha detto ai genitori di voler passare più tempo con loro. Aspettano il figlio la mattina del 24. Il padre ha ricevuto il filmato diurno. Nessuno dei due ha appreso da lui dell'incidente serale.
+
+## Sessione 4 · 24 dicembre 2026, 00:29–00:31 circa
+
+- **Nicolò e Martina.** Nicolò acconsente alla visita. Le riferisce che la spalla è gonfia, senza fratture o lussazioni. Si scusa per l'idea di andare a Segrate e per il telefono. Anche lei era curiosa e rivendica la scelta. Le pesa aver perso il telefono. Gli confida di averlo creduto morto dopo lo scoppio, quando lo chiamava senza ottenere risposta. Nicolò scherza sul fatto che si stia rammollendo e le dice che non avrebbe sopportato che le succedesse qualcosa. Lei non ha assistito al colloquio con Mariani.
