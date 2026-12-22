@@ -70,3 +70,8 @@ Alla chiusura della prima sessione non erano stati fissati eventi autonomi signi
 ### Chiusura della Sessione 3 · 24 dicembre, 00:18
 
 Mariani comunica a Nicolò solo l'esistenza di un caso simile fra i soccorritori. Non gli specifica ruolo o identità. Il confronto è ora noto a Nicolò, la sua risposta resta da giocare. I notiziari riferiscono il cedimento, i feriti e l'evacuazione. Nessun aggiornamento oltre le 00:18. Stato di ripresa in [STATO_ATTUALE.md](STATO_ATTUALE.md).
+
+## Sessione 4 · 24 dicembre 2026, 00:18–00:28 circa
+
+- L'arco principale resta a E-005. Nessuna nuova scadenza maturata per le tre sottotrame in questi dieci minuti. A Segrate proseguono le ricerche di accessi alternativi, nessuna nuova informazione per il box.
+- Dopo i controlli, Martina è ancora al San Raffaele con Alessia. Verso le 00:26 Martina si rivolge al personale per salutare Nicolò prima di andare via, chiedendo di lasciarlo dormire se già riposa. Fede porta la richiesta alle 00:28 circa. Non ha comunicato alle sorelle il contenuto del colloquio privato o i risultati degli esami.
