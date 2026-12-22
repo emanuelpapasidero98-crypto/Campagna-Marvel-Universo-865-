@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 4 in corso
 
-**Giovedì 24 dicembre 2026, ore 11:02 circa · Milano, casa dei genitori.**
+**Giovedì 24 dicembre 2026, ore 11:07 circa · Milano, casa dei genitori.**
 
 ## Sessione 4 · Mattina della Vigilia
 
-Nicolò è nell'ingresso di casa dei genitori. La madre lo aiuta a togliere il cappotto pulito e lo appende insieme al cappellino. Fascia reggibraccio visibile, chiavi, telefono, portafogli. Sacchetto della farmacia con entrambe le confezioni e il verbale ripiegato. Nessuna assunzione giocata dopo la farmacia. Il padre è in cucina.
+Nicolò è sul divano di casa dei genitori con il telefono. Il cappotto e il cappellino sono appesi all'ingresso. Fascia reggibraccio visibile, chiavi, telefono, portafogli. Sacchetto della farmacia con entrambe le confezioni e il verbale ripiegato. Nessuna assunzione giocata dopo la farmacia. Il padre è in cucina.
 
 - Alle 00:18, dopo la domanda di Mariani sulla voragine, Nicolò descrive con incertezza una sala e una luce azzurra. Mariani spiega che i sanitari valutano una possibile esposizione anche per chi lavora ancora sul posto.
 - Nicolò conferma di aver provato ad aiutare il carabiniere, chiede come stia e se sia lui l'altro caso. Ipotizza un possibile contatto con la luce blu, senza certezze. Mariani distingue i due soccorritori senza identificare il secondo. Non ha aggiornamenti sulle condizioni di Rinaldi.
@@ -45,6 +45,9 @@ Nicolò è nell'ingresso di casa dei genitori. La madre lo aiuta a togliere il c
 
 - 11:00–11:02. La madre vede la fascia. Nicolò le racconta della caduta dalle scale, esclude fratture e lussazioni e riferisce di aver acquistato le medicine. Il padre dice di averlo saputo da poco e ripete la motivazione del silenzio. Nicolò non risponde esplicitamente su orario e trauma alla testa. Nessuno dei genitori ha letto il verbale.
 
+- 11:02–11:04. La madre propone di far dormire Nicolò sul divano per la Vigilia. Lui risponde «va bene va bene», declina la colazione, si siede sul divano e toglie il silenzioso. La madre prepara il caffè.
+- 11:05–11:07. Nicolò scherza con Sara su Economia e Psicologia e le invia un selfie sorridente con la fascia e la didascalia «direi alla grandeeeee». Sara vede la foto e chiede che cosa sia successo. Il caffè è sul tavolino.
+
 ## Cosa sa e cosa ha detto
 
 - Nicolò ha visto i frammenti sospesi, gli impulsi, la sala sotto il parcheggio, il cilindro squarciato, la massa azzurra e i filamenti. Ha segnalato una sala e la probabile sopravvivenza di Rinaldi, poi recuperato vivo. Una voce distinta diceva «Eravamo in cinque». Sorte dei cinque ignota.
@@ -57,7 +60,7 @@ Nicolò è nell'ingresso di casa dei genitori. La madre lo aiuta a togliere il c
 
 - Spalla **sinistra** gonfia e dolente, braccio sostenuto dalla **fascia reggibraccio** applicata da Elena in ambulanza (Sessione 3). Mano sinistra libera, movimenti della spalla dolorosi e limitati. Dolore attenuato dopo l'analgesico. Mariani riferisce radiografia senza fratture o lussazioni e TAC senza lesioni acute. Stordimento e udito ovattato dopo l'onda, perdita di coscienza incerta. Esami comunicati alle 00:46.
 - Mano **destra** mobile. Alle 04:12 il palmo e le altre dita sono tornati caldi, freddo ancora netto lungo l'indice e sul dorso verso il polso. Al confronto manuale Riva trova le mani di temperatura pressoché uguale. Alla prova distingue la puntura sul mignolo. Sull'indice il contatto è localizzato ma poco definito, seguito da un formicolio transitorio sul dorso fino al polso. Nicolò riferisce a Riva che è la prima volta e che non si è esteso oltre il dorso. Nessuna causa accertata. Tre segni ramificati dalla base dell'indice verso il polso, cute integra, rossore attenuato. Tocco della garza percepito distintamente su mignolo, anulare e medio, attenuato sull'indice. Prima dell'ingresso di Fede apre e richiude la mano senza difficoltà. I segni risaltano a pugno chiuso e non sono dolorosi.
-- Uscito con cappello di lana, scaldacollo, giubbotto pesante, guanti e scarponcini. Giubbotto sfilato in ambulanza, guanto destro perso. Chiavi ritrovate nel giubbotto. Telefono funzionante, pellicola crepata in alto a destra, silenzioso impostato. Il 43% è la lettura delle 22:47, non quella attuale. Chiamata con il padre delle 07:46 conclusa.
+- Uscito con cappello di lana, scaldacollo, giubbotto pesante, guanti e scarponcini. Giubbotto sfilato in ambulanza, guanto destro perso. Chiavi ritrovate nel giubbotto. Telefono funzionante, pellicola crepata in alto a destra, suoneria riattivata alle 11:04. Il 43% è la lettura delle 22:47, non quella attuale. Chiamata con il padre delle 07:46 conclusa.
 - Spesa certa precedente di 10,80 € per le colazioni e 17,40 € con carta in farmacia il 24. Biglietto urbano fatto, importo e saldo ignoti. Nessun pagamento per l'auto.
 
 ## Continuità dei dialoghi
@@ -68,7 +71,7 @@ Nicolò è nell'ingresso di casa dei genitori. La madre lo aiuta a togliere il c
 
 - **Dott. Riva**, neurologo · nome `#515B87`, battute `#434D77`.
 
-- **Papà** · nome `#795548`, battute `#684A3D`.
+- **Papà (Giorgio)** · nome `#795548`, battute `#684A3D`.
 - **Medico del mattino** · nome `#596C3B`, battute `#485B30`.
 
 - **Farmacista** · nome `#456B84`, battute `#365A70`.
@@ -80,8 +83,8 @@ Nicolò è nell'ingresso di casa dei genitori. La madre lo aiuta a togliere il c
 | Quando | Fatti confermati e questioni aperte |
 |---|---|
 | Ora | Martina, medicata allo zigomo destro, ha ricevuto controlli al San Raffaele. La sorella Alessia l'ha raggiunta. Telefono di Martina disperso con possibile video, borsa lasciata nella Fiat 500 grigia di Alessia, finestrini laterali rotti. Nicolò si è offerto di pagare. Alessia ha rinviato il discorso. |
-| Comunicazioni | Nicolò ha scelto di non avvisare subito i suoi. Nessuna comunicazione dell'incidente a genitori o Sara giocata. Sara ha scritto alle 21:48 e alle 22:19 del 23. Nuovo augurio di Sara alle 10:07 del 24. Risposta di Nicolò alle 10:08, nuovi messaggi di Sara alle 10:11. |
-| Vigilia, oggi | Il padre è arrivato sotto casa alle 10:02. Cena in quattro con la nonna. Il padre conta di prenderla alle 17. Lei resta a dormire, Nicolò prevedeva di tornare al monolocale. Le conseguenze dell'ospedale sui piani restano aperte. |
+| Comunicazioni | Nicolò ha scelto di non avvisare subito i suoi. I genitori conoscono la versione delle scale. Sara ha visto la fascia, nessuno dei tre sa di Segrate per quanto riguarda Nicolò. Sara ha scritto alle 21:48 e alle 22:19 del 23. Nuovo augurio di Sara alle 10:07 del 24. Risposta di Nicolò alle 10:08, nuovi messaggi di Sara alle 10:11. |
+| Vigilia, oggi | Il padre è arrivato sotto casa alle 10:02. Cena in quattro con la nonna. Il padre conta di prenderla alle 17. Lei resta a dormire, Nicolò prevedeva di tornare al monolocale, ma la madre ha proposto il divano. Le conseguenze dell'ospedale sui piani restano aperte. |
 | 25–27 dicembre | Pranzi dai genitori tutti e tre i giorni. Il 25 in sei, con la nonna, zia Roberta e zio Paolo. Due pigiamoni scelti per i genitori. |
 | Domenica 27, sera | Cena con Sara **prenotata per due alle 20:30 a nome di Sara**. Posizione su Alzaia Naviglio Grande già ricevuta. Chi paga resta aperto. Nessuna terza uscita fissata. |
 | Altro | Promessa a Martina di inoltrare aggiornamenti, caffè promesso da Sara a Martina, regalo per il padre di Sara da verificare. Gruppo Procedura Civile, quesito di Luca e anteprima di Giulia invariati. |
