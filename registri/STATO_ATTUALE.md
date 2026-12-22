@@ -1,20 +1,20 @@
-# Stato attuale · Sessione 4, apertura
+# Stato attuale · Sessione 4 in corso
 
-**Giovedì 24 dicembre 2026, ore 00:18 · San Raffaele, pronto soccorso, area di osservazione.**
+**Giovedì 24 dicembre 2026, ore 00:19 circa · San Raffaele, pronto soccorso, area di osservazione.**
 
-## Ripresa della Sessione 4
+## Sessione 4 · Colloquio in osservazione
 
-Nicolò è sul lettino dietro una tenda azzurra. La dott.ssa Silvia Mariani, seduta accanto a lui, ha riferito di un altro soccorritore con striature simili all'avambraccio e freddo localizzato. L'ultima battuta è sua.
+Nicolò è sul lettino dietro la tenda azzurra. Silvia Mariani è seduta accanto a lui. Martina e Alessia non sono entrate nel box. Nessuna decisione sul rientro.
 
-> «Nicolò, riesci a raccontarmi cos'hai visto dentro quella voragine?»
-
-**La risposta spetta al giocatore.** Nessun assenso, rifiuto, silenzio o gesto già giocato. Il salto temporale si è fermato a questa domanda. Nessuna dimissione o decisione sul rientro. Non collocare Martina o Alessia nel box senza un ingresso in scena.
+- Alle 00:18, dopo la domanda di Mariani sulla voragine, Nicolò descrive con incertezza una sala e una luce azzurra. Mariani spiega che i sanitari valutano una possibile esposizione anche per chi lavora ancora sul posto.
+- Nicolò conferma di aver provato ad aiutare il carabiniere, chiede come stia e se sia lui l'altro caso. Ipotizza un possibile contatto con la luce blu, senza certezze. Mariani distingue i due soccorritori senza identificare il secondo. Non ha aggiornamenti sulle condizioni di Rinaldi.
+- Ultima domanda di Mariani in attesa di risposta. «Cos'è che ti fa pensare che quella luce possa averti toccato?»
 
 ## Cosa sa e cosa ha detto
 
 - Nicolò ha visto i frammenti sospesi, gli impulsi, la sala sotto il parcheggio, il cilindro squarciato, la massa azzurra e i filamenti. Ha segnalato una sala e la probabile sopravvivenza di Rinaldi, poi recuperato vivo. Una voce distinta diceva «Eravamo in cinque». Sorte dei cinque ignota.
 - Ha sentito freddo alle dita mentre portava il guanto. Nel rialzarsi il guanto destro si è sfilato su un ferro. Il filamento ha raggiunto il guanto ormai sfilato, che è stato trascinato nella voragine. Non è accertato il contatto diretto con la pelle. Nicolò ricorda il filamento ma, per timore dichiarato dal giocatore, a Elena ha risposto di non sapere. Non ha riferito la dinamica del guanto ai sanitari.
-- Mariani conosce il riscontro clinico e il confronto con un altro caso. Non ha detto chi sia quella persona. Non attribuirle conoscenza delle cose taciute. Nessun potere, diagnosi straordinaria o causa stabiliti.
+- Mariani conosce il riscontro clinico e il confronto con un altro caso. Ha escluso che si tratti del carabiniere caduto, senza dire chi sia quella persona. Non attribuirle conoscenza delle cose taciute. Nessun potere, diagnosi straordinaria o causa stabiliti.
 
 ## Condizioni e oggetti
 
