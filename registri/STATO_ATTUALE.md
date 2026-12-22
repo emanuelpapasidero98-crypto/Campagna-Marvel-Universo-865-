@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 4 in corso
 
-**Giovedì 24 dicembre 2026, ore 10:56 circa · Milano, auto parcheggiata sotto casa dei genitori.**
+**Giovedì 24 dicembre 2026, ore 11:02 circa · Milano, casa dei genitori.**
 
 ## Sessione 4 · Mattina della Vigilia
 
-Nicolò è sul sedile anteriore del passeggero. Il padre ha parcheggiato sotto casa, scende a prendere le borse della spesa. Cappotto pulito, cappellino di lana e sciarpa, fascia visibile, chiavi, telefono, portafogli. Sacchetto della farmacia con entrambe le confezioni e il verbale ripiegato. La madre non è ancora comparsa in scena.
+Nicolò è nell'ingresso di casa dei genitori. La madre lo aiuta a togliere il cappotto pulito e lo appende insieme al cappellino. Fascia reggibraccio visibile, chiavi, telefono, portafogli. Sacchetto della farmacia con entrambe le confezioni e il verbale ripiegato. Nessuna assunzione giocata dopo la farmacia. Il padre è in cucina.
 
 - Alle 00:18, dopo la domanda di Mariani sulla voragine, Nicolò descrive con incertezza una sala e una luce azzurra. Mariani spiega che i sanitari valutano una possibile esposizione anche per chi lavora ancora sul posto.
 - Nicolò conferma di aver provato ad aiutare il carabiniere, chiede come stia e se sia lui l'altro caso. Ipotizza un possibile contatto con la luce blu, senza certezze. Mariani distingue i due soccorritori senza identificare il secondo. Non ha aggiornamenti sulle condizioni di Rinaldi.
@@ -43,6 +43,8 @@ Nicolò è sul sedile anteriore del passeggero. Il padre ha parcheggiato sotto c
 
 - 10:33–10:56. L'articolo letto dal padre cita feriti fra i civili, un carabiniere e locali sotterranei. Nessun decesso annunciato, ricerche ancora in corso. Nicolò commenta l'operato delle forze dell'ordine e si dice sollevato. Il padre distingue le decisioni sull'accesso da chi era sul posto. Nessuna rivelazione sulla presenza di Nicolò. Arrivo sotto casa dei genitori.
 
+- 11:00–11:02. La madre vede la fascia. Nicolò le racconta della caduta dalle scale, esclude fratture e lussazioni e riferisce di aver acquistato le medicine. Il padre dice di averlo saputo da poco e ripete la motivazione del silenzio. Nicolò non risponde esplicitamente su orario e trauma alla testa. Nessuno dei genitori ha letto il verbale.
+
 ## Cosa sa e cosa ha detto
 
 - Nicolò ha visto i frammenti sospesi, gli impulsi, la sala sotto il parcheggio, il cilindro squarciato, la massa azzurra e i filamenti. Ha segnalato una sala e la probabile sopravvivenza di Rinaldi, poi recuperato vivo. Una voce distinta diceva «Eravamo in cinque». Sorte dei cinque ignota.
@@ -70,6 +72,8 @@ Nicolò è sul sedile anteriore del passeggero. Il padre ha parcheggiato sotto c
 - **Medico del mattino** · nome `#596C3B`, battute `#485B30`.
 
 - **Farmacista** · nome `#456B84`, battute `#365A70`.
+
+- **Mamma** · nome `#A15046`, battute `#874239`.
 
 ## Persone e impegni
 
