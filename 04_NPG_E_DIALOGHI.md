@@ -82,8 +82,8 @@ Non assegnare un segreto a ogni PNG. Alcuni personaggi sono esattamente ciò che
 
 ### Genitori di Nicolò
 
-- **Padre.** Lo chiama «giovanotto», fa battute sulle porzioni e si lamenta di vederlo poco. Ripara l'anta rimasta in sospeso da settembre. Chiede il video di Segrate e lo riceve a pranzo. Il 24 deve prendere la nonna alle 17.
-- **Madre.** Mentre cucina si preoccupa del freddo, del pranzo e del letto da preparare. Ha chiarito chi sarà presente alle feste. Sa che il figlio conta di arrivare il 24 mattina e dormire al monolocale. Nessun nome stabilito per i genitori. Non sanno dell'uscita serale per quanto giocato.
+- **Padre, Giorgio.** Nome confermato dalla moglie la mattina della Vigilia. Lo chiama «giovanotto», fa battute sulle porzioni e si lamenta di vederlo poco. Ripara l'anta rimasta in sospeso da settembre. Chiede il video di Segrate e lo riceve a pranzo. Il 24 deve prendere la nonna alle 17.
+- **Madre.** Mentre cucina si preoccupa del freddo, del pranzo e del letto da preparare. Ha chiarito chi sarà presente alle feste. Sa che il figlio conta di arrivare il 24 mattina e dormire al monolocale. Il suo nome non è ancora stabilito. Il 24 propone a Nicolò di fermarsi a dormire sul divano. Entrambi i genitori hanno sentito la versione della caduta dalle scale e ignorano l'uscita a Segrate.
 
 ### Alessia
 
