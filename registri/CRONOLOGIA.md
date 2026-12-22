@@ -56,5 +56,6 @@ Registro degli eventi confermati, in ordine temporale.
 | 08:51–10:02 | Doccia e cambio con cautela, poi attesa. Il padre arriva e fa lo squillo concordato. | Monolocale a Milano | Nicolò ancora in casa. Fascia reggibraccio visibile. |
 | 10:02–10:07 | In auto Nicolò racconta al padre della presunta caduta dalle scale. Alla farmacia manca il foglio delle dimissioni. | Milano | Il padre sa del pronto soccorso ma non della presenza del figlio a Segrate. |
 | 10:08–10:15 circa | Nicolò risponde agli auguri di Sara. Il padre lo riporta al portone. Nicolò sale a prendere i fogli di persona. | Auto → monolocale | Sara risponde durante il tragitto. Il padre aspetta in macchina, nessun acquisto. |
+| 10:15–10:33 | Recupera il verbale senza mostrarlo al padre. In farmacia riceve istruzioni scritte sulle confezioni e paga con carta 17,40 €. | Monolocale → farmacia → auto | Al rientro il padre gli mostra le notizie di Segrate. Apprende dell'estrazione di una persona viva. |
 
 Aggiornare solo con eventi avvenuti o confermati. Distinguere la data dell'evento dalla data in cui Nicolò ne viene a conoscenza, se differenti.
