@@ -1,16 +1,19 @@
 # Stato attuale · Sessione 4 in corso
 
-**Giovedì 24 dicembre 2026, ore 00:21 circa · San Raffaele, pronto soccorso, area di osservazione.**
+**Giovedì 24 dicembre 2026, ore 00:28 circa · San Raffaele, pronto soccorso, area di osservazione.**
 
 ## Sessione 4 · Colloquio in osservazione
 
-Nicolò è sul lettino dietro la tenda azzurra. Silvia Mariani è seduta accanto a lui. Martina e Alessia non sono entrate nel box. Nessuna decisione sul rientro.
+Nicolò è sul lettino dietro la tenda azzurra. Mariani è uscita per controllare i referti. Fede è alla tenda del box 6. Martina e Alessia non sono entrate nel box. Nessuna decisione sul rientro.
 
 - Alle 00:18, dopo la domanda di Mariani sulla voragine, Nicolò descrive con incertezza una sala e una luce azzurra. Mariani spiega che i sanitari valutano una possibile esposizione anche per chi lavora ancora sul posto.
 - Nicolò conferma di aver provato ad aiutare il carabiniere, chiede come stia e se sia lui l'altro caso. Ipotizza un possibile contatto con la luce blu, senza certezze. Mariani distingue i due soccorritori senza identificare il secondo. Non ha aggiornamenti sulle condizioni di Rinaldi.
 - Nicolò dice che gli è sembrato di vedere un raggio avvicinarsi, senza sapere se lo abbia toccato. Mariani indossa i guanti per verificare la sensibilità della mano. Il prelievo resta in attesa di referto.
 - Verso le 00:20 Nicolò dice che portava un guanto e l'ha perso. Cerca di ricostruire il ricordo e domanda se la dottoressa abbia avvisato qualcuno della sua famiglia. Mariani non ha chiamato e non le risultano chiamate dei colleghi. Gli chiede se vuole che avvisi qualcuno. Nicolò declina. Preferisce parlarne lui con la famiglia, magari dopo le feste.
-- 00:20–00:21. Nicolò appoggia la mano destra sul palmo di Mariani e controlla le notifiche con la sinistra, con una fitta alla spalla. Ripone il telefono in tasca. Riferisce di sentire appena il tocco sull'indice e domanda se debba preoccuparsi. Mariani vuole controllare subito la circolazione e chiede un Doppler. Nessun risultato ancora. Nicolò riferisce di non avere patologie note, di non assumere farmaci regolarmente e di non aver mai avuto problemi di circolazione alle mani con il freddo.
+- 00:20–00:21. Nicolò appoggia la mano destra sul palmo di Mariani e controlla le notifiche con la sinistra, con una fitta alla spalla. Ripone il telefono in tasca. Riferisce di sentire appena il tocco sull'indice e domanda se debba preoccuparsi. Mariani vuole controllare subito la circolazione e chiede un Doppler. Nicolò riferisce di non avere patologie note, di non assumere farmaci regolarmente e di non aver mai avuto problemi di circolazione alle mani con il freddo.
+
+- Verso le 00:24 Mariani riferisce che al Doppler il sangue arriva anche all'indice. Vuole proseguire l'osservazione per qualche ora, anche per il trauma. Nicolò pensa che l'amica sia già andata via. Stanco, chiede di riposare lì e valuta i mezzi al mattino o il rientro a piedi. Mariani conferma che può riposare durante l'osservazione. Nessuna partenza concordata.
+- Alle 00:28 circa l'infermiera Fede porta una coperta e chiede a Nicolò se far entrare Martina, che vorrebbe salutarlo prima di andare via. Risposta da giocare.
 
 ## Cosa sa e cosa ha detto
 
@@ -30,6 +33,8 @@ Nicolò è sul lettino dietro la tenda azzurra. Silvia Mariani è seduta accanto
 ## Continuità dei dialoghi
 
 - **Silvia Mariani** · verde petrolio, nome `#306A69`, battute `#285C5B`.
+
+- **Fede**, infermiera dai capelli rossi raccolti in uno chignon · nome `#89562F`, battute `#754524`.
 
 ## Persone e impegni
 
