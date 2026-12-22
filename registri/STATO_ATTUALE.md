@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 4 in corso
 
-**Giovedì 24 dicembre 2026, ore 04:17 circa · San Raffaele, pronto soccorso, area di osservazione.**
+**Giovedì 24 dicembre 2026, ore 07:46 · San Raffaele, pronto soccorso, area di osservazione.**
 
 ## Sessione 4 · Colloquio in osservazione
 
-Nicolò è sul lettino dietro la tenda azzurra. Martina e Alessia sono andate via. Riva conclude la valutazione della sensibilità e lascia indicazione di ricontrollarla prima di eventuali dimissioni. Nessuna decisione sul rientro.
+Nicolò è sul lettino dietro la tenda azzurra. Martina e Alessia sono andate via. Riva ha lasciato indicazione di ricontrollare la sensibilità prima di eventuali dimissioni. Chiamata in arrivo dal padre. Nessuna decisione sul rientro.
 
 - Alle 00:18, dopo la domanda di Mariani sulla voragine, Nicolò descrive con incertezza una sala e una luce azzurra. Mariani spiega che i sanitari valutano una possibile esposizione anche per chi lavora ancora sul posto.
 - Nicolò conferma di aver provato ad aiutare il carabiniere, chiede come stia e se sia lui l'altro caso. Ipotizza un possibile contatto con la luce blu, senza certezze. Mariani distingue i due soccorritori senza identificare il secondo. Non ha aggiornamenti sulle condizioni di Rinaldi.
@@ -22,6 +22,8 @@ Nicolò è sul lettino dietro la tenda azzurra. Martina e Alessia sono andate vi
 - 00:48. Nicolò usa la destra e scrive ad Alessia «Hey Ale sono Nico...la marti mi ha detto di scriverti per avvertirla che sta andando tutto bene, anche gli esami del sangue non hanno nulla di strano...scusami ancora, buonanotte e salutami martina.» Alle 00:49 sul telefono compare la risposta «Letto anche dalla Marti. Nico basta scusarti, davvero. Cerca di dormire un po’. Buonanotte da tutte e due». Nessuna apertura successiva della chat giocata.
 - 04:12. Dopo riposo intervallato dai controlli, Riva si presenta e chiede cosa sia cambiato nella mano rispetto alla sera. Nicolò riferisce un netto miglioramento, con freddo residuo all'indice destro e sul dorso.
 
+- 04:17–07:46. Nicolò ringrazia Riva e torna a riposare. Al mattino la spalla è indolenzita, il freddo all'indice meno marcato, sensibilità ancora da ricontrollare. Dalla radio del box vicino si sente che a Segrate è stata raggiunta una persona ancora bloccata. Nessuna identità comunicata. Il telefono si illumina per una chiamata del padre. Nessuna risposta giocata.
+
 ## Cosa sa e cosa ha detto
 
 - Nicolò ha visto i frammenti sospesi, gli impulsi, la sala sotto il parcheggio, il cilindro squarciato, la massa azzurra e i filamenti. Ha segnalato una sala e la probabile sopravvivenza di Rinaldi, poi recuperato vivo. Una voce distinta diceva «Eravamo in cinque». Sorte dei cinque ignota.
@@ -34,7 +36,7 @@ Nicolò è sul lettino dietro la tenda azzurra. Martina e Alessia sono andate vi
 
 - Spalla **sinistra** gonfia e dolente, braccio sostenuto dalla **fascia reggibraccio** applicata da Elena in ambulanza (Sessione 3). Mano sinistra libera, movimenti della spalla dolorosi e limitati. Dolore attenuato dopo l'analgesico. Mariani riferisce radiografia senza fratture o lussazioni e TAC senza lesioni acute. Stordimento e udito ovattato dopo l'onda, perdita di coscienza incerta. Esami comunicati alle 00:46.
 - Mano **destra** mobile. Alle 04:12 il palmo e le altre dita sono tornati caldi, freddo ancora netto lungo l'indice e sul dorso verso il polso. Al confronto manuale Riva trova le mani di temperatura pressoché uguale. Alla prova distingue la puntura sul mignolo. Sull'indice il contatto è localizzato ma poco definito, seguito da un formicolio transitorio sul dorso fino al polso. Nicolò riferisce a Riva che è la prima volta e che non si è esteso oltre il dorso. Nessuna causa accertata. Tre segni ramificati dalla base dell'indice verso il polso, cute integra, rossore attenuato. Tocco della garza percepito distintamente su mignolo, anulare e medio, attenuato sull'indice. Pollice ancora da valutare. Prima dell'ingresso di Fede apre e richiude la mano senza difficoltà. I segni risaltano a pugno chiuso e non sono dolorosi.
-- Uscito con cappello di lana, scaldacollo, giubbotto pesante, guanti e scarponcini. Giubbotto sfilato in ambulanza, guanto destro perso. Chiavi ritrovate nel giubbotto. Telefono funzionante, pellicola crepata in alto a destra, silenzioso impostato. Il 43% è la lettura delle 22:47, non quella attuale. Ultimo uso alle 00:48 per il messaggio ad Alessia.
+- Uscito con cappello di lana, scaldacollo, giubbotto pesante, guanti e scarponcini. Giubbotto sfilato in ambulanza, guanto destro perso. Chiavi ritrovate nel giubbotto. Telefono funzionante, pellicola crepata in alto a destra, silenzioso impostato. Il 43% è la lettura delle 22:47, non quella attuale. Alle 07:46 chiamata in arrivo da Papà, ancora in silenzioso.
 - Spesa certa precedente di 10,80 € per le colazioni. Biglietto urbano fatto, importo e saldo ignoti. Nessun pagamento per l'auto.
 
 ## Continuità dei dialoghi
