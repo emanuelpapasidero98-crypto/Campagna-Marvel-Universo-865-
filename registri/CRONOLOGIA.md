@@ -57,5 +57,7 @@ Registro degli eventi confermati, in ordine temporale.
 | 10:02–10:07 | In auto Nicolò racconta al padre della presunta caduta dalle scale. Alla farmacia manca il foglio delle dimissioni. | Milano | Il padre sa del pronto soccorso ma non della presenza del figlio a Segrate. |
 | 10:08–10:15 circa | Nicolò risponde agli auguri di Sara. Il padre lo riporta al portone. Nicolò sale a prendere i fogli di persona. | Auto → monolocale | Sara risponde durante il tragitto. Il padre aspetta in macchina, nessun acquisto. |
 | 10:15–10:33 | Recupera il verbale senza mostrarlo al padre. In farmacia riceve istruzioni scritte sulle confezioni e paga con carta 17,40 €. | Monolocale → farmacia → auto | Al rientro il padre gli mostra le notizie di Segrate. Apprende dell'estrazione di una persona viva. |
+| 10:33–11:02 | Giorgio legge l'articolo in auto. Arrivo a casa Ferri, la madre nota la fascia. Nicolò le racconta la versione delle scale. | Milano → casa Ferri | Genitori ignari della presenza a Segrate. |
+| 11:04–11:12 | Riattiva la suoneria, manda a Sara un selfie con la fascia e le parla delle scale. Promette di chiamarla fra cinque minuti alle 11:10. Cerca il vecchio Samsung per Martina. | Casa Ferri | Giorgio lo recupera e offre di accompagnarlo. |
 
 Aggiornare solo con eventi avvenuti o confermati. Distinguere la data dell'evento dalla data in cui Nicolò ne viene a conoscenza, se differenti.
