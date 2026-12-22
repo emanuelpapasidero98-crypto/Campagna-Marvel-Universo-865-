@@ -50,5 +50,7 @@ Registro degli eventi confermati, in ordine temporale.
 | 04:12 | Dopo alcune ore di riposo arriva il neurologo Riva. | Box 6 | Consulto all'inizio. Nessuna decisione sulle dimissioni. |
 | 04:12–04:17 circa | Nicolò descrive il miglioramento. Al confronto tattile Riva trova le mani pressoché alla stessa temperatura. Durante la prova all'indice compare per la prima volta un breve formicolio sul dorso. | Box 6 | Da ricontrollare la sensibilità prima delle eventuali dimissioni. |
 | 04:17–07:46 | Nicolò ringrazia Riva e torna a riposare. Al mattino si sente un notiziario su una persona raggiunta sotto il piazzale a Segrate. | Box 6 | Chiamata del padre in arrivo sul cellulare silenzioso, nessuna risposta giocata. |
+| 07:46–07:47 | Risponde al padre e gli chiede di passare alle 10 per un impegno al computer per l'università. Il padre accetta. | Box 6 | Il padre ignora il ricovero. |
+| 07:48–07:52 | Controllo della sensibilità, in miglioramento. Residuo intorpidimento sul dorso. Spalla dolente nella fascia. Nessun disturbo alla testa riferito. | San Raffaele | Dimissioni completate. Tragitto da scegliere. |
 
 Aggiornare solo con eventi avvenuti o confermati. Distinguere la data dell'evento dalla data in cui Nicolò ne viene a conoscenza, se differenti.
