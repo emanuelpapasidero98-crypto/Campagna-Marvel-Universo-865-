@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 4 in corso
 
-**Giovedì 24 dicembre 2026, ore 10:33 circa · Milano, auto del padre nei pressi della farmacia.**
+**Giovedì 24 dicembre 2026, ore 10:56 circa · Milano, auto parcheggiata sotto casa dei genitori.**
 
 ## Sessione 4 · Mattina della Vigilia
 
-Nicolò è sul sedile anteriore del passeggero. Il padre ha accostato dietro un furgone, pochi metri oltre la farmacia. Cappotto pulito, cappellino di lana e sciarpa, fascia visibile, chiavi, telefono, portafogli. Sacchetto della farmacia con entrambe le confezioni e il verbale ripiegato. Il padre gli mostra una notizia sul telefono.
+Nicolò è sul sedile anteriore del passeggero. Il padre ha parcheggiato sotto casa, scende a prendere le borse della spesa. Cappotto pulito, cappellino di lana e sciarpa, fascia visibile, chiavi, telefono, portafogli. Sacchetto della farmacia con entrambe le confezioni e il verbale ripiegato. La madre non è ancora comparsa in scena.
 
 - Alle 00:18, dopo la domanda di Mariani sulla voragine, Nicolò descrive con incertezza una sala e una luce azzurra. Mariani spiega che i sanitari valutano una possibile esposizione anche per chi lavora ancora sul posto.
 - Nicolò conferma di aver provato ad aiutare il carabiniere, chiede come stia e se sia lui l'altro caso. Ipotizza un possibile contatto con la luce blu, senza certezze. Mariani distingue i due soccorritori senza identificare il secondo. Non ha aggiornamenti sulle condizioni di Rinaldi.
@@ -40,6 +40,8 @@ Nicolò è sul sedile anteriore del passeggero. Il padre ha accostato dietro un 
 - 10:15–10:23. Il verbale riporta accesso in ambulanza e orari reali. Nicolò lo ripone senza mostrarlo, torna al posto del passeggero e dice che andrà personalmente in farmacia. Il padre accetta. La madre ha telefonato al padre per il pane. Arrivati, Nicolò scherza sul profumo del pane, declina l'offerta di soldi del padre e accenna al sostegno economico dei genitori. Nessun acquisto né passaggio di denaro.
 
 - 10:25–10:33. In farmacia Nicolò mostra al farmacista verbale e tessera sanitaria. Lui gli spiega la terapia e scrive le indicazioni sulle due scatole. Nicolò riferisce una caduta dalle scale. Paga 17,40 € con carta e torna in auto. Nessuna assunzione giocata. Il padre gli riferisce l'estrazione di una persona viva a Segrate e gli mostra la foto dall'alto del parcheggio. Non ha letto il verbale.
+
+- 10:33–10:56. L'articolo letto dal padre cita feriti fra i civili, un carabiniere e locali sotterranei. Nessun decesso annunciato, ricerche ancora in corso. Nicolò commenta l'operato delle forze dell'ordine e si dice sollevato. Il padre distingue le decisioni sull'accesso da chi era sul posto. Nessuna rivelazione sulla presenza di Nicolò. Arrivo sotto casa dei genitori.
 
 ## Cosa sa e cosa ha detto
 
