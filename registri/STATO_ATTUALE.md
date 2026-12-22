@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 4 in corso
 
-**Giovedì 24 dicembre 2026, ore 11:19 circa · Milano, casa dei genitori.**
+**Giovedì 24 dicembre 2026, ore 11:30 circa · Milano, casa dei genitori.**
 
 ## Sessione 4 · Mattina della Vigilia
 
-Nicolò è sdraiato sul letto della sua vecchia camera, in chiamata con Sara. Ha chiesto ai genitori di non entrare. Il cappotto e il cappellino sono appesi all'ingresso. Fascia reggibraccio visibile, chiavi, telefono, portafogli. Sacchetto della farmacia con entrambe le confezioni e il verbale ripiegato. Nessuna assunzione giocata dopo la farmacia. Giorgio ha recuperato il vecchio Samsung dal mobile dell'ingresso.
+Nicolò è tornato in soggiorno. Telefonata con Sara conclusa. Giorgio si prepara ad accompagnarlo da Martina. Il cappotto e il cappellino sono appesi all'ingresso. Fascia reggibraccio visibile, chiavi, telefono, portafogli. Sacchetto della farmacia con entrambe le confezioni e il verbale ripiegato. Nessuna assunzione giocata dopo la farmacia. Giorgio ha recuperato il vecchio Samsung dal mobile dell'ingresso.
 
 - Alle 00:18, dopo la domanda di Mariani sulla voragine, Nicolò descrive con incertezza una sala e una luce azzurra. Mariani spiega che i sanitari valutano una possibile esposizione anche per chi lavora ancora sul posto.
 - Nicolò conferma di aver provato ad aiutare il carabiniere, chiede come stia e se sia lui l'altro caso. Ipotizza un possibile contatto con la luce blu, senza certezze. Mariani distingue i due soccorritori senza identificare il secondo. Non ha aggiornamenti sulle condizioni di Rinaldi.
@@ -54,6 +54,9 @@ Nicolò è sdraiato sul letto della sua vecchia camera, in chiamata con Sara. Ha
 - 11:12–11:16. Nicolò accetta il passaggio offertogli da Giorgio per portare il vecchio Samsung a Martina, dopo la chiamata. Telefono ancora in carica e funzionamento da verificare. Nessun accordo ancora con le sorelle. Chiama Sara verso le 11:15. Sara gli chiede di salutare Martina. Vedi [relazioni](RELAZIONI.md).
 
 - 11:16–11:19. Sara racconta di una pianista americana con quattro braccia vista su Instagram e si propone di cercare il video. Dubita ancora di quello della spiaggia. Dice di aver visto le notizie di Segrate e la ripresa della mattina. Legge al telefono dell'estrazione e dei locali. Nicolò ipotizza qualcosa di magnetico e dà più peso all'esplosione. Nessuna rivelazione sulla visita serale. Sara non sa della sala vista da Nicolò. La chiamata prosegue.
+
+- 11:20–11:21. Sara pensa a un buono fatto a mano per una partita a San Siro con il padre. Nicolò apprezza, Sara promette una foto. Chiamata conclusa dopo 5 minuti e 36 secondi. Da salutare Martina per lei.
+- 11:21–11:30. Nicolò ricorda il codice del vecchio Samsung e lo prepara per il prestito senza cancellare i dati. Si accende, carica, risponde al tocco e si collega al Wi-Fi. Nessuna SIM inserita. Telefono e caricatore pronti. Nessuna consegna né conferma di presenza di Martina a casa.
 
 ## Cosa sa e cosa ha detto
 
