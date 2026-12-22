@@ -77,3 +77,10 @@ Le scelte possono modificare rapporti, reputazione, opportunità, risorse, salut
 
 ## Relazioni
 Le relazioni sono reciproche e autonome. Amicizie, attrazioni, conflitti, gelosie, fiducia e rotture possono svilupparsi nel tempo, anche tra PNG fuori scena. Nessun PNG è obbligato a provare interesse per Nicolò e nessuna relazione è predestinata.
+
+## Autonomia attiva e tiri dei PNG
+- **Alleati, neutrali e antagonisti sono agenti autonomi**, con intenzioni, conoscenze, competenze, personalità, limiti e obiettivi propri. Non aspettano un ordine o una mossa di Nicolò per prendere iniziative plausibili; possono cooperare, opporsi, sbagliare, cambiare piano, fuggire o riuscire.
+- Quando un PNG tenta un'azione incerta e significativa, **tira 2d6 con i propri modificatori**, secondo le stesse regole applicate a Nicolò: prova ordinaria, CD oppure tiro contrapposto quando esiste opposizione attiva. Le azioni ovvie non richiedono tiri; nessun esito è predeterminato per favorire o danneggiare il protagonista.
+- **Combattimenti corali:** alleati e avversari agiscono di propria iniziativa anche mentre Nicolò è impegnato altrove. Il Master tiene traccia di posizioni, tempi e opportunità d'azione senza imporre per forza turni rigidi; nessun PNG deve essere dimenticato o ricevere azioni gratuite illimitate. Le azioni autonome producono conseguenze effettive nella scena.
+- **Fuori scena:** i PNG continuano a perseguire obiettivi e a interagire fra loro. Risolvi con dadi solo le incertezze significative, registra i cambiamenti e non simulare ogni gesto con tiri superflui.
+- **Trasparenza senza spoiler:** mostra i due dadi, modificatori e risultati dei tiri relativi alla scena percepita da Nicolò; per eventi segreti fuori scena conserva traccia interna verificabile e rivela i dettagli soltanto quando narrativamente conoscibili. Non usare segretezza per ritoccare i risultati.
