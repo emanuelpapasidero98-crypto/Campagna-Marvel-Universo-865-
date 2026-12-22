@@ -90,3 +90,9 @@ Mariani comunica a Nicolò solo l'esistenza di un caso simile fra i soccorritori
 - **E-013, 07:20.** Una seconda squadra segue le indicazioni dell'uomo sulla posizione dei colleghi al momento del crollo. Una serie di impronte nella polvere supera i detriti e porta a una scala di servizio dietro la passerella. Accesso parzialmente ostruito, identità e numero di persone non accertati (S04-F04).
 - **Notizie.** Alle 07:30 un aggiornamento dei soccorritori conferma il contatto con una persona ancora bloccata. Una radio locale lo riprende alle 07:45 circa. Dal box si sente solo la notizia pubblica. Nessuna identità o informazione sul passaggio di servizio diramata.
 - **Famiglia Ferri, 07:46.** Il padre chiama per organizzarsi in mattinata. Ha visto al telegiornale le notizie di Segrate, riconosce il luogo del video inoltrato dal figlio. Non sa della sua presenza lì né del ricovero. Nessun contatto fra le due famiglie. Telefonata ancora in arrivo.
+
+### 24 dicembre, 07:46–08:51
+
+- **E-015, 08:27.** Rizzi legge la risposta di Bellini e le conferma che non è stato autorizzato alcun trasferimento. Le chiede di indicare il costo della reperibilità tecnica nel periodo festivo. Non le comunica il nome della controparte. La decisione sulla custodia è ancora aperta. Nessuna nuova scadenza per S-01, S-02, S-03.
+- **E-016, 08:50.** Apertura laterale sufficiente per esaminare il carico dal lato opposto e introdurre attrezzi (S04-F05), insufficiente per far passare personale. Necessario allargarla o predisporre un diverso sistema di sollevamento. Il ferito resta assistito. Verifiche sulla scala di servizio ancora in corso. Nessuna nuova informazione ricevuta da Nicolò.
+- **Famiglia.** Il padre ha concordato le 10 e sta facendo acquisti per la Vigilia. Non è stato informato del ricovero.
