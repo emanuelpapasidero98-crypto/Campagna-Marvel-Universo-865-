@@ -1,6 +1,6 @@
 # Stato attuale · Sessione 4 in corso
 
-**Giovedì 24 dicembre 2026, ore 11:16 circa · Milano, casa dei genitori.**
+**Giovedì 24 dicembre 2026, ore 11:19 circa · Milano, casa dei genitori.**
 
 ## Sessione 4 · Mattina della Vigilia
 
@@ -52,6 +52,8 @@ Nicolò è sdraiato sul letto della sua vecchia camera, in chiamata con Sara. Ha
 - 11:11–11:12. Nicolò dice a Giorgio che il telefono di Martina si è rotto e domanda del proprio vecchio Samsung per portarglielo. Giorgio lo recupera dal mobile dell'ingresso, lo mette in carica e offre un passaggio. Nessuna partenza concordata. Funzionamento e stato dei dati non verificati. Telefono di Martina disperso, non accertato rotto. Nessun contatto con lei ancora per il prestito.
 
 - 11:12–11:16. Nicolò accetta il passaggio offertogli da Giorgio per portare il vecchio Samsung a Martina, dopo la chiamata. Telefono ancora in carica e funzionamento da verificare. Nessun accordo ancora con le sorelle. Chiama Sara verso le 11:15. Sara gli chiede di salutare Martina. Vedi [relazioni](RELAZIONI.md).
+
+- 11:16–11:19. Sara racconta di una pianista americana con quattro braccia vista su Instagram e si propone di cercare il video. Dubita ancora di quello della spiaggia. Dice di aver visto le notizie di Segrate e la ripresa della mattina. Legge al telefono dell'estrazione e dei locali. Nicolò ipotizza qualcosa di magnetico e dà più peso all'esplosione. Nessuna rivelazione sulla visita serale. Sara non sa della sala vista da Nicolò. La chiamata prosegue.
 
 ## Cosa sa e cosa ha detto
 
