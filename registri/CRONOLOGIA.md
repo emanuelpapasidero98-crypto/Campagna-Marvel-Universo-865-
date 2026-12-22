@@ -54,5 +54,7 @@ Registro degli eventi confermati, in ordine temporale.
 | 07:48–07:52 | Controllo della sensibilità, in miglioramento. Residuo intorpidimento sul dorso. Spalla dolente nella fascia. Nessun disturbo alla testa riferito. | San Raffaele | Dimissioni completate. Tragitto da scegliere. |
 | 07:52–08:51 | Mette in tasca i fogli ed esce di corsa. Rientro con i mezzi via Cascina Gobba e ultimo tratto a piedi. | San Raffaele → monolocale a Milano | Arrivo circa un'ora prima del padre. Spalla ancora dolente. |
 | 08:51–10:02 | Doccia e cambio con cautela, poi attesa. Il padre arriva e fa lo squillo concordato. | Monolocale a Milano | Nicolò ancora in casa. Fascia reggibraccio visibile. |
+| 10:02–10:07 | In auto Nicolò racconta al padre della presunta caduta dalle scale. Alla farmacia manca il foglio delle dimissioni. | Milano | Il padre sa del pronto soccorso ma non della presenza del figlio a Segrate. |
+| 10:08–10:15 circa | Nicolò risponde agli auguri di Sara. Il padre lo riporta al portone. Nicolò sale a prendere i fogli di persona. | Auto → monolocale | Sara risponde durante il tragitto. Il padre aspetta in macchina, nessun acquisto. |
 
 Aggiornare solo con eventi avvenuti o confermati. Distinguere la data dell'evento dalla data in cui Nicolò ne viene a conoscenza, se differenti.
