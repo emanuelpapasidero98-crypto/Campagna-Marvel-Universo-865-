@@ -44,3 +44,7 @@ Alla chiusura della Sessione 2 non sono emerse capacità nuove. Per appuntamenti
 Nicolò ha assistito direttamente a fenomeni anomali a Segrate. Ha coperto Martina, cercato di afferrare Rinaldi e avvisato i soccorritori della sua posizione. Sono scelte giocate, senza attribuzione automatica di competenze o cambiamenti di personalità. Nessuna capacità sovrumana dimostrata.
 
 È in osservazione al San Raffaele. Spalla sinistra ferita e sostenuta, mano destra mobile ma fredda con tre segni ramificati. Resta a lui la decisione di raccontare o meno ciò che ha visto. Per condizioni, oggetti e impegni consultare lo [stato attuale](registri/STATO_ATTUALE.md), per gli esiti il [registro dei tiri](registri/TIRI.md).
+
+## Sessione 4 conclusa · 24 dicembre 2026, ore 11:30 circa
+
+Dimesso alle 07:52. **15/20 HP**. Spalla sinistra in fascia, dolorosa e limitata. La mano destra è utilizzabile, con lieve intorpidimento residuo e tre segni sbiaditi. Nessuna spiegazione certa né nuova capacità accertata. Nicolò ha riferito una parte di quanto ha visto ai sanitari e ha raccontato a familiari e Sara di una caduta dalle scale. Ha preparato il vecchio Samsung per Martina. Per l'ultima battuta e gli impegni consultare lo [stato attuale](registri/STATO_ATTUALE.md).

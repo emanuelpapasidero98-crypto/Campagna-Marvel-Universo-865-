@@ -20,8 +20,13 @@ Per ogni PNG, annotare il nome e rimandare alla scheda dedicata in caso di rilev
 - **Menzioni.** Nonna, zia Roberta, zio Paolo, Mattia della terza C, padre di Alessia e Martina. Nessuna nuova interazione con Luca, Giulia o Chiara.
 - **Solo Master.** Rizzi e Ventresca hanno parlato. Bellini è destinataria di una richiesta circoscritta. In E-009 il secondo riscontro riguarda un vigile del fuoco, ma Mariani ha descritto a Nicolò soltanto un'altra persona intervenuta nei soccorsi. Nessuna identificazione con Rinaldi.
 
-## Sessione 4 · al 24 dicembre, 10:02
+## Sessione 4 · 24 dicembre, fino alle 10:02
 
 - **In presenza.** Mariani, Martina, Fede (infermiera del turno di notte), dott. Riva (neurologo, cinquantina, capelli brizzolati, dà del lei), medico del mattino (trentenne, capelli ricci castani e occhiali neri). 
-- **A distanza.** Alessia per messaggio, padre al telefono. Il padre ignora l'incidente di Nicolò.
+- **A distanza.** Alessia per messaggio, padre al telefono. Prima che Nicolò salga in auto, il padre ignora la lesione.
 - **Solo Master.** Sviluppi di Rizzi, Bellini e Ventresca in E-014, E-015, E-017. Adele Gatti, Riccardo Santi e Lorenzo Valli attivi in E-018, profili nel dossier 10. Nessun contatto con Nicolò.
+
+### Chiusura · 11:30 circa
+
+- Dalle 10:02 incontri con Giorgio (padre), farmacista e madre. Sara in chat e al telefono. Dettagli nelle [schede](../04_NPG_E_DIALOGHI.md) e nelle [relazioni](RELAZIONI.md).
+- **Solo Master.** Il padre Giorgio e Giorgio Ventresca sono persone distinte. Il nome comune non implica legami. Bellini risponde a Rizzi, che scrive a Ventresca (E-023, E-025). Vedi [eventi](EVENTI_AUTONOMI.md).

@@ -5,7 +5,7 @@ Repository di riferimento per una campagna narrativa Play by Chat ambientata in 
 ## Avvio rapido
 Leggere nell'ordine: 00_MASTER.md, 01_AMBIENTAZIONE.md, 02_NICOLO_FERRI.md, 03_REGOLE_DI_GIOCO.md, 04_NPG_E_DIALOGHI.md e 05_CONTINUITA.md.
 
-**Sessione 3 conclusa.** Per la Sessione 4 leggere [stato attuale](registri/STATO_ATTUALE.md), [cronologia](registri/CRONOLOGIA.md), [resoconto della Sessione 3](sessioni/SESSIONE_03.md), [schede dei PNG](04_NPG_E_DIALOGHI.md) e archivio Master. Riprendere il 24 dicembre 2026 alle 00:18, al San Raffaele. La domanda di Mariani è in sospeso. Attendere il via del giocatore e lasciare a lui la prima risposta.
+**Sessione 4 conclusa.** Per la Sessione 5 consultare [stato attuale](registri/STATO_ATTUALE.md), [cronologia](registri/CRONOLOGIA.md), [resoconto della Sessione 4](sessioni/SESSIONE_04.md), [schede dei PNG](04_NPG_E_DIALOGHI.md) e archivio Master. Ripresa il 24 dicembre 2026 alle 11:30 circa nel soggiorno di casa Ferri. Giorgio ha chiesto se Martina sappia della visita. Attendere il via e la risposta del giocatore.
 
 ## Struttura
 - 00_MASTER.md — istruzioni e priorità del Master.

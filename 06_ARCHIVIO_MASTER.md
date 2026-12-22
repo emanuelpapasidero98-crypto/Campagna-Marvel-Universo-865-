@@ -58,7 +58,16 @@ Un segreto non deve essere rivelato solo perché è stato preparato. Le informaz
 
 ## 3. Stato della campagna
 
-### Chiusura Sessione 3 · 24 dicembre 2026, ore 00:18
+### Chiusura Sessione 4 · 24 dicembre 2026, ore 11:30 circa
+
+**Ripresa.** [Stato](registri/STATO_ATTUALE.md) · [Sessione 4](sessioni/SESSIONE_04.md). Giorgio chiede se Martina sappia della visita e sia a casa. Nessuna risposta, telefonata, partenza o consegna giocata. Il giocatore ha segnalato un eccesso di quotidianità. Conservare il punto di scelta, usare i salti temporali già previsti e lasciare che siano le conseguenze a determinare cosa merita spazio. Nessun salto o nuovo evento effettuato durante il salvataggio.
+
+1. **Arco delle origini.** E-025 supera E-005. Ventresca dispone della prima stima e dei limiti scritti. Proposta e mandato restano aperti. Da valutare le sue prossime decisioni, senza collegamenti retroattivi con Segrate. Nessuna conoscenza trasferita a Nicolò.
+2. **Segrate.** E-021 reso pubblico in parte, E-024 ancora riservato. Il primo uomo ha ricevuto assistenza in superficie. È in preparazione il rientro della persona dietro la porta. Altri tre da localizzare secondo la testimonianza. Rinaldi è distinto dai cinque. Le otto prove sono in [TIRI](registri/TIRI.md).
+3. **Sottotrame.** S-01 attiva in E-018 e seguito delle 11:18. S-02 e S-03 preparate. Nessun incontro garantito e nessun collegamento fra questi filoni.
+4. **Informazioni.** Il padre Giorgio e Giorgio Ventresca sono persone distinte. I familiari e Sara conoscono la versione delle scale. Martina ha chiesto discrezione ad Alessia, senza concordare un alibi. Mariani conosce il possibile raggio e la perdita del guanto, non la dinamica completa. Mano in miglioramento, nessuna causa stabilita. Nessuna nuova capacità assegnata.
+
+### Stato storico alla chiusura della Sessione 3 · 24 dicembre 2026, ore 00:18
 
 **Ripresa.** [Stato attuale](registri/STATO_ATTUALE.md) e [resoconto](sessioni/SESSIONE_03.md). Mariani ha posto una domanda in osservazione. L'eventuale racconto del filamento spetta a Nicolò. Nessun salto automatico fino a casa.
 
@@ -94,7 +103,7 @@ Questa sezione distingue la storia che Nicolò sta vivendo dalle altre vicende c
 
 ### 4.1 Arco principale della campagna — le origini di Nicolò
 
-**Stato al 24 dicembre, ore 00:18.** Attivo fuori scena, trattativa preliminare senza mandato. Stato operativo in 09_PRIMO_ARCO_ORIGINI_NICOLO.md, sezione 11.
+**Stato al 24 dicembre, ore 11:30 circa.** Attivo fuori scena, trattativa preliminare senza mandato. Stato operativo in 09_PRIMO_ARCO_ORIGINI_NICOLO.md, sezione 11.
 
 Il primo arco narrativo riguarda le origini di Nicolò. Ha una propria situazione iniziale, uno sviluppo, un'escalation, un climax e una conclusione riconoscibile, come una storia completa. La preparazione del Master definisce attori, motivazioni, obiettivi, risorse, limiti, conflitti, posta in gioco, informazioni disponibili e conseguenze plausibili.
 
@@ -121,7 +130,7 @@ Le linee iniziali e il metodo per gli incontri emergenti sono raccolti in 10_SOT
 - S-02 — La frequenza che manca: filo narrativo mutante nel Nord Italia.
 - S-03 — Quello che il mare restituisce: possibile arco soprannaturale lungo la costa ligure.
 
-**Stato di tutte e tre:** preparate, non ancora attivate nella continuity giocata. Non sono stati stabiliti eventi scatenanti già avvenuti, incontri con Nicolò o legami con l'arco principale. Consultare il dossier 10 per attori, conflitti, possibili accessi e regole di sviluppo. Non anticiparne i contenuti al giocatore.
+**Al 24 dicembre, 11:30.** S-01 attiva, S-02 e S-03 preparate. Nessun incontro di Nicolò con questi filoni. Consultare il dossier 10 e il registro E-018.
 
 ### 4.4 Vicende autonome del mondo
 
@@ -146,6 +155,8 @@ Quando una vicenda viene definita in modo concreto, registra soltanto ciò che s
 Non compilare schede per ogni dettaglio quotidiano: approfondisci ciò che ha conseguenze o può sostenere una continuità futura.
 
 ## 5. Organizzazioni e istituzioni
+
+**Sessione 4.** [Organizzazioni](registri/ORGANIZZAZIONI.md) e [azioni fino a E-025](registri/EVENTI_AUTONOMI.md). Pronto soccorso, farmacia, organizzazioni e stampa hanno informazioni differenti.
 
 **Sessione 3.** Sviluppi delle organizzazioni in E-004–E-009. Distinguere comunicazioni pubbliche, soccorsi e informazioni cliniche.
 
@@ -273,6 +284,13 @@ Non ogni evento deve essere straordinario o collegato a una trama. La quotidiani
 | 23/12, 22:26–22:34 | E-007 | Testimoni e soccorsi | Cedimento e scoperta della sala. | Scoppio e crollo nei notiziari, dettagli non pubblici. |
 | 23/12, 22:35–22:47 | E-008 | Vigili del fuoco e carabinieri | Recupero di Rinaldi, altri esiti ignoti. | Feriti segnalati senza identificazione. |
 | 23/12, 22:50 – 24/12, 00:18 | E-009 | Soccorsi e ospedale | Confronto clinico. | Comunicazione sanitaria, solo parziale a Nicolò. |
+| 24/12, 02:15–07:20 | E-010–E-013 | Squadre di soccorso | Raggiunto il ferito, tentativi di estrazione, tracce sulla scala. | Al mattino si sa del primo contatto. |
+| 07:32–09:16 | E-014, E-015, E-017 | Bellini, Rizzi, Ventresca | Presidi, costi richiesti e delega chiarita. | Riservata. |
+| 08:50 | E-016 | Soccorsi | Varco per strumenti. | Riservata. |
+| 09:24–09:45 e 11:18 | E-018 | S-01 | Richiesta di visite, verifica fra vicine. | Privata. |
+| 09:50–10:33 | E-019–E-022 | Soccorsi e stampa | Contatto oltre la porta, primo ferito estratto. | Solo la parte riportata in E-022 pubblica. |
+| 10:41–11:14 | E-023, E-025 | Bellini, Rizzi, Ventresca | Stima disponibile. | Riservata. |
+| 10:54–11:30 | E-024 | Soccorsi | Seconda persona raggiunta, rientro in preparazione. | Riservata. |
 
 Aggiungere voci solo quando gli eventi sono stati effettivamente stabiliti nella continuity.
 

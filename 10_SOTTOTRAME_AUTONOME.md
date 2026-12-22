@@ -201,3 +201,9 @@ S-01, S-02 e S-03 rimangono preparate. La notizia sull'operaio veronese e il fil
 **Segrate è un filo emerso dalle azioni di Nicolò.** Le informazioni diurne hanno portato alla scelta di andarci con Martina. E-007–E-009 hanno conseguenze in corso per testimoni, soccorsi e feriti. Non subordinare il destino delle persone nel sottosuolo a una decisione del protagonista. La sorte del telefono di Martina e dell'auto di Alessia rimane aperta. Per limiti e fonti vedere [indizi](registri/MISTERI_E_INDIZI.md) e [sviluppi autonomi](registri/EVENTI_AUTONOMI.md).
 
 S-01, S-02 e S-03 restano preparate. Nessun elemento permette di identificarle con questa vicenda. La linea distinta del dossier 09 continua a essere controllata per prima.
+
+### Verifica alla fine della Sessione 4 · 24 dicembre 2026, 11:30 circa
+
+- **S-01 · Le chiavi degli altri, attiva.** E-018 e seguito delle 11:18. Valli chiede disponibilità per visite entro il 30, Santi non ha fissato un sopralluogo delle parti comuni. Adele ha controllato il testo della vicina. Vogliono chiarire il calendario con Santi. La richiesta non prova un obbligo. Se il chiarimento risolve la divergenza la questione può chiudersi localmente. Eventuali pressioni o contestazioni dipendono dagli atti successivi. Nessun contatto con Nicolò, nessuna informazione pubblica stabilita.
+- **S-02 e S-03.** Preparate, non attivate. Nessuna identificazione con i filmati citati.
+- **Segrate.** Linea emersa attiva. Il primo ferito è stato estratto. La squadra ha raggiunto una seconda persona dietro la porta e ne prepara il rientro. Altri tre da localizzare secondo la testimonianza. Nicolò sa solo dell'estrazione resa pubblica. Telefono, registrazione, danni all'auto e conseguenze personali ancora aperti. [Eventi E-010–E-025](registri/EVENTI_AUTONOMI.md).

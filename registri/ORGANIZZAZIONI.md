@@ -19,3 +19,9 @@ Nessuna organizzazione coinvolta alla chiusura della prima sessione. Nella secon
 - **Carabinieri e vigili del fuoco.** La pattuglia presidia la strada. Il maresciallo ordina di arretrare e tenta di chiedere l'evacuazione fra interferenze. I pompieri recuperano Rinaldi e cercano altri accessi. La voce sulla gamba e sul gruppo di cinque è una testimonianza. Nessuna attribuzione di proprietà della sala.
 - **118 e San Raffaele.** Le osservazioni di Elena seguono Nicolò nel percorso di cura. E-009 arriva al pronto soccorso. Non propagare informazioni cliniche a media, parenti o altri attori senza un canale.
 - **Cronaca pubblica.** I notiziari riferiscono un secondo scoppio, crollo, feriti fra le forze dell'ordine ed evacuazione delle aziende limitrofe. Non confermano al pubblico la natura della sala o i nomi dei feriti.
+
+## Chiusura Sessione 4 · 24 dicembre 2026, 11:30 circa
+
+- **Nadir.** Rizzi ha dichiarato i limiti del suo ruolo e trasmesso la stima di custodia in sede. Ventresca dispone degli elementi richiesti per valutare la trattativa. Nessuna offerta vincolante o accesso. Bellini conosce le richieste tecniche interne. Vedi E-014, E-015, E-017, E-023, E-025.
+- **Soccorsi.** Un ferito estratto dal sottosuolo e preso in carico (E-021), un secondo raggiunto dietro una porta (E-024). Il recupero del carabiniere della sera prima è distinto. Pubblica solo la prima estrazione delle due, senza nome. Ospedale e farmacia non divulgano il verbale ai genitori.
+- **S-01.** Il rappresentante della società e l'amministratore si rivolgono a destinatari diversi. Nessun mandato di accesso presunto, nessuna affiliazione con altri attori attribuita. [E-018 e seguito](EVENTI_AUTONOMI.md).

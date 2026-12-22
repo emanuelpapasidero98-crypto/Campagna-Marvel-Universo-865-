@@ -8,7 +8,7 @@
 ## 1. Stato e funzione dell'arco
 
 **Tipo:** primo arco principale della campagna; storia delle origini di Nicolò.  
-**Stato alla fine della Sessione 3, 24 dicembre 2026, 00:18.** Trattativa preliminare attiva fuori scena. Vedi § 11.
+**Stato alla fine della Sessione 4, 24 dicembre 2026, 11:30 circa.** Trattativa preliminare. Dettagli al § 11.
 **Area di riferimento:** Milano e hinterland lombardo, con possibili ricadute altrove soltanto se causate dagli sviluppi.  
 **Tono:** thriller urbano e umano che si apre progressivamente al sovrumano; alternanza di quotidianità, indagine, tensione, pericolo e meraviglia.  
 **Tema centrale:** responsabilità in una situazione in cui la verità è incompleta, il rischio è reale e le persone hanno interessi incompatibili.
@@ -288,3 +288,9 @@ La fase I dal punto di vista del protagonista non è ancora stabilita. Nicolò n
 [Eventi E-004 ed E-005](registri/EVENTI_AUTONOMI.md). Il colloquio delle 14 si è tenuto. Ventresca ha richiesto la conferma scritta dei limiti dell'incarico e i costi della custodia. Rizzi ha chiesto a Bellini i presidi necessari fino al 6 gennaio. Non c'è risposta accertata. Nessun mandato, trasferimento o nuovo accesso. Al prossimo controllo valutare disponibilità e motivazioni di Bellini, informazioni effettive di ciascun attore e tempi festivi.
 
 Rispetto al § 10, Nicolò è ora testimone di fenomeni anomali e ha affrontato conseguenze fisiche delle sue scelte. Non ha identificato Nadir, il progetto o i soggetti della trattativa. Non classificare Segrate come prova di esposizione a L-9 o tappa obbligata della fase I. Nessuna occasione relativa al conflitto centrale risulta consapevolmente rifiutata. Nessuna capacità attribuita.
+
+### 24 dicembre, 11:30 circa · chiusura della Sessione 4
+
+[E-014, E-015, E-017, E-023, E-025](registri/EVENTI_AUTONOMI.md). Bellini ha specificato presidi e costi per la permanenza in sede. Rizzi ha chiarito per iscritto i limiti del proprio ruolo e inoltrato una prima stima. Ventresca può ora valutare se formulare una proposta, chiedere altri elementi o ritirarsi. Nessuna scelta già compiuta, nessun trasferimento. Bellini non ha ricevuto l'identità della controparte.
+
+Nicolò non conosce questa trattativa. Nessuna pista consapevolmente abbandonata, nessuna origine assegnata. I riscontri clinici e le notizie di Segrate non provano un legame con L-9. Al prossimo controllo valutare la ricaduta osservabile delle azioni già compiute, tenendo conto dei canali reali e dei tempi festivi.

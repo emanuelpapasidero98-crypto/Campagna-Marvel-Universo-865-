@@ -50,6 +50,8 @@ Non assegnare un segreto a ogni PNG. Alcuni personaggi sono esattamente ciò che
 - **Sessione 3.** 28 anni, «Speedy» per Nicolò. Sorella di Alessia. Ricorda Mattia della terza C, resta curiosa di come Nicolò lo sapesse. Ha fumato durante la chiamata. Coda alta, piumino nero, jeans, anfibi. Ha lasciato la borsa in auto. Alterna messaggi a raffica e vocali. Sa anche interrompere le battute, chiamare aiuto e contraddire Nicolò di fronte agli altri.
 - **Aggiornamento.** Conosce l'invito a cena e l'interesse di Nicolò. Ha scelto di guidare lei. Ha visto il vetro fermarsi in aria, le maglie alzarsi, il cedimento e la luce. Ha avvertito i soccorritori. Ha temuto che Nicolò fosse precipitato e lo ha ringraziato per averla protetta. Ha notato i segni e il guanto mancante. Non darle per acquisita la dinamica del filamento, la sorte del video o il colloquio privato di Mariani.
 
+- **Sessione 4.** In osservazione dice di aver creduto morto Nicolò e gli ribadisce il suo affetto. Sa del freddo e della ridotta sensibilità. Concorda di non avvisare i genitori di lui e chiede ad Alessia la stessa discrezione. Non ha confermato disponibilità per il prestito.
+
 ### Sara
 - **Cognome:** non stabilito.
 - **Rapporto con Nicolò:** studia Economia. L'anno precedente aveva studiato occasionalmente con Nicolò e Martina. La precedente dicitura «del corso di Giurisprudenza» era imprecisa. Non è stato stabilito alcun cambio di facoltà.
@@ -62,6 +64,8 @@ Non assegnare un segreto a ogni PNG. Alcuni personaggi sono esattamente ciò che
 - **Modo di stare con Nicolò.** Quando è in imbarazzo può fare molte domande, scherzarci sopra o tornare a guardare il telefono. Aveva preparato due argomenti per eventuali silenzi e alla fine ha confessato di non averli usati. Si è ritratta alla prima esitazione di Nicolò prima di andare a braccetto. Più tardi si è riavvicinata spontaneamente. Al saluto gli ha detto che è carino quando arrossisce. Non ripetere questi gesti come automatismi.
 - **Cosa sa.** Conosce le confidenze sugli studi, il sostegno dei genitori, la delusione passata senza dettagli e il legame di amicizia con Martina. Ha sentito da Nicolò il titolo sul boato. Era già scesa dalle scale quando il telefono di lui ha vibrato.
 - **Sessione 3.** Ha fatto la spesa con la madre e prenotato alle 20:30 del 27 a proprio nome, mandando la posizione alle 18:47. Lei e Nicolò si sono detti di essere stati bene. Sa che lui aspetta domenica. Gli scrive alle 21:48 e alle 22:19. Non sa per quanto giocato del viaggio, del ricovero o di quanto Nicolò abbia confidato a Martina. Vedi [stato attuale](registri/STATO_ATTUALE.md).
+
+- **Sessione 4.** Ha visto il selfie, conosce la versione della caduta dalle scale. Nessuna conoscenza personale dell'incidente. Per la cena propone di sentirsi domenica mattina. Ha accettato l'alternativa delle pizze e vuole mostrare a Nicolò il buono per suo padre. [Chiamata e conoscenze](registri/RELAZIONI.md).
 
 ### Chiara · solo menzionata
 - Compagna di Economia e amica di Sara dal primo anno. Secondo Sara è in Erasmus a Madrid e rientrerà a febbraio. D'estate studiavano insieme ai giardini. Ha già frequentato con Sara il ristorante proposto sui Navigli. Nessun incontro con Nicolò giocato.
@@ -94,4 +98,22 @@ Sorella di Martina, chiamata Ale. Fiat 500 grigio scuro finita di pagare a ottob
 - **Maresciallo dei carabinieri.** Quarantina, robusto, barba brizzolata. Ordini brevi, richiama chi corre rischi e lascia spazio alla risposta del ferito. Ha sostenuto Nicolò, visto il fenomeno sui vetri e poi i segni. Accompagna Rinaldi verso l'ambulanza. Nome non stabilito.
 - **Marco Rinaldi.** Giovane carabiniere. Ha parlato con l'uomo intrappolato prima di cadere lui stesso. Lo chiamano Marco durante il recupero. Cosciente sulla barella, esito successivo ignoto. Non presupporre che abbia riconosciuto Nicolò.
 - **Elena.** Soccorritrice del 118 sulla trentina, bionda, capelli raccolti. Spiega cosa sta per fare, insiste con calma per il trasporto. Ha verificato la differenza di temperatura e la cute integra. Il collega con gli occhiali, circa cinquantenne, ha medicato Martina.
-- **Dott.ssa Silvia Mariani.** Quarantina, capelli castani corti, occhiali sottili. Al San Raffaele dà del tu a Nicolò e lo informa degli esami prima di approfondire la mano. Confronta due osservazioni, senza conoscere la causa. Ultima domanda nello [stato attuale](registri/STATO_ATTUALE.md).
+- **Dott.ssa Silvia Mariani.** Quarantina, capelli castani corti, occhiali sottili. Al San Raffaele dà del tu a Nicolò e lo informa degli esami prima di approfondire la mano. Confronta due osservazioni, senza conoscere la causa. Ha ricevuto il racconto parziale di Nicolò. [Sessione 4](sessioni/SESSIONE_04.md).
+
+- **Fede.** Infermiera dai capelli rossi raccolti in uno chignon. Porta il Doppler, poi la coperta e la richiesta di Martina. Usa il tu.
+- **Dott. Riva.** Neurologo sulla cinquantina, capelli brizzolati e barba corta, tono cortese, usa il lei. Visita delle 04:12.
+- **Medico del mattino.** Trentenne, capelli ricci castani e montatura nera. Ricontrolla la mano e firma le dimissioni delle 07:52.
+
+## Altri incontri e colori · Sessione 4
+
+Il farmacista, sulla sessantina, capelli bianchi e occhiali, ha visto il foglio e spiegato le indicazioni. Ha sentito parlare di una caduta dalle scale. Nessun contatto con Giorgio. Giorgio ha visto la fascia e letto le notizie pubbliche. La madre offre aiuto pratico, caffè e pernottamento. Per gli orari e i limiti delle informazioni vedi [relazioni](registri/RELAZIONI.md).
+
+| Interlocutore | Nome | Battuta |
+|---|---|---|
+| Silvia Mariani | `#306A69` | `#285C5B` |
+| Fede | `#89562F` | `#754524` |
+| Dott. Riva | `#515B87` | `#434D77` |
+| Medico del mattino | `#596C3B` | `#485B30` |
+| Giorgio, papà | `#795548` | `#684A3D` |
+| Farmacista | `#456B84` | `#365A70` |
+| Mamma | `#A15046` | `#874239` |

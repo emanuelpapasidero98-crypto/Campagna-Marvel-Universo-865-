@@ -119,3 +119,7 @@ Mariani comunica a Nicolò solo l'esistenza di un caso simile fra i soccorritori
 - **E-025, 11:14.** Rizzi inoltra a Ventresca una prima stima delle spese di custodia fino al 6 gennaio, comprensiva della reperibilità comunicata da Bellini. Specifica che si tratta del mantenimento in sede. Nessun dato sperimentale, nessuna autorizzazione al trasferimento. La valutazione economica spetta ora a Ventresca.
 - **S-01, 11:18.** La vicina mostra ad Adele il testo integrale. L'invito a segnalare la disponibilità riguarda l'appartamento della vicina. Adele le fa rileggere il passaggio, decidono di chiedere a Santi quali visite siano effettivamente in calendario. Nessun contatto con Nicolò.
 - **Segrate.** La seconda squadra assiste la persona raggiunta in E-024 e prepara il rientro lungo la scala. Restano da localizzare gli altri tre. Nessun nuovo bollettino ricevuto dai Ferri.
+
+### Fine Sessione 4 · 24 dicembre 2026, ore 11:30 circa
+
+Ultimo controllo alla stessa ora, senza ulteriori azioni. E-025 attende una valutazione. S-01 attiva, S-02 e S-03 preparate. E-021 pubblico solo per quanto comunicato in E-022. E-024 non ancora pubblico. Nessuna conferma sulla disponibilità attuale di Martina o sull'esito delle ricerche del telefono. Consultare [archivio](../06_ARCHIVIO_MASTER.md) e [otto tiri già risolti](TIRI.md).

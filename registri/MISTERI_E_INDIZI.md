@@ -42,3 +42,9 @@ Non sono emersi elementi che colleghino l'incidente al dossier 09, all'operaio v
 - **Segrate.** Nicolò ha sentito alla radio del contatto con una persona intrappolata. Solo per il Master, vedi E-010–013, E-016, E-019 ed E-020 per le ricerche. Non dare per noto chi sia stato raggiunto.
 - **Mano.** A Nicolò sono stati comunicati flusso presente all'indice, analisi nel complesso buone e temperatura simile al tatto. Breve formicolio sul dorso durante il primo controllo neurologico. Al mattino distingue pressione e puntura, residuo intorpidimento. Nessuna causa provata.
 - **S-01, solo Master.** E-018 nei [registri autonomi](EVENTI_AUTONOMI.md). Da distinguere le richieste individuali dal sopralluogo condominiale. Nessuna comunicazione a Nicolò.
+
+### Chiusura · 11:30 circa
+
+- **Accessibile a Nicolò.** Radio e articolo delle 10:28 hanno portata diversa. L'articolo letto da Giorgio conferma l'estrazione in vita di una persona, i feriti e la presenza di locali di uso ignoto. Nessun bilancio definitivo, identità o causa. Foto con Fiat 500 simile, senza prova che sia quella di Alessia. La catena precede il boato nella dashcam. Ipotesi magnetica espressa a Sara, nessuna dimostrazione di intervento mutante.
+- **Chiarimento fuori gioco.** Cilindro orizzontale di circa 6–7 metri, squarciato. Orbitavano frammenti intorno alla massa azzurra. Nessuna osservazione del cilindro in volo. Nessuna nuova informazione trasferita a Sara.
+- **Solo Master.** E-024 e assistenza alla seconda persona restano fuori dalla prospettiva del protagonista. La destinazione dei locali, il legame con la mano e il recupero del telefono di Martina sono aperti. Il filmato della pianista è per ora un racconto di Sara.
