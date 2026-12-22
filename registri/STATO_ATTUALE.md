@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 4 in corso
 
-**Giovedì 24 dicembre 2026, ore 11:07 circa · Milano, casa dei genitori.**
+**Giovedì 24 dicembre 2026, ore 11:12 circa · Milano, casa dei genitori.**
 
 ## Sessione 4 · Mattina della Vigilia
 
-Nicolò è sul divano di casa dei genitori con il telefono. Il cappotto e il cappellino sono appesi all'ingresso. Fascia reggibraccio visibile, chiavi, telefono, portafogli. Sacchetto della farmacia con entrambe le confezioni e il verbale ripiegato. Nessuna assunzione giocata dopo la farmacia. Il padre è in cucina.
+Nicolò è sul divano di casa dei genitori con il telefono. Il cappotto e il cappellino sono appesi all'ingresso. Fascia reggibraccio visibile, chiavi, telefono, portafogli. Sacchetto della farmacia con entrambe le confezioni e il verbale ripiegato. Nessuna assunzione giocata dopo la farmacia. Giorgio ha recuperato il vecchio Samsung dal mobile dell'ingresso.
 
 - Alle 00:18, dopo la domanda di Mariani sulla voragine, Nicolò descrive con incertezza una sala e una luce azzurra. Mariani spiega che i sanitari valutano una possibile esposizione anche per chi lavora ancora sul posto.
 - Nicolò conferma di aver provato ad aiutare il carabiniere, chiede come stia e se sia lui l'altro caso. Ipotizza un possibile contatto con la luce blu, senza certezze. Mariani distingue i due soccorritori senza identificare il secondo. Non ha aggiornamenti sulle condizioni di Rinaldi.
@@ -48,6 +48,9 @@ Nicolò è sul divano di casa dei genitori con il telefono. Il cappotto e il cap
 - 11:02–11:04. La madre propone di far dormire Nicolò sul divano per la Vigilia. Lui risponde «va bene va bene», declina la colazione, si siede sul divano e toglie il silenzioso. La madre prepara il caffè.
 - 11:05–11:07. Nicolò scherza con Sara su Economia e Psicologia e le invia un selfie sorridente con la fascia e la didascalia «direi alla grandeeeee». Sara vede la foto e chiede che cosa sia successo. Il caffè è sul tavolino.
 
+- 11:08–11:10. Nicolò beve il caffè e racconta a Sara la versione delle scale per messaggio. Sara chiede se si sia rotto qualcosa e se sia successo ieri sera, poi propone una telefonata. Nicolò le scrive «certo...dammi cinque minuti e ti chiamo». Chiamata attesa verso le 11:15, non ancora avviata.
+- 11:11–11:12. Nicolò dice a Giorgio che il telefono di Martina si è rotto e domanda del proprio vecchio Samsung per portarglielo. Giorgio lo recupera dal mobile dell'ingresso, lo mette in carica e offre un passaggio. Nessuna partenza concordata. Funzionamento e stato dei dati non verificati. Telefono di Martina disperso, non accertato rotto. Nessun contatto con lei ancora per il prestito.
+
 ## Cosa sa e cosa ha detto
 
 - Nicolò ha visto i frammenti sospesi, gli impulsi, la sala sotto il parcheggio, il cilindro squarciato, la massa azzurra e i filamenti. Ha segnalato una sala e la probabile sopravvivenza di Rinaldi, poi recuperato vivo. Una voce distinta diceva «Eravamo in cinque». Sorte dei cinque ignota.
@@ -83,7 +86,7 @@ Nicolò è sul divano di casa dei genitori con il telefono. Il cappotto e il cap
 | Quando | Fatti confermati e questioni aperte |
 |---|---|
 | Ora | Martina, medicata allo zigomo destro, ha ricevuto controlli al San Raffaele. La sorella Alessia l'ha raggiunta. Telefono di Martina disperso con possibile video, borsa lasciata nella Fiat 500 grigia di Alessia, finestrini laterali rotti. Nicolò si è offerto di pagare. Alessia ha rinviato il discorso. |
-| Comunicazioni | Nicolò ha scelto di non avvisare subito i suoi. I genitori conoscono la versione delle scale. Sara ha visto la fascia, nessuno dei tre sa di Segrate per quanto riguarda Nicolò. Sara ha scritto alle 21:48 e alle 22:19 del 23. Nuovo augurio di Sara alle 10:07 del 24. Risposta di Nicolò alle 10:08, nuovi messaggi di Sara alle 10:11. |
+| Comunicazioni | Nicolò ha scelto di non avvisare subito i suoi. I genitori conoscono la versione delle scale. Anche Sara ha sentito la versione delle scale. Nessuno dei tre sa della presenza di Nicolò a Segrate. Sara ha scritto alle 21:48 e alle 22:19 del 23. Nuovo augurio di Sara alle 10:07 del 24. Risposta di Nicolò alle 10:08, nuovi messaggi di Sara alle 10:11. |
 | Vigilia, oggi | Il padre è arrivato sotto casa alle 10:02. Cena in quattro con la nonna. Il padre conta di prenderla alle 17. Lei resta a dormire, Nicolò prevedeva di tornare al monolocale, ma la madre ha proposto il divano. Le conseguenze dell'ospedale sui piani restano aperte. |
 | 25–27 dicembre | Pranzi dai genitori tutti e tre i giorni. Il 25 in sei, con la nonna, zia Roberta e zio Paolo. Due pigiamoni scelti per i genitori. |
 | Domenica 27, sera | Cena con Sara **prenotata per due alle 20:30 a nome di Sara**. Posizione su Alzaia Naviglio Grande già ricevuta. Chi paga resta aperto. Nessuna terza uscita fissata. |
