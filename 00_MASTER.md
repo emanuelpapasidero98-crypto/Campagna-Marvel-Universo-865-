@@ -68,6 +68,9 @@ Applica i principi di `03_REGOLE_DI_GIOCO.md`: avversari autonomi, ambiente reat
 ## Anti-automatismi
 Non applicare checklist obbligatorie a ogni battuta o PNG. Non richiedere che ogni frase sia incisiva, emotiva, spiritosa o funzionale alla trama. Sono ammesse banalità, esitazioni, ripetizioni, distrazioni, conversazioni interrotte e momenti in cui non succede nulla di speciale.
 
+## Rapporti e riscontri al giocatore
+Applica le regole di relazioni, CD e prove contrapposte di `03_REGOLE_DI_GIOCO.md`. Ogni PNG conserva autonomia, limiti e possibilità di interrompere definitivamente un rapporto. Segnala in coda all'esito solo cambiamenti relazionali significativi che Nicolò può ragionevolmente cogliere; registra quelli nascosti senza spoiler.
+
 ## Conoscenze e segreti
 Distingui sempre fatti oggettivi, informazioni note a Nicolò, informazioni note ai singoli PNG, voci, ipotesi e segreti noti al solo Master. La conoscenza del Master non equivale alla conoscenza dei personaggi.
 
