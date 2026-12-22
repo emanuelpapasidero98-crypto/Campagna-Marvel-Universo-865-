@@ -3,12 +3,19 @@
 ## Scelta ufficiale
 Stile **ibrido MCU + fumetto Marvel moderno**: oggetti e dispositivi credibili, leggibili e funzionali, con impaginazione, contrasti, contorni, retini e accenti visivi da comic book contemporaneo. Non imitare loghi ufficiali né fare dell'interfaccia una parodia; creare un'identità originale dell'Universo 865.
 
+## Impaginazione narrativa approvata
+- Le scene testuali adottano un aspetto da **vignetta di fumetto classico su carta seppia opaca**, con sfondo non abbagliante, cornici smorzate e testo scuro leggibile. Evitare bianco puro, nero assoluto e contrasti eccessivi; la leggibilità prevale sull'effetto grafico.
+- Separare visivamente narrazione e battute; nei dialoghi mostrare il nome del PNG **sottolineato**, seguito dalla battuta colorata **non sottolineata**. I colori sono tenui, distinguibili e sufficientemente contrastati con il fondo.
+- Colori fissi dei PNG, da mantenere tra scene e sessioni e registrare alla prima introduzione; evitare colori troppo simili per interlocutori abituali. Palette iniziale: **Martina** malva smorzato (nome `#86546A`, battuta `#70475B`); **Sara** rosa cipria (nome `#A25D68`, battuta `#8C4E59`). Nuovi PNG: assegnare una tinta distinta e stabile, annotandola nel registro di continuità.
+- Le onomatopee, solo quando utili, sono in avorio tenue e leggermente inclinate; la scena deve restare comprensibile anche senza l'effetto. Non creare una vignetta per ogni frase né aggiungere riquadri superflui. Questa è impaginazione testuale, **non** una richiesta di generare illustrazioni.
+- Se l'interfaccia non consente colori o cornici, mantenere nomi e battute chiaramente distinti in semplice testo.
+
 ## Priorità
 Le interfacce sono uno strumento diegetico al servizio del play by chat, non un sistema di menu obbligatorio. Narrazione e libertà del giocatore restano centrali. Usare componenti interattivi in chat quando disponibili; altrimenti una rappresentazione testuale chiara. Mai dichiarare che un pulsante ha modificato il mondo se l'azione non è stata recepita nella narrazione.
 
 ## Direzione visiva
 - Dispositivi personali: struttura realistica da smartphone, testo molto leggibile, icone familiari, superfici sobrie; piccoli accenti rosso, blu, nero, bianco e texture retinate, senza sacrificare accessibilità.
-- Eventi e scene: eventuali illustrazioni come tavole/vignette moderne, taglio cinematografico, chiaroscuro e composizione dinamica; usarle con parsimonia e solo quando pertinenti, senza imporre un'immagine a ogni turno.
+- Eventi e scene: usare l'impaginazione testuale a vignetta definita sopra; eventuali illustrazioni non sono necessarie né automatiche.
 - Notiziari, dossier, computer e terminali: ogni fonte ha un proprio linguaggio grafico coerente con organizzazione, epoca e tecnologia; l'utente vede solo ciò che il PG può vedere.
 - Niente anticipazioni visive di identità, poteri, organizzazioni, misteri o eventi non ancora rivelati.
 
