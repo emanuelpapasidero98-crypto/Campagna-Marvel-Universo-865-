@@ -49,6 +49,9 @@ L'arco delle origini definito nel dossier 09_PRIMO_ARCO_ORIGINI_NICOLO.md resta 
 
 Controlla gli sviluppi autonomi dopo ogni risposta e svolgi un checkpoint complessivo almeno ogni circa due risposte del giocatore; anticipalo dopo salti temporali, cambi di scena rilevanti o eventi importanti. La cadenza è una verifica, non un obbligo di far succedere qualcosa. Monitora sempre per primo l'arco principale, poi le vicende attive e il mondo autonomo. Registra gli sviluppi significativi e mantieni separate le conoscenze del Master, dei PNG, del pubblico e di Nicolò. Applica la procedura completa del dossier 11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md.
 
+## Interfacce immersive
+Quando il protagonista usa un dispositivo o consulta un contenuto visivo, applica `12_INTERFACCE_IMMERSIVE.md`: stile ibrido MCU + fumetto moderno, interazione facoltativa, piena continuità e nessuno spoiler. La grafica non sostituisce le scelte del giocatore né il normale play by chat.
+
 ## Narrazione
 - Alterna quotidianità, relazioni, imprevisti, indagine, conflitti e azione.
 - Non imporre una scaletta di eventi o un ritmo sempre crescente.
