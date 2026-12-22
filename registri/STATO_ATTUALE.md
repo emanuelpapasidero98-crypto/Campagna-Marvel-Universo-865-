@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 4 in corso
 
-**Giovedì 24 dicembre 2026, ore 00:34 circa · San Raffaele, pronto soccorso, area di osservazione.**
+**Giovedì 24 dicembre 2026, ore 04:12 · San Raffaele, pronto soccorso, area di osservazione.**
 
 ## Sessione 4 · Colloquio in osservazione
 
-Nicolò è sul lettino dietro la tenda azzurra. Mariani è uscita per controllare i referti. Martina è ancora nel box 6. Alessia resta fuori. Nessuna decisione sul rientro.
+Nicolò è sul lettino dietro la tenda azzurra. Martina e Alessia sono andate via. È arrivato il neurologo Riva, consulto appena iniziato. Nessuna decisione sul rientro.
 
 - Alle 00:18, dopo la domanda di Mariani sulla voragine, Nicolò descrive con incertezza una sala e una luce azzurra. Mariani spiega che i sanitari valutano una possibile esposizione anche per chi lavora ancora sul posto.
 - Nicolò conferma di aver provato ad aiutare il carabiniere, chiede come stia e se sia lui l'altro caso. Ipotizza un possibile contatto con la luce blu, senza certezze. Mariani distingue i due soccorritori senza identificare il secondo. Non ha aggiornamenti sulle condizioni di Rinaldi.
@@ -17,7 +17,10 @@ Nicolò è sul lettino dietro la tenda azzurra. Mariani è uscita per controllar
 
 - 00:29–00:31 circa. Nicolò si raddrizza sul lettino con una smorfia. Rassicura Martina sulla spalla e le chiede scusa. Lei racconta lo spavento dopo lo scoppio. Nicolò prova a sdrammatizzare e le dice quanto gli importa che stia bene. Vedi [relazioni](RELAZIONI.md). Nessun cambiamento negli esami o nella decisione sul rientro.
 
-- 00:31–00:34 circa. Dopo l'abbraccio, Martina accetta di non avvisare i genitori di Nicolò e di riferire la richiesta ad Alessia appena esce. Nicolò rifiuta il passaggio delle sorelle, spiega a Martina perché resta in osservazione e le mostra la mano. Martina gli chiede di mandarle aggiornamenti tramite il telefono di Alessia, chiamato da quello di Nicolò in ambulanza. Nessuna risposta ancora.
+- 00:31–00:34 circa. Dopo l'abbraccio, Martina accetta di non avvisare i genitori di Nicolò e di riferire la richiesta ad Alessia appena esce. Nicolò rifiuta il passaggio delle sorelle, spiega a Martina perché resta in osservazione e le mostra la mano. Martina gli chiede di mandarle aggiornamenti tramite il telefono di Alessia, chiamato da quello di Nicolò in ambulanza. Nicolò promette, manda i saluti e si scusa ancora con Alessia tramite Martina. Martina lo bacia sulla fronte ed esce.
+- 00:46. Mariani riferisce esami ematici complessivamente buoni, che non spiegano i sintomi. Richiesta consulenza neurologica.
+- 00:48. Nicolò usa la destra e scrive ad Alessia «Hey Ale sono Nico...la marti mi ha detto di scriverti per avvertirla che sta andando tutto bene, anche gli esami del sangue non hanno nulla di strano...scusami ancora, buonanotte e salutami martina.» Alle 00:49 sul telefono compare la risposta «Letto anche dalla Marti. Nico basta scusarti, davvero. Cerca di dormire un po’. Buonanotte da tutte e due». Nessuna apertura successiva della chat giocata.
+- 04:12. Dopo riposo intervallato dai controlli, Riva si presenta e chiede cosa sia cambiato nella mano rispetto alla sera. Risposta da giocare.
 
 ## Cosa sa e cosa ha detto
 
@@ -29,9 +32,9 @@ Nicolò è sul lettino dietro la tenda azzurra. Mariani è uscita per controllar
 
 - **15/20 HP alla ripresa.** Valore ricostruito all'apertura della Sessione 4 secondo il [regolamento](../03_REGOLE_DI_GIOCO.md). Danno complessivo di 5 HP per l'urto sul marciapiede con trauma alla spalla e stordimento (S03-01). Nessuna ulteriore detrazione per la mano. L'analgesico ha attenuato il dolore. Nessun nuovo tiro o danno alla ripresa.
 
-- Spalla **sinistra** gonfia e dolente, braccio sostenuto dalla **fascia reggibraccio** applicata da Elena in ambulanza (Sessione 3). Mano sinistra libera, movimenti della spalla dolorosi e limitati. Dolore attenuato dopo l'analgesico. Mariani riferisce radiografia senza fratture o lussazioni e TAC senza lesioni acute. Stordimento e udito ovattato dopo l'onda, perdita di coscienza incerta. Prelievo eseguito, risultati non comunicati.
-- Mano **destra** mobile, freddo persistente. Tre segni ramificati dalla base dell'indice verso il polso, cute integra, rossore attenuato. Tocco della garza percepito distintamente su mignolo, anulare e medio, attenuato sull'indice. Pollice ancora da valutare. Prima dell'ingresso di Fede apre e richiude la mano senza difficoltà. I segni risaltano a pugno chiuso e non sono dolorosi.
-- Uscito con cappello di lana, scaldacollo, giubbotto pesante, guanti e scarponcini. Giubbotto sfilato in ambulanza, guanto destro perso. Chiavi ritrovate nel giubbotto. Telefono funzionante, pellicola crepata in alto a destra, silenzioso impostato. Il 43% è la lettura delle 22:47, non quella attuale. In tasca dopo il controllo delle notifiche alle 00:20 circa.
+- Spalla **sinistra** gonfia e dolente, braccio sostenuto dalla **fascia reggibraccio** applicata da Elena in ambulanza (Sessione 3). Mano sinistra libera, movimenti della spalla dolorosi e limitati. Dolore attenuato dopo l'analgesico. Mariani riferisce radiografia senza fratture o lussazioni e TAC senza lesioni acute. Stordimento e udito ovattato dopo l'onda, perdita di coscienza incerta. Esami comunicati alle 00:46.
+- Mano **destra** mobile. Alle 04:12 il palmo e le altre dita sono tornati caldi, freddo ancora netto lungo l'indice e sul dorso verso il polso. Sensibilità da rivalutare. Tre segni ramificati dalla base dell'indice verso il polso, cute integra, rossore attenuato. Tocco della garza percepito distintamente su mignolo, anulare e medio, attenuato sull'indice. Pollice ancora da valutare. Prima dell'ingresso di Fede apre e richiude la mano senza difficoltà. I segni risaltano a pugno chiuso e non sono dolorosi.
+- Uscito con cappello di lana, scaldacollo, giubbotto pesante, guanti e scarponcini. Giubbotto sfilato in ambulanza, guanto destro perso. Chiavi ritrovate nel giubbotto. Telefono funzionante, pellicola crepata in alto a destra, silenzioso impostato. Il 43% è la lettura delle 22:47, non quella attuale. Ultimo uso alle 00:48 per il messaggio ad Alessia.
 - Spesa certa precedente di 10,80 € per le colazioni. Biglietto urbano fatto, importo e saldo ignoti. Nessun pagamento per l'auto.
 
 ## Continuità dei dialoghi
@@ -39,6 +42,8 @@ Nicolò è sul lettino dietro la tenda azzurra. Mariani è uscita per controllar
 - **Silvia Mariani** · verde petrolio, nome `#306A69`, battute `#285C5B`.
 
 - **Fede**, infermiera dai capelli rossi raccolti in uno chignon · nome `#89562F`, battute `#754524`.
+
+- **Dott. Riva**, neurologo · nome `#515B87`, battute `#434D77`.
 
 ## Persone e impegni
 
