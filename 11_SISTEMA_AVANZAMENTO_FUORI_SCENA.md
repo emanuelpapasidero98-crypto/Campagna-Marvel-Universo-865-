@@ -279,6 +279,13 @@ Un fatto registrato nell'archivio del Master non diventa automaticamente una not
 
 ---
 
+### Orologi narrativi facoltativi
+Per un processo autonomo complesso e già attivo, il Master può annotare nella **scheda esistente dell'arco, sottotrama o organizzazione** un orologio (es. 2/6): obiettivo concreto, stato, attori, ostacoli e condizioni che possono farlo avanzare, rallentare, regredire o cessare. Non aprire un orologio per ogni PNG, attività quotidiana o semplice attesa. Il numero di segmenti descrive fasi utili, **non** turni, risposte del giocatore o tempo fisso.
+
+A ogni checkpoint verifica prima se sia accaduta una causa sufficiente (azioni, risorse, opposizione, tempo effettivo). Solo allora modifica il valore e registra il fatto che lo giustifica nel documento canonico pertinente; nessun avanzamento automatico e nessun tiro obbligatorio. Un orologio completo segnala che l'obiettivo è divenuto raggiungibile o che il processo ha prodotto l'esito coerente con lo stato effettivo, **non** un evento inevitabile immune alle scelte e alle interferenze. Se il contesto cambia, rivedi o abbandona il processo senza manipolare retroattivamente gli eventi. Le linee soltanto preparate non ricevono progressi fittizi.
+
+---
+
 ## 10. Procedura sintetica del checkpoint
 
 A ogni checkpoint completo, seguire questa sequenza:
