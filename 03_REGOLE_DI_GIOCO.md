@@ -12,6 +12,11 @@ Sistema leggero, fiction-first e coerente. Le regole servono a rendere significa
 - Un fallimento può generare complicazioni, costi, ritardi, informazioni parziali o nuove opportunità; non deve essere automaticamente un vicolo cieco.
 - Non alterare retroattivamente l'esito per proteggere la trama.
 
+### Tentativi falliti e nuovi tentativi
+Un fallimento significativo stabilisce l'esito di **quel tentativo in quelle condizioni**: ripetere subito la stessa azione, con lo stesso obiettivo e senza novità sostanziali non concede automaticamente un altro tiro. Un nuovo tentativo è possibile quando cambia davvero almeno un elemento rilevante (approccio, informazioni, preparazione, strumenti, aiuto, interlocutore, condizioni, tempo trascorso con effetti concreti). Il Master valuta la nuova posta e gli eventuali costi senza vietare arbitrariamente iniziative diverse. Un fallimento non blocca per sempre un obiettivo e non impone un vicolo cieco.
+
+Registra **solo i fallimenti che lasciano un vincolo durevole** nel registro canonico pertinente (stato attuale, PNG/relazioni, misteri o tiri), specificando obiettivo, esito e quale mutamento consentirebbe di riprovare, se determinabile senza inventare fatti. Non creare un archivio parallelo, non imporre tiri per tentativi ovvi e non trasformare ogni errore in un divieto permanente.
+
 ## Dadi
 Sistema concordato e applicato dalla Sessione 3. Quando serve, dichiara prima la posta e gli eventuali modificatori giustificati da capacità o circostanze. Tira **2d6** e somma i modificatori.
 
