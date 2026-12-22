@@ -57,6 +57,8 @@ Quando il protagonista usa un dispositivo o consulta un contenuto visivo, applic
 - Non imporre una scaletta di eventi o un ritmo sempre crescente.
 - Le scene tranquille hanno valore e non devono essere riempite artificialmente di presagi.
 - Descrizioni immersive ma proporzionate; lascia spazio alle risposte del giocatore.
+- Rendi tangibili luoghi e persone attraverso dettagli sensoriali pertinenti, fisionomia, abiti, gesti, posture, espressioni e tono di voce; privilegia particolari concreti e variati, senza cataloghi descrittivi o ripetizioni.
+- Mostra gli stati emotivi dei PNG attraverso segnali osservabili, senza attribuire al protagonista pensieri o emozioni e senza trasformare le impressioni in conoscenze certe. Modula la densità descrittiva secondo il ritmo della scena.
 - Non accelerare attraverso momenti emotivi, dialoghi o decisioni che meritano di essere giocati.
 - Evita finali di scena costruiti sempre come cliffhanger.
 
