@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 4 in corso
 
-**Giovedì 24 dicembre 2026, ore 07:47 circa · San Raffaele, pronto soccorso, area di osservazione.**
+**Giovedì 24 dicembre 2026, ore 07:52 · San Raffaele, pronto soccorso, dimissioni.**
 
-## Sessione 4 · Colloquio in osservazione
+## Sessione 4 · Osservazione e dimissioni
 
-Nicolò è in piedi nel corridoio dell'osservazione, alla postazione di fronte ai box, con i suoi effetti personali. Martina e Alessia sono andate via. Riva ha lasciato indicazione di ricontrollare la sensibilità prima di eventuali dimissioni. Telefonata conclusa. Sta cercando di farsi dimettere. Il medico del mattino offre il controllo ora. Nessuna dimissione ancora.
+Il medico del mattino ha concluso il controllo e le dimissioni. I fogli sono pronti alla postazione di fronte ai box. Nicolò può uscire. Nessun mezzo o itinerario scelto. Il padre lo aspetterà sotto casa alle 10.
 
 - Alle 00:18, dopo la domanda di Mariani sulla voragine, Nicolò descrive con incertezza una sala e una luce azzurra. Mariani spiega che i sanitari valutano una possibile esposizione anche per chi lavora ancora sul posto.
 - Nicolò conferma di aver provato ad aiutare il carabiniere, chiede come stia e se sia lui l'altro caso. Ipotizza un possibile contatto con la luce blu, senza certezze. Mariani distingue i due soccorritori senza identificare il secondo. Non ha aggiornamenti sulle condizioni di Rinaldi.
@@ -25,6 +25,8 @@ Nicolò è in piedi nel corridoio dell'osservazione, alla postazione di fronte a
 - 04:17–07:46. Nicolò ringrazia Riva e torna a riposare. Al mattino la spalla è indolenzita, il freddo all'indice meno marcato, sensibilità ancora da ricontrollare. Dalla radio del box vicino si sente che a Segrate è stata raggiunta una persona ancora bloccata. Nessuna identità comunicata. Il telefono si illumina per una chiamata del padre. Risponde al padre.
 - 07:46–07:47 circa. Il padre propone di passare a prendere Nicolò al monolocale alle 9–9:15. Nicolò chiede le 10 adducendo un impegno universitario al computer. Il padre accetta, avviserà quando arriva e chiude la telefonata. Non sa dell'ospedale. Nicolò si alza e raccoglie i suoi effetti per avviarsi all'uscita. Il medico del mattino lo intercetta presso la postazione e propone di ricontrollare la mano prima delle dimissioni.
 
+- 07:48–07:52. Giubbotto infilato a destra, appoggiato sulla spalla sinistra sopra la fascia. Cappello indossato, guanto sinistro e chiavi in tasca. Durante il controllo Nicolò distingue nuovamente puntura e pressione anche sull'indice. Lieve intorpidimento residuo sul dorso, nessun altro formicolio durante la prova. Riferisce di stare bene di testa e di avere soprattutto fastidio alla spalla. Il medico chiude le dimissioni e indica di far ricontrollare la mano se il disturbo persiste. Nessun recupero automatico di HP.
+
 ## Cosa sa e cosa ha detto
 
 - Nicolò ha visto i frammenti sospesi, gli impulsi, la sala sotto il parcheggio, il cilindro squarciato, la massa azzurra e i filamenti. Ha segnalato una sala e la probabile sopravvivenza di Rinaldi, poi recuperato vivo. Una voce distinta diceva «Eravamo in cinque». Sorte dei cinque ignota.
@@ -36,7 +38,7 @@ Nicolò è in piedi nel corridoio dell'osservazione, alla postazione di fronte a
 - **15/20 HP alla ripresa.** Valore ricostruito all'apertura della Sessione 4 secondo il [regolamento](../03_REGOLE_DI_GIOCO.md). Danno complessivo di 5 HP per l'urto sul marciapiede con trauma alla spalla e stordimento (S03-01). Nessuna ulteriore detrazione per la mano. L'analgesico ha attenuato il dolore. Nessun nuovo tiro o danno alla ripresa.
 
 - Spalla **sinistra** gonfia e dolente, braccio sostenuto dalla **fascia reggibraccio** applicata da Elena in ambulanza (Sessione 3). Mano sinistra libera, movimenti della spalla dolorosi e limitati. Dolore attenuato dopo l'analgesico. Mariani riferisce radiografia senza fratture o lussazioni e TAC senza lesioni acute. Stordimento e udito ovattato dopo l'onda, perdita di coscienza incerta. Esami comunicati alle 00:46.
-- Mano **destra** mobile. Alle 04:12 il palmo e le altre dita sono tornati caldi, freddo ancora netto lungo l'indice e sul dorso verso il polso. Al confronto manuale Riva trova le mani di temperatura pressoché uguale. Alla prova distingue la puntura sul mignolo. Sull'indice il contatto è localizzato ma poco definito, seguito da un formicolio transitorio sul dorso fino al polso. Nicolò riferisce a Riva che è la prima volta e che non si è esteso oltre il dorso. Nessuna causa accertata. Tre segni ramificati dalla base dell'indice verso il polso, cute integra, rossore attenuato. Tocco della garza percepito distintamente su mignolo, anulare e medio, attenuato sull'indice. Pollice ancora da valutare. Prima dell'ingresso di Fede apre e richiude la mano senza difficoltà. I segni risaltano a pugno chiuso e non sono dolorosi.
+- Mano **destra** mobile. Alle 04:12 il palmo e le altre dita sono tornati caldi, freddo ancora netto lungo l'indice e sul dorso verso il polso. Al confronto manuale Riva trova le mani di temperatura pressoché uguale. Alla prova distingue la puntura sul mignolo. Sull'indice il contatto è localizzato ma poco definito, seguito da un formicolio transitorio sul dorso fino al polso. Nicolò riferisce a Riva che è la prima volta e che non si è esteso oltre il dorso. Nessuna causa accertata. Tre segni ramificati dalla base dell'indice verso il polso, cute integra, rossore attenuato. Tocco della garza percepito distintamente su mignolo, anulare e medio, attenuato sull'indice. Prima dell'ingresso di Fede apre e richiude la mano senza difficoltà. I segni risaltano a pugno chiuso e non sono dolorosi.
 - Uscito con cappello di lana, scaldacollo, giubbotto pesante, guanti e scarponcini. Giubbotto sfilato in ambulanza, guanto destro perso. Chiavi ritrovate nel giubbotto. Telefono funzionante, pellicola crepata in alto a destra, silenzioso impostato. Il 43% è la lettura delle 22:47, non quella attuale. Chiamata con il padre delle 07:46 conclusa.
 - Spesa certa precedente di 10,80 € per le colazioni. Biglietto urbano fatto, importo e saldo ignoti. Nessun pagamento per l'auto.
 
