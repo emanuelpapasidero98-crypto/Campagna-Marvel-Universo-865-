@@ -1,6 +1,6 @@
 # Stato attuale · Sessione 4 in corso
 
-**Giovedì 24 dicembre 2026, ore 00:20 circa · San Raffaele, pronto soccorso, area di osservazione.**
+**Giovedì 24 dicembre 2026, ore 00:21 circa · San Raffaele, pronto soccorso, area di osservazione.**
 
 ## Sessione 4 · Colloquio in osservazione
 
@@ -8,8 +8,9 @@ Nicolò è sul lettino dietro la tenda azzurra. Silvia Mariani è seduta accanto
 
 - Alle 00:18, dopo la domanda di Mariani sulla voragine, Nicolò descrive con incertezza una sala e una luce azzurra. Mariani spiega che i sanitari valutano una possibile esposizione anche per chi lavora ancora sul posto.
 - Nicolò conferma di aver provato ad aiutare il carabiniere, chiede come stia e se sia lui l'altro caso. Ipotizza un possibile contatto con la luce blu, senza certezze. Mariani distingue i due soccorritori senza identificare il secondo. Non ha aggiornamenti sulle condizioni di Rinaldi.
-- Nicolò dice che gli è sembrato di vedere un raggio avvicinarsi, senza sapere se lo abbia toccato. Mariani indossa i guanti per verificare la sensibilità della mano. Esame ancora da svolgere. Il prelievo resta in attesa di referto.
-- Verso le 00:20 Nicolò dice che portava un guanto e l'ha perso. Cerca di ricostruire il ricordo e domanda se la dottoressa abbia avvisato qualcuno della sua famiglia. Mariani non ha chiamato e non le risultano chiamate dei colleghi. Gli chiede se vuole che avvisi qualcuno. Nessuna autorizzazione o telefonata implicita.
+- Nicolò dice che gli è sembrato di vedere un raggio avvicinarsi, senza sapere se lo abbia toccato. Mariani indossa i guanti per verificare la sensibilità della mano. Il prelievo resta in attesa di referto.
+- Verso le 00:20 Nicolò dice che portava un guanto e l'ha perso. Cerca di ricostruire il ricordo e domanda se la dottoressa abbia avvisato qualcuno della sua famiglia. Mariani non ha chiamato e non le risultano chiamate dei colleghi. Gli chiede se vuole che avvisi qualcuno. Nicolò declina. Preferisce parlarne lui con la famiglia, magari dopo le feste.
+- 00:20–00:21. Nicolò appoggia la mano destra sul palmo di Mariani e controlla le notifiche con la sinistra, con una fitta alla spalla. Ripone il telefono in tasca. Riferisce di sentire appena il tocco sull'indice e domanda se debba preoccuparsi. Mariani vuole controllare subito la circolazione e chiede un Doppler. Nessun risultato ancora.
 
 ## Cosa sa e cosa ha detto
 
@@ -22,8 +23,8 @@ Nicolò è sul lettino dietro la tenda azzurra. Silvia Mariani è seduta accanto
 - **15/20 HP alla ripresa.** Valore ricostruito all'apertura della Sessione 4 secondo il [regolamento](../03_REGOLE_DI_GIOCO.md). Danno complessivo di 5 HP per l'urto sul marciapiede con trauma alla spalla e stordimento (S03-01). Nessuna ulteriore detrazione per la mano. L'analgesico ha attenuato il dolore. Nessun nuovo tiro o danno alla ripresa.
 
 - Spalla **sinistra** gonfia e dolente, braccio sostenuto, dolore attenuato dopo l'analgesico. Mariani riferisce radiografia senza fratture o lussazioni e TAC senza lesioni acute. Stordimento e udito ovattato dopo l'onda, perdita di coscienza incerta. Prelievo eseguito, risultati non comunicati.
-- Mano **destra** mobile, freddo persistente. Tre segni ramificati dalla base dell'indice verso il polso, cute integra, rossore attenuato.
-- Uscito con cappello di lana, scaldacollo, giubbotto pesante, guanti e scarponcini. Giubbotto sfilato in ambulanza, guanto destro perso. Chiavi ritrovate nel giubbotto. Telefono funzionante, pellicola crepata in alto a destra, silenzioso impostato. Il 43% è la lettura delle 22:47, non quella attuale. Ultimo uso nella chiamata con Alessia.
+- Mano **destra** mobile, freddo persistente. Tre segni ramificati dalla base dell'indice verso il polso, cute integra, rossore attenuato. Tocco della garza percepito distintamente su mignolo, anulare e medio, attenuato sull'indice. Pollice ancora da valutare.
+- Uscito con cappello di lana, scaldacollo, giubbotto pesante, guanti e scarponcini. Giubbotto sfilato in ambulanza, guanto destro perso. Chiavi ritrovate nel giubbotto. Telefono funzionante, pellicola crepata in alto a destra, silenzioso impostato. Il 43% è la lettura delle 22:47, non quella attuale. In tasca dopo il controllo delle notifiche alle 00:20 circa.
 - Spesa certa precedente di 10,80 € per le colazioni. Biglietto urbano fatto, importo e saldo ignoti. Nessun pagamento per l'auto.
 
 ## Continuità dei dialoghi
@@ -35,7 +36,7 @@ Nicolò è sul lettino dietro la tenda azzurra. Silvia Mariani è seduta accanto
 | Quando | Fatti confermati e questioni aperte |
 |---|---|
 | Ora | Martina, medicata allo zigomo destro, ha ricevuto controlli al San Raffaele. La sorella Alessia l'ha raggiunta. Telefono di Martina disperso con possibile video, borsa lasciata nella Fiat 500 grigia di Alessia, finestrini laterali rotti. Nicolò si è offerto di pagare. Alessia ha rinviato il discorso. |
-| Comunicazioni | Nicolò ha scelto di non avvisare subito i suoi. Nessuna comunicazione dell'incidente a genitori o Sara giocata. Sara ha scritto alle 21:48 e alle 22:19 del 23. Nessuna risposta serale giocata. Non presumere letture o notizie ricevute da altri. |
+| Comunicazioni | Nicolò ha scelto di non avvisare subito i suoi. Nessuna comunicazione dell'incidente a genitori o Sara giocata. Sara ha scritto alle 21:48 e alle 22:19 del 23. Nicolò vede le due anteprime, nessuna nuova notifica oltre a quelle. Non apre la conversazione e non risponde. |
 | Vigilia, oggi | I genitori aspettano Nicolò **in mattinata**. Cena in quattro con la nonna. Il padre conta di prenderla alle 17. Lei resta a dormire, Nicolò prevedeva di tornare al monolocale. Le conseguenze dell'ospedale sui piani restano aperte. |
 | 25–27 dicembre | Pranzi dai genitori tutti e tre i giorni. Il 25 in sei, con la nonna, zia Roberta e zio Paolo. Due pigiamoni scelti per i genitori. |
 | Domenica 27, sera | Cena con Sara **prenotata per due alle 20:30 a nome di Sara**. Posizione su Alzaia Naviglio Grande già ricevuta. Chi paga resta aperto. Nessuna terza uscita fissata. |
