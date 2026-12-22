@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 4 in corso
 
-**Giovedì 24 dicembre 2026, ore 10:23 circa · Milano, auto del padre nei pressi della farmacia.**
+**Giovedì 24 dicembre 2026, ore 10:33 circa · Milano, auto del padre nei pressi della farmacia.**
 
 ## Sessione 4 · Mattina della Vigilia
 
-Nicolò è sul sedile anteriore del passeggero. Il padre ha accostato dietro un furgone, pochi metri oltre la farmacia. Cappotto pulito, cappellino di lana e sciarpa, fascia visibile, chiavi, telefono, portafogli e verbale di dimissione in tasca.
+Nicolò è sul sedile anteriore del passeggero. Il padre ha accostato dietro un furgone, pochi metri oltre la farmacia. Cappotto pulito, cappellino di lana e sciarpa, fascia visibile, chiavi, telefono, portafogli. Sacchetto della farmacia con entrambe le confezioni e il verbale ripiegato. Il padre gli mostra una notizia sul telefono.
 
 - Alle 00:18, dopo la domanda di Mariani sulla voragine, Nicolò descrive con incertezza una sala e una luce azzurra. Mariani spiega che i sanitari valutano una possibile esposizione anche per chi lavora ancora sul posto.
 - Nicolò conferma di aver provato ad aiutare il carabiniere, chiede come stia e se sia lui l'altro caso. Ipotizza un possibile contatto con la luce blu, senza certezze. Mariani distingue i due soccorritori senza identificare il secondo. Non ha aggiornamenti sulle condizioni di Rinaldi.
@@ -39,6 +39,8 @@ Nicolò è sul sedile anteriore del passeggero. Il padre ha accostato dietro un 
 
 - 10:15–10:23. Il verbale riporta accesso in ambulanza e orari reali. Nicolò lo ripone senza mostrarlo, torna al posto del passeggero e dice che andrà personalmente in farmacia. Il padre accetta. La madre ha telefonato al padre per il pane. Arrivati, Nicolò scherza sul profumo del pane, declina l'offerta di soldi del padre e accenna al sostegno economico dei genitori. Nessun acquisto né passaggio di denaro.
 
+- 10:25–10:33. In farmacia Nicolò mostra al farmacista verbale e tessera sanitaria. Lui gli spiega la terapia e scrive le indicazioni sulle due scatole. Nicolò riferisce una caduta dalle scale. Paga 17,40 € con carta e torna in auto. Nessuna assunzione giocata. Il padre gli riferisce l'estrazione di una persona viva a Segrate e gli mostra la foto dall'alto del parcheggio. Non ha letto il verbale.
+
 ## Cosa sa e cosa ha detto
 
 - Nicolò ha visto i frammenti sospesi, gli impulsi, la sala sotto il parcheggio, il cilindro squarciato, la massa azzurra e i filamenti. Ha segnalato una sala e la probabile sopravvivenza di Rinaldi, poi recuperato vivo. Una voce distinta diceva «Eravamo in cinque». Sorte dei cinque ignota.
@@ -52,7 +54,7 @@ Nicolò è sul sedile anteriore del passeggero. Il padre ha accostato dietro un 
 - Spalla **sinistra** gonfia e dolente, braccio sostenuto dalla **fascia reggibraccio** applicata da Elena in ambulanza (Sessione 3). Mano sinistra libera, movimenti della spalla dolorosi e limitati. Dolore attenuato dopo l'analgesico. Mariani riferisce radiografia senza fratture o lussazioni e TAC senza lesioni acute. Stordimento e udito ovattato dopo l'onda, perdita di coscienza incerta. Esami comunicati alle 00:46.
 - Mano **destra** mobile. Alle 04:12 il palmo e le altre dita sono tornati caldi, freddo ancora netto lungo l'indice e sul dorso verso il polso. Al confronto manuale Riva trova le mani di temperatura pressoché uguale. Alla prova distingue la puntura sul mignolo. Sull'indice il contatto è localizzato ma poco definito, seguito da un formicolio transitorio sul dorso fino al polso. Nicolò riferisce a Riva che è la prima volta e che non si è esteso oltre il dorso. Nessuna causa accertata. Tre segni ramificati dalla base dell'indice verso il polso, cute integra, rossore attenuato. Tocco della garza percepito distintamente su mignolo, anulare e medio, attenuato sull'indice. Prima dell'ingresso di Fede apre e richiude la mano senza difficoltà. I segni risaltano a pugno chiuso e non sono dolorosi.
 - Uscito con cappello di lana, scaldacollo, giubbotto pesante, guanti e scarponcini. Giubbotto sfilato in ambulanza, guanto destro perso. Chiavi ritrovate nel giubbotto. Telefono funzionante, pellicola crepata in alto a destra, silenzioso impostato. Il 43% è la lettura delle 22:47, non quella attuale. Chiamata con il padre delle 07:46 conclusa.
-- Spesa certa precedente di 10,80 € per le colazioni. Biglietto urbano fatto, importo e saldo ignoti. Nessun pagamento per l'auto.
+- Spesa certa precedente di 10,80 € per le colazioni e 17,40 € con carta in farmacia il 24. Biglietto urbano fatto, importo e saldo ignoti. Nessun pagamento per l'auto.
 
 ## Continuità dei dialoghi
 
@@ -64,6 +66,8 @@ Nicolò è sul sedile anteriore del passeggero. Il padre ha accostato dietro un 
 
 - **Papà** · nome `#795548`, battute `#684A3D`.
 - **Medico del mattino** · nome `#596C3B`, battute `#485B30`.
+
+- **Farmacista** · nome `#456B84`, battute `#365A70`.
 
 ## Persone e impegni
 
