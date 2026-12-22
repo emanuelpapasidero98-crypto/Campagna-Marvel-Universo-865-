@@ -57,6 +57,13 @@ Combattimento a tattica leggera: posizioni, distanze, coperture, linee di vista 
 - Dopo un esito con cambiamento **significativo e percepibile** di rapporto, mostra una notifica breve, in stile videogioco, indicando PNG, dimensione variata e direzione (aumentata/diminuita), eventualmente con intensità qualitativa; non rivelare punteggi interni o dettagli psicologici segreti.
 - Se il PNG nasconde efficacemente risentimento, diffidenza, affetto o altre variazioni, **aggiorna comunque il registro interno**, ma rinvia o ometti la notifica finché Nicolò non dispone di segnali credibili. Non trasformare il feedback UI in onniscienza.
 
+## Bilanciamento dei modificatori e danni ibridi (principi concordati)
+- Il **modificatore complessivo ordinario** di ogni prova, per Nicolò e PNG, è normalmente compreso fra **−3 e +3**. Circostanze straordinarie, condizioni gravissime o capacità sovrumane possono giustificare valori esterni a questo intervallo; non sommare vantaggi duplicati o irrilevanti. Annunciare i modificatori applicabili prima dei tiri senza rivelare segreti.
+- Combina **HP numerici** e **ferite/condizioni specifiche**. Gli HP misurano il deterioramento complessivo; lesioni localizzate, dolore, emorragia, mobilità ridotta e conseguenze durature possono incidere sulle azioni anche con HP residui. La descrizione deve rendere percepibile la gravità. Tipo di attacco, margine del confronto, protezioni e vulnerabilità contano: niente conversione automatica del margine in danno.
+- Gli HP esatti di Nicolò sono accessibili al giocatore; per i PNG mostra solo condizioni e quantità ragionevolmente conoscibili, senza rivelare automaticamente la loro resistenza massima. La presentazione compatta degli HP **non è un pannello tattico**.
+- **Imparzialità e rischio reale:** nessun protagonista o antagonista ha immunità di trama. I PNG cercano di realizzare i propri obiettivi con tattiche proporzionate a competenza, conoscenze, risorse, personalità e stato emotivo, anche quando questo causa la sconfitta di Nicolò; non renderli artificiosamente incapaci per favorirlo, né onniscienti o infallibili.
+- Restano **da definire prima dell'uso** HP massimi iniziali, quantità di danno, soglie di ferita, recupero e casi critici. Non assegnare retroattivamente HP o ferite alle sessioni già giocate senza ricostruzione esplicita e coerente.
+
 ## Poteri e capacità
 Non assegnare poteri iniziali. Le capacità straordinarie possono avere origini diverse e devono emergere attraverso eventi e conseguenze coerenti. Registra limiti, costi, rischi, condizioni di attivazione, effetti collaterali e progressi. Evita poteri senza limiti o nuove abilità introdotte per risolvere comodamente una scena.
 
