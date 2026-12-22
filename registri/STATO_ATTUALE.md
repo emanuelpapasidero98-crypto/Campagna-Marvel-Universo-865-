@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 4 in corso
 
-**Giovedì 24 dicembre 2026, ore 00:28 circa · San Raffaele, pronto soccorso, area di osservazione.**
+**Giovedì 24 dicembre 2026, ore 00:31 circa · San Raffaele, pronto soccorso, area di osservazione.**
 
 ## Sessione 4 · Colloquio in osservazione
 
-Nicolò è sul lettino dietro la tenda azzurra. Mariani è uscita per controllare i referti. Fede è alla tenda del box 6. Martina e Alessia non sono entrate nel box. Nessuna decisione sul rientro.
+Nicolò è sul lettino dietro la tenda azzurra. Mariani è uscita per controllare i referti. Martina è seduta sullo sgabello accanto al lettino nel box 6. Alessia resta fuori. Nessuna decisione sul rientro.
 
 - Alle 00:18, dopo la domanda di Mariani sulla voragine, Nicolò descrive con incertezza una sala e una luce azzurra. Mariani spiega che i sanitari valutano una possibile esposizione anche per chi lavora ancora sul posto.
 - Nicolò conferma di aver provato ad aiutare il carabiniere, chiede come stia e se sia lui l'altro caso. Ipotizza un possibile contatto con la luce blu, senza certezze. Mariani distingue i due soccorritori senza identificare il secondo. Non ha aggiornamenti sulle condizioni di Rinaldi.
@@ -13,7 +13,9 @@ Nicolò è sul lettino dietro la tenda azzurra. Mariani è uscita per controllar
 - 00:20–00:21. Nicolò appoggia la mano destra sul palmo di Mariani e controlla le notifiche con la sinistra, con una fitta alla spalla. Ripone il telefono in tasca. Riferisce di sentire appena il tocco sull'indice e domanda se debba preoccuparsi. Mariani vuole controllare subito la circolazione e chiede un Doppler. Nicolò riferisce di non avere patologie note, di non assumere farmaci regolarmente e di non aver mai avuto problemi di circolazione alle mani con il freddo.
 
 - Verso le 00:24 Mariani riferisce che al Doppler il sangue arriva anche all'indice. Vuole proseguire l'osservazione per qualche ora, anche per il trauma. Nicolò pensa che l'amica sia già andata via. Stanco, chiede di riposare lì e valuta i mezzi al mattino o il rientro a piedi. Mariani conferma che può riposare durante l'osservazione. Nessuna partenza concordata.
-- Alle 00:28 circa l'infermiera Fede porta una coperta e chiede a Nicolò se far entrare Martina, che vorrebbe salutarlo prima di andare via. Risposta da giocare.
+- Alle 00:28 circa l'infermiera Fede porta una coperta e chiede a Nicolò se far entrare Martina, che vorrebbe salutarlo prima di andare via. Nicolò accetta. Martina entra, ha una medicazione e un livido sullo zigomo destro.
+
+- 00:29–00:31 circa. Nicolò si raddrizza sul lettino con una smorfia. Rassicura Martina sulla spalla e le chiede scusa. Lei racconta lo spavento dopo lo scoppio. Nicolò prova a sdrammatizzare e le dice quanto gli importa che stia bene. Vedi [relazioni](RELAZIONI.md). Nessun cambiamento negli esami o nella decisione sul rientro.
 
 ## Cosa sa e cosa ha detto
 
@@ -26,7 +28,7 @@ Nicolò è sul lettino dietro la tenda azzurra. Mariani è uscita per controllar
 - **15/20 HP alla ripresa.** Valore ricostruito all'apertura della Sessione 4 secondo il [regolamento](../03_REGOLE_DI_GIOCO.md). Danno complessivo di 5 HP per l'urto sul marciapiede con trauma alla spalla e stordimento (S03-01). Nessuna ulteriore detrazione per la mano. L'analgesico ha attenuato il dolore. Nessun nuovo tiro o danno alla ripresa.
 
 - Spalla **sinistra** gonfia e dolente, braccio sostenuto dalla **fascia reggibraccio** applicata da Elena in ambulanza (Sessione 3). Mano sinistra libera, movimenti della spalla dolorosi e limitati. Dolore attenuato dopo l'analgesico. Mariani riferisce radiografia senza fratture o lussazioni e TAC senza lesioni acute. Stordimento e udito ovattato dopo l'onda, perdita di coscienza incerta. Prelievo eseguito, risultati non comunicati.
-- Mano **destra** mobile, freddo persistente. Tre segni ramificati dalla base dell'indice verso il polso, cute integra, rossore attenuato. Tocco della garza percepito distintamente su mignolo, anulare e medio, attenuato sull'indice. Pollice ancora da valutare.
+- Mano **destra** mobile, freddo persistente. Tre segni ramificati dalla base dell'indice verso il polso, cute integra, rossore attenuato. Tocco della garza percepito distintamente su mignolo, anulare e medio, attenuato sull'indice. Pollice ancora da valutare. Prima dell'ingresso di Fede apre e richiude la mano senza difficoltà. I segni risaltano a pugno chiuso e non sono dolorosi.
 - Uscito con cappello di lana, scaldacollo, giubbotto pesante, guanti e scarponcini. Giubbotto sfilato in ambulanza, guanto destro perso. Chiavi ritrovate nel giubbotto. Telefono funzionante, pellicola crepata in alto a destra, silenzioso impostato. Il 43% è la lettura delle 22:47, non quella attuale. In tasca dopo il controllo delle notifiche alle 00:20 circa.
 - Spesa certa precedente di 10,80 € per le colazioni. Biglietto urbano fatto, importo e saldo ignoti. Nessun pagamento per l'auto.
 
