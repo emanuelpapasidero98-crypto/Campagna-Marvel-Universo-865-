@@ -53,5 +53,6 @@ Registro degli eventi confermati, in ordine temporale.
 | 07:46–07:47 | Risponde al padre e gli chiede di passare alle 10 per un impegno al computer per l'università. Il padre accetta. | Box 6 | Il padre ignora il ricovero. |
 | 07:48–07:52 | Controllo della sensibilità, in miglioramento. Residuo intorpidimento sul dorso. Spalla dolente nella fascia. Nessun disturbo alla testa riferito. | San Raffaele | Dimissioni completate. Tragitto da scegliere. |
 | 07:52–08:51 | Mette in tasca i fogli ed esce di corsa. Rientro con i mezzi via Cascina Gobba e ultimo tratto a piedi. | San Raffaele → monolocale a Milano | Arrivo circa un'ora prima del padre. Spalla ancora dolente. |
+| 08:51–10:02 | Doccia e cambio con cautela, poi attesa. Il padre arriva e fa lo squillo concordato. | Monolocale a Milano | Nicolò ancora in casa. Fascia reggibraccio visibile. |
 
 Aggiornare solo con eventi avvenuti o confermati. Distinguere la data dell'evento dalla data in cui Nicolò ne viene a conoscenza, se differenti.
