@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 4 in corso
 
-**Giovedì 24 dicembre 2026, ore 10:02 · Milano, monolocale di Nicolò.**
+**Giovedì 24 dicembre 2026, ore 10:05 circa · Milano, auto del padre.**
 
-## Sessione 4 · Osservazione e dimissioni
+## Sessione 4 · Mattina della Vigilia
 
-Nicolò è ancora nel monolocale, lavato e vestito. Il padre è arrivato sotto casa, ha fatto lo squillo concordato. Nessuna risposta o uscita già giocata.
+Nicolò è seduto davanti sul lato passeggero. Il padre guida verso casa dei genitori. Cappotto pulito, cappellino di lana e sciarpa, fascia visibile. Porta chiavi, telefono e portafogli. I fogli di dimissione erano nella tasca del giubbotto sporco, nessun trasferimento giocato.
 
 - Alle 00:18, dopo la domanda di Mariani sulla voragine, Nicolò descrive con incertezza una sala e una luce azzurra. Mariani spiega che i sanitari valutano una possibile esposizione anche per chi lavora ancora sul posto.
 - Nicolò conferma di aver provato ad aiutare il carabiniere, chiede come stia e se sia lui l'altro caso. Ipotizza un possibile contatto con la luce blu, senza certezze. Mariani distingue i due soccorritori senza identificare il secondo. Non ha aggiornamenti sulle condizioni di Rinaldi.
@@ -30,6 +30,8 @@ Nicolò è ancora nel monolocale, lavato e vestito. Il padre è arrivato sotto c
 - 07:52–08:51. Ringrazia il medico, mette i fogli di dimissione in tasca ed esce in fretta. Gli scossoni della corsa provocano dolore alla spalla, senza nuovo trauma. Rientro con i mezzi via Cascina Gobba e M2, poi a piedi. Durata narrativa stimata, indirizzo preciso del monolocale non fissato. Nessuna consultazione del telefono giocata nel tragitto.
 
 - Tra le 08:51 e le 09:33 circa si lava e si veste con cautela. Fascia reggibraccio rimessa sopra gli abiti puliti. Il giubbotto ha polvere, abrasioni e una piccola scucitura. I fogli di dimissione sono rimasti nella sua tasca. Nessun nuovo danno. Alle 10:02 il telefono silenzioso si illumina per lo squillo del padre.
+
+- 10:02–10:05. In auto il padre nota la fascia. Nicolò riferisce una caduta dalle scale, la visita e un'indicazione di riposo e medicine. Dice che alle 07:46 era a casa. In realtà era ancora al San Raffaele. Il padre non dispone di tale informazione. Si offre di fermarsi in farmacia. Nessuna decisione ancora.
 
 ## Cosa sa e cosa ha detto
 
