@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 5 in corso
 
-**Giovedì 24 dicembre 2026, ore 16:31 circa · Segrate, Area 04, via del Consorzio.**
+**Giovedì 24 dicembre 2026, ore 16:35 circa · Segrate, Area 04, via del Consorzio.**
 
 ## Punto di gioco
 
-Terminato il colloquio, Nicolò è seduto alla panchina con Martina e Alessia. Ha rinnovato l'offerta per la Fiat in caso di problemi con l'assicurazione. Nessuna cifra o ripartizione concordata. Martina ha inviato il filmato danneggiato come documento WhatsApp, ancora da scaricare. Il video di Pioltello rimane da guardare. Alessia ha confermato alle 14:36 di aver dato il numero ai carabinieri. Vedi cronologia per Elettroforniture Colombo. Le informazioni date ai suoi e a Sara riguardano il telefono smarrito. Ignorano la destinazione.
+Terminato il colloquio, Nicolò è sulla panchina con Martina. Alessia si era allontanata per le bevande. Dopo il ritorno di Alessia, Martina ha chiesto un momento di riservatezza. Domanda aperta su quanto Nicolò abbia raccontato in ospedale. Ha rinnovato l'offerta per la Fiat in caso di problemi con l'assicurazione. Nessuna cifra o ripartizione concordata. Martina ha inviato il filmato danneggiato come documento WhatsApp, ancora da scaricare. Il video di Pioltello rimane da guardare. Alessia ha confermato alle 14:36 di aver dato il numero ai carabinieri. Vedi cronologia per Elettroforniture Colombo. Le informazioni date ai suoi e a Sara riguardano il telefono smarrito. Ignorano la destinazione.
 
 ## Nicolò · 15/20 HP
 
@@ -22,7 +22,7 @@ Terminato il colloquio, Nicolò è seduto alla panchina con Martina e Alessia. H
 |---|---|
 | Nicolò | Ha visto il cilindro orizzontale squarciato, la massa azzurra e i frammenti in orbita. Non ha visto il cilindro volare. Il freddo ha preceduto la perdita del guanto. Filamento sul guanto già sfilato, contatto cutaneo incerto. Rinaldi recuperato vivo. Il secondo caso riferito da Mariani non è Rinaldi. Dalla stampa sa di due estrazioni e tre dispersi. Vedi [indizi](MISTERI_E_INDIZI.md) per Area 04, telecamera, ricerca e fonti. |
 | Mariani | Conosce i sintomi, il racconto della sala, di un possibile raggio e della perdita del guanto. Non sa come il filamento abbia raggiunto il guanto. |
-| Martina e Alessia | Martina era presente, ha visto i segni e sa di freddo e sensibilità attenuata. Non ha assistito al colloquio privato. Entrambe hanno ricevuto l'aggiornamento notturno. Martina ha raccontato ai suoi della presenza di Nicolò e ottenuto discrezione. Ha appreso da lui della sala e del cilindro, non del filamento. Alessia ha dato il recapito del ragazzo ai carabinieri col suo consenso. Nessun alibi concordato. Nessuna certezza sul recupero del video. |
+| Martina e Alessia | Martina era presente, ha visto i segni e sa di freddo e sensibilità attenuata. Non ha assistito al colloquio privato. Entrambe hanno ricevuto l'aggiornamento notturno. Martina ha raccontato ai suoi della presenza di Nicolò e ottenuto discrezione. Nicolò le ha descritto la luce dentro il cilindro, il possibile contatto con un raggio e il guanto accartocciato. Martina ignora i particolari riferiti a Mariani e l'altro caso. Alessia non ha sentito la confidenza. Alessia ha dato il recapito del ragazzo ai carabinieri col suo consenso. Nessun alibi concordato. Nessuna certezza sul recupero del video. |
 | Giorgio e madre | Versione della caduta dalle scale. Giorgio sa del pronto soccorso. Nicolò gli ha detto che alle 07:46 era già a casa, ma era ancora in osservazione. Sanno che uscirà con le sorelle. Ignorano la presenza a Segrate e la destinazione pomeridiana. Giorgio ha visto la foto del parcheggio e sa che Nicolò attribuisce a un guasto l'assenza del telefono di Martina. |
 | Sara | Ha visto la fascia nel selfie e sentito la versione delle scale. Conosce la notizia pubblica e il progetto del prestito. Ignora la visita serale a Segrate, l'osservazione e le circostanze della perdita del telefono. |
 

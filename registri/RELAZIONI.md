@@ -76,3 +76,7 @@ Giorgio osserva che aveva capito che il telefono fosse rotto. Nicolò ha detto a
 
 - Martina riferisce un vuoto tra l'avvertimento di Nicolò e il momento in cui lo ha visto sul marciapiede. Vorrebbe riesaminare la registrazione anche per l'assicurazione della sorella. Ha promesso una pizza se lui la recupera. Sorelle informate della rassicurazione di Moretti secondo la sintesi di Nicolò. Moretti ha garantito solo la propria discrezione.
 - **Alessia verso Nicolò, rispetto aumentato.** Dopo il prestito e la disponibilità a collaborare, Nicolò rinnova da lucido e di propria iniziativa l'offerta della sera prima. Alessia aveva attribuito quelle parole allo spavento, ora riconosce apertamente la serietà dell'impegno. Variazione percepibile, avviso dato. Nessuna variazione distinta di affetto o fiducia. Attende preventivo ed esito assicurativo, poi se occorre ne parleranno in tre. Nessuna accettazione di un pagamento integrale, nessun debito o importo concordato.
+
+### Confidenza sulla panchina · 16:35 circa
+
+Martina sa da Nicolò che lui pensa di essere stato sfiorato o toccato da un raggio e che il guanto sfilato si è accartocciato a contatto con la luce. È la prima volta che ne parla apertamente con lei. Non le ha specificato il ferro, il trascinamento o l'ordine esatto dei sintomi. Martina cerca di tutelare la riservatezza e chiede che cosa ne sapessero in ospedale. Non conosce l'altro caso. Alessia era fuori portata della conversazione. Il coinvolgimento di Martina riflette il legame già stabilito. Nessuna variazione automatica.
