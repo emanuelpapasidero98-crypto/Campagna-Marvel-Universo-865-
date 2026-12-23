@@ -76,3 +76,9 @@ Aggiornare solo con eventi avvenuti o confermati. Distinguere la data dell'event
 | 12:42–12:53 | Computer e telefono | Ricerche su precedenti, quattro link a Martina. Lei segnala il secondo 48 di Pioltello. Nicolò non lo ha ancora guardato. Messaggio di Alessia. |
 | 12:54–12:56 | Camera, porta chiusa | Chiamata ad Alessia. Auto identificata, punto di raccolta, autorizzazione a dare il numero ai carabinieri, passaggio concordato per le 15:30 circa. Saluta e chiude. Scrive a Sara. |
 | 13:00 circa | Pranzo dai genitori | Nicolò comunica che uscirà con Martina e Alessia, senza specificare dove. |
+
+### Pomeriggio, Sessione 5 in corso
+
+- 13:02–15:24. Spiegazione del telefono smarrito ai genitori. Rientro entro le 20. Sara risponde alle 13:17. Alle 14:36 Alessia conferma di aver dato il numero ai carabinieri. Alle 15:24 avviso della partenza e screenshot di Elettroforniture Colombo.
+- 15:26–15:35. Assunti i medicinali per la spalla, senza dosi o nomi fissati. Vocale a Martina e messaggi a Sara. Saluto ai genitori. Golf blu scuro, Alessia al volante, Martina davanti, Nicolò dietro. Nessun nuovo danno o recupero numerico.
+- 15:35–16:10 circa. Raggiunta Area 04, via del Consorzio, S05-I03. Il negoziante chiarisce a Martina che ha appreso dei feriti civili e voleva accertarsi delle condizioni del ragazzo. Al banco degli oggetti è stato individuato un telefono compatibile, ancora da verificare. Un carabiniere vuole parlare con il passeggero della 500.

@@ -132,3 +132,9 @@ Ultimo controllo alla stessa ora, senza ulteriori azioni. E-025 attende una valu
 - **S-01.** Alle 12:12 Adele e la vicina scrivono a Santi per chiarire il calendario. In attesa. S-02 e S-03 restano separate.
 - **Famiglie.** Verso mezzogiorno Martina chiede discrezione ai propri genitori. Alle 12:19 rassicura Nicolò. Le sorelle verificano le possibilità di recupero. Martina non riceve risposta al telefono del negozio, scrive su Facebook. Alle 12:53 Alessia è stata richiamata per la Fiat e contatta Nicolò. Consenso ottenuto per comunicare il recapito. Non assumere che Nicolò sia già stato chiamato.
 - **Al pranzo.** L'uscita delle 15:30 è concordata, nessun viaggio iniziato. Per i messaggi e la distinzione tra quanto sanno le due famiglie vedi RELAZIONI.md.
+
+### 24 dicembre, 16:10 circa
+
+- **Arco, E-029.** Dopo aver letto la bozza, Rizzi inoltra nel pomeriggio alla direzione la copertura proposta e la clausola di esclusiva, segnalando la necessità di una valutazione separata. Nessuna accettazione o accesso. S-01 attende conferma. Nessuna nuova attivazione di S-02 e S-03.
+- **E-030.** Dalle 13:20 alle 15:50 ricognizione oltre la porta di servizio. S05-F02, nessuna posizione utile per i tre. La squadra cerca sulla pianta un diverso punto di ascolto. Riservato.
+- **Segrate.** Alle 14:36 recapito comunicato da Alessia come autorizzato. Il negoziante riferisce che le registrazioni sono state ritirate la mattina, con l'auto visibile e l'interruzione prima dell'esplosione. Contatto richiesto per ricostruire gli ultimi minuti prima del crollo. Una volta verificata la targa con Alessia al presidio un militare cerca il passeggero. Nessuna testimonianza ancora resa.

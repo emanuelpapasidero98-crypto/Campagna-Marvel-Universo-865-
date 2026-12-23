@@ -67,3 +67,7 @@ Non dedurre ulteriori relazioni o sentimenti oltre ai fatti confermati in 04_NPG
 | Giorgio e madre | Nessuna scoperta della menzogna. | Premura e familiarità confermate. | Nessuna variazione accertata. |
 
 Nessuna variazione significativa e percepibile in questo tratto che richieda una notifica. Distinguere emozioni momentanee ed evoluzione del legame. Le emozioni di Nicolò sono soltanto quelle esplicitate dal giocatore.
+
+### Pranzo e partenza · ore 13:02–15:35
+
+Giorgio osserva che aveva capito che il telefono fosse rotto. Nicolò ha detto ai genitori di uscire per cercare il telefono smarrito, senza citare Segrate. Rientro atteso per le 20. Analoga spiegazione a Sara, che a pranzo gli ha chiesto della spalla. Lui risponde sul pranzo e i medicinali e racconta che esce con le sorelle. Alessia conferma la comunicazione del recapito alle 14:36. Martina utilizza il Samsung con hotspot di Alessia, riferisce di aver detto al negoziante che Nicolò sta bene. Scambio scherzoso sulla guida e discussione in auto sulla domanda del negoziante. Nessuna variazione rilevante.

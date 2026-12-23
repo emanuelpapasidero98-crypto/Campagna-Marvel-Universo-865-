@@ -40,3 +40,8 @@ Otto prove fuori scena già registrate. Due successi pieni (F01, F08), quattro p
 | S05-I02 | Dalle 11:56, rientro attraverso il viale del mercatino, traffico ordinario | 5 | 4 | 0 | 9 | Fascia 9–10, occasione facoltativa al semaforo. Interazione con l'artista e la balena luminosa alle 12:04–12:05. |
 
 Nessuna prova personale di Nicolò fino al pranzo. Nessun tiro sociale per il normale scambio di confidenze o per la comunicazione dell'uscita.
+
+### Pomeriggio del 24 dicembre
+
+- **S05-F02**, riservato. 13:20–15:50, ricerca visiva e acustica dei tre dispersi dal passaggio oltre la porta di servizio. +2 specialisti, −1 instabilità, −1 interferenze acustiche. ≤6 nessuna localizzazione, occorre cambiare approccio, 7–9 segnale circoscritto, 10+ contatto parziale, doppio 6 tutti localizzati, doppio 1 perdita accesso. **3 + 1 + 0 = 4**, fallimento. Serve un diverso punto di ascolto.
+- **S05-I03**, 15:35–16:10 circa, Milano → Area 04 di Segrate. Traffico ordinario con deviazioni, modificatore 0. **1 + 3 + 0 = 4**, fascia 1–6. Nessun incontro durante il tragitto.
