@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 5 in corso
 
-**Giovedì 24 dicembre 2026, ore 16:16 circa · Segrate, Area 04, via del Consorzio.**
+**Giovedì 24 dicembre 2026, ore 16:23 circa · Segrate, Area 04, via del Consorzio.**
 
 ## Punto di gioco
 
-Le sorelle e Nicolò sono al presidio. Un telefono compatibile è stato trovato al banco, da verificare. Nicolò ha accettato il colloquio ed è nell'ufficio mobile con Moretti e Sergio. Vedi cronologia per la deposizione. S05-P01 risolta con 8, nessun rilancio. Moretti chiede di eventuali voci dal sottosuolo oltre a Rinaldi. Risposta da giocare. Il video di Pioltello rimane da guardare. Alessia ha confermato alle 14:36 di aver dato il numero ai carabinieri. Vedi cronologia per Elettroforniture Colombo. Le informazioni date ai suoi e a Sara riguardano il telefono smarrito. Ignorano la destinazione.
+Nicolò è nell'ufficio mobile con Moretti, colloquio concluso, verbale firmato. Sergio è uscito. Richiesta discrezione. Martina e Alessia sono alla panca presso la tenda, telefono recuperato e acceso con batteria portatile, errore di riproduzione segnalato da Martina. Nessuna consegna del telefono ai carabinieri, nessuna uscita di Nicolò ancora dichiarata. Il video di Pioltello rimane da guardare. Alessia ha confermato alle 14:36 di aver dato il numero ai carabinieri. Vedi cronologia per Elettroforniture Colombo. Le informazioni date ai suoi e a Sara riguardano il telefono smarrito. Ignorano la destinazione.
 
 ## Nicolò · 15/20 HP
 
@@ -29,7 +29,7 @@ Le sorelle e Nicolò sono al presidio. Un telefono compatibile è stato trovato 
 ## Impegni
 
 - **Oggi.** Al presidio con le sorelle, viaggio in Golf con Alessia alla guida. Rientro previsto entro le 20. Nessun ritiro ancora avvenuto. Giorgio conta di prendere la nonna alle 17. Cena in quattro. La nonna dormirà nella vecchia camera di Nicolò. Alla proposta della madre di restare sul divano lui ha risposto «va bene va bene». Il piano precedente era rientrare al monolocale. Nessun pernottamento già avvenuto.
-- **Martina.** Telefono disperso, borsa lasciata nella Fiat 500 grigio scuro di Alessia, vetri laterali rotti. Offerta di risarcimento, discussione rinviata. Promessa di aggiornamento sui controlli mantenuta. Carabinieri hanno identificato la Fiat dalla targa. Possibile rimozione nel pomeriggio.
+- **Martina.** Telefono recuperato, borsa lasciata nella Fiat 500 grigio scuro di Alessia, vetri laterali rotti. Offerta di risarcimento, discussione rinviata. Promessa di aggiornamento sui controlli mantenuta. Carabinieri hanno identificato la Fiat dalla targa. Possibile rimozione nel pomeriggio.
 - **25–27 dicembre.** Pranzi dai genitori. Il 25 in sei, con nonna, zia Roberta e zio Paolo. Due pigiamoni scelti per i genitori.
 - **Domenica 27.** Sentirsi in mattinata. Prenotazione per due a nome di Sara alle 20:30, Alzaia Naviglio Grande. Se la spalla limita l'uscita, alternativa concordata delle pizze al monolocale. Nessuna disdetta. Chi paga resta aperto.
 - **Altri fili.** Sara ha mandato la foto del buono per San Siro e cercherà il video della pianista. Caffè promesso da Sara a Martina. Gruppo Procedura Civile, quesito di Luca e anteprima di Giulia invariati.

@@ -131,3 +131,4 @@ Martina usa Instagram via Wi-Fi sul Samsung di Nicolò. Alessia usa il proprio n
 
 - **Appuntato scelto Davide Moretti** (nome `#91A7C0`, battuta `#B0C1D5`). Sulla trentina, capelli rasati ai lati, occhiaie marcate. Conduce il colloquio nell'ufficio mobile, dà del lei e distingue impressioni e identificazioni. Non è il maresciallo della sera prima.
 - **Sergio.** Militare più anziano con occhiali, cognome e grado non stabiliti. Si occupa delle comunicazioni radio nell'ufficio mobile.
+- **Sergio** (nome `#A6B69B`, battuta `#BFCBB5`). Alle 16:17 circa esce per far controllare la pianta ai tecnici.
