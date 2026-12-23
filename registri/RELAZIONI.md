@@ -71,3 +71,8 @@ Nessuna variazione significativa e percepibile in questo tratto che richieda una
 ### Pranzo e partenza · ore 13:02–15:35
 
 Giorgio osserva che aveva capito che il telefono fosse rotto. Nicolò ha detto ai genitori di uscire per cercare il telefono smarrito, senza citare Segrate. Rientro atteso per le 20. Analoga spiegazione a Sara, che a pranzo gli ha chiesto della spalla. Lui risponde sul pranzo e i medicinali e racconta che esce con le sorelle. Alessia conferma la comunicazione del recapito alle 14:36. Martina utilizza il Samsung con hotspot di Alessia, riferisce di aver detto al negoziante che Nicolò sta bene. Scambio scherzoso sulla guida e discussione in auto sulla domanda del negoziante. Nessuna variazione rilevante.
+
+### Panchina del presidio · 16:24–16:31
+
+- Martina riferisce un vuoto tra l'avvertimento di Nicolò e il momento in cui lo ha visto sul marciapiede. Vorrebbe riesaminare la registrazione anche per l'assicurazione della sorella. Ha promesso una pizza se lui la recupera. Sorelle informate della rassicurazione di Moretti secondo la sintesi di Nicolò. Moretti ha garantito solo la propria discrezione.
+- **Alessia verso Nicolò, rispetto aumentato.** Dopo il prestito e la disponibilità a collaborare, Nicolò rinnova da lucido e di propria iniziativa l'offerta della sera prima. Alessia aveva attribuito quelle parole allo spavento, ora riconosce apertamente la serietà dell'impegno. Variazione percepibile, avviso dato. Nessuna variazione distinta di affetto o fiducia. Attende preventivo ed esito assicurativo, poi se occorre ne parleranno in tre. Nessuna accettazione di un pagamento integrale, nessun debito o importo concordato.

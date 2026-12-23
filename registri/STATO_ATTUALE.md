@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 5 in corso
 
-**Giovedì 24 dicembre 2026, ore 16:23 circa · Segrate, Area 04, via del Consorzio.**
+**Giovedì 24 dicembre 2026, ore 16:31 circa · Segrate, Area 04, via del Consorzio.**
 
 ## Punto di gioco
 
-Nicolò è nell'ufficio mobile con Moretti, colloquio concluso, verbale firmato. Sergio è uscito. Richiesta discrezione. Martina e Alessia sono alla panca presso la tenda, telefono recuperato e acceso con batteria portatile, errore di riproduzione segnalato da Martina. Nessuna consegna del telefono ai carabinieri, nessuna uscita di Nicolò ancora dichiarata. Il video di Pioltello rimane da guardare. Alessia ha confermato alle 14:36 di aver dato il numero ai carabinieri. Vedi cronologia per Elettroforniture Colombo. Le informazioni date ai suoi e a Sara riguardano il telefono smarrito. Ignorano la destinazione.
+Terminato il colloquio, Nicolò è seduto alla panchina con Martina e Alessia. Ha rinnovato l'offerta per la Fiat in caso di problemi con l'assicurazione. Nessuna cifra o ripartizione concordata. Martina ha inviato il filmato danneggiato come documento WhatsApp, ancora da scaricare. Il video di Pioltello rimane da guardare. Alessia ha confermato alle 14:36 di aver dato il numero ai carabinieri. Vedi cronologia per Elettroforniture Colombo. Le informazioni date ai suoi e a Sara riguardano il telefono smarrito. Ignorano la destinazione.
 
 ## Nicolò · 15/20 HP
 
@@ -13,7 +13,7 @@ Nicolò è nell'ufficio mobile con Moretti, colloquio concluso, verbale firmato.
 - **Destra.** Mano mobile e utilizzabile. Tre segni ramificati appena visibili. Freddo molto attenuato, pressione e puntura distinguibili alle dimissioni, residuo intorpidimento sul dorso. Un solo episodio di formicolio durante la visita di Riva. Nessuna causa accertata. Dimesso alle 07:52, da ricontrollare se il disturbo persiste.
 - **Oggetti.** Cappotto tolto dopo il rientro, fitta transitoria alla spalla. Nessun nuovo danno. Chiavi, portafogli, telefono personale funzionante con pellicola crepata in alto a destra, suoneria riattivata alle 11:04. Batteria attuale ignota. Il 43% era la lettura delle 22:47 del 23. Giubbotto sporco al monolocale, guanto destro perso.
 - **Farmacia.** Sacchetto con verbale e due confezioni annotate dal farmacista. Medicinali per la spalla assunti poco prima delle 15:26. Nomi e dosi non fissati. Verbale con arrivo in ambulanza il 23 alle 23:06 e dimissioni il 24 alle 07:52. I genitori non lo hanno letto.
-- **Samsung di riserva.** Prestato a Martina con caricatore e scatola. Instagram attivo via Wi-Fi. Nessuna SIM inserita. Codice ricordato, vecchi dati conservati, caricatore disponibile. Distinto dal telefono di Nicolò e da quello disperso di Martina.
+- **Samsung di riserva.** Prestato a Martina con caricatore e scatola. Instagram attivo via Wi-Fi. Nessuna SIM inserita. Codice ricordato, vecchi dati conservati, caricatore disponibile. Distinto dal telefono di Nicolò e da quello recuperato di Martina.
 - **Spese note.** 10,80 € per le colazioni e 17,40 € con carta in farmacia. Importi dei trasporti e saldo ignoti. Nessun pagamento per l'auto.
 
 ## Chi sa cosa
@@ -28,8 +28,8 @@ Nicolò è nell'ufficio mobile con Moretti, colloquio concluso, verbale firmato.
 
 ## Impegni
 
-- **Oggi.** Al presidio con le sorelle, viaggio in Golf con Alessia alla guida. Rientro previsto entro le 20. Nessun ritiro ancora avvenuto. Giorgio conta di prendere la nonna alle 17. Cena in quattro. La nonna dormirà nella vecchia camera di Nicolò. Alla proposta della madre di restare sul divano lui ha risposto «va bene va bene». Il piano precedente era rientrare al monolocale. Nessun pernottamento già avvenuto.
-- **Martina.** Telefono recuperato, borsa lasciata nella Fiat 500 grigio scuro di Alessia, vetri laterali rotti. Offerta di risarcimento, discussione rinviata. Promessa di aggiornamento sui controlli mantenuta. Carabinieri hanno identificato la Fiat dalla targa. Possibile rimozione nel pomeriggio.
+- **Oggi.** Al presidio con le sorelle, viaggio in Golf con Alessia alla guida. Rientro previsto entro le 20. Recuperati il cellulare e la borsa di Martina. Giorgio conta di prendere la nonna alle 17. Cena in quattro. La nonna dormirà nella vecchia camera di Nicolò. Alla proposta della madre di restare sul divano lui ha risposto «va bene va bene». Il piano precedente era rientrare al monolocale. Nessun pernottamento già avvenuto.
+- **Martina.** Telefono acceso con batteria esterna. Borsa recuperata da Alessia e riposta nella Golf, contenuto da verificare. Trasporto della Fiat 500 in officina previsto, preventivo non prima del 28 dicembre. SIM ancora da trasferire nel Samsung a casa.
 - **25–27 dicembre.** Pranzi dai genitori. Il 25 in sei, con nonna, zia Roberta e zio Paolo. Due pigiamoni scelti per i genitori.
 - **Domenica 27.** Sentirsi in mattinata. Prenotazione per due a nome di Sara alle 20:30, Alzaia Naviglio Grande. Se la spalla limita l'uscita, alternativa concordata delle pizze al monolocale. Nessuna disdetta. Chi paga resta aperto.
 - **Altri fili.** Sara ha mandato la foto del buono per San Siro e cercherà il video della pianista. Caffè promesso da Sara a Martina. Gruppo Procedura Civile, quesito di Luca e anteprima di Giulia invariati.
