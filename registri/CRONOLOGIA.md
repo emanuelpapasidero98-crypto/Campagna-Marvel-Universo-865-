@@ -63,3 +63,16 @@ Registro degli eventi confermati, in ordine temporale.
 | 11:21–11:30 circa | Nicolò prepara il Samsung senza SIM. Giorgio gli chiede se Martina li aspetti e sia in casa. | Soggiorno dei genitori | **Fine Sessione 4.** Domanda in sospeso. [Resoconto](../sessioni/SESSIONE_04.md) · [Ripresa](STATO_ATTUALE.md) |
 
 Aggiornare solo con eventi avvenuti o confermati. Distinguere la data dell'evento dalla data in cui Nicolò ne viene a conoscenza, se differenti.
+
+## Sessione 5 in corso · giovedì 24 dicembre 2026
+
+| Ora | Luogo | Evento |
+|---|---|---|
+| 11:30–11:51 | Casa Ferri → casa di Martina | Nicolò dice che può lasciare il Samsung anche ai familiari di Martina. Giorgio guida e aspetta fuori. S05-I01. |
+| 11:51–11:56 | Portone | Abbraccio, prestito del Samsung completo di scatola e caricatore. Martina riferisce l'ultima posizione del telefono. Tensione sulla discrezione, promessa di inviare la schermata. |
+| 12:04–12:19 | Rientro a Milano | S05-I02, balena di luce al semaforo. Nicolò interrompe il video prima di avvicinare la destra al vetro. Saluto all'artista. Arrivo a casa. |
+| 12:19–12:30 | Vecchia camera | Video a Giorgio, screenshot da Martina via Alessia, poi Instagram. Tolto il cappotto, fitta passeggera. Notizie, mappa e Area 04. |
+| 12:31–12:41 | Computer e telefono | Dashcam a Martina, possibile telecamera del rivenditore. Foto del buono di Sara. Chiarimento con Martina, racconto parziale della sala e del cilindro. |
+| 12:42–12:53 | Computer e telefono | Ricerche su precedenti, quattro link a Martina. Lei segnala il secondo 48 di Pioltello. Nicolò non lo ha ancora guardato. Messaggio di Alessia. |
+| 12:54–12:56 | Camera, porta chiusa | Chiamata ad Alessia. Auto identificata, punto di raccolta, autorizzazione a dare il numero ai carabinieri, passaggio concordato per le 15:30 circa. Saluta e chiude. Scrive a Sara. |
+| 13:00 circa | Pranzo dai genitori | Nicolò comunica che uscirà con Martina e Alessia, senza specificare dove. |

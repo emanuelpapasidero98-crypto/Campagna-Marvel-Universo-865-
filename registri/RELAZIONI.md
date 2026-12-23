@@ -46,3 +46,24 @@ Non dedurre ulteriori relazioni o sentimenti oltre ai fatti confermati in 04_NPG
 
 - **10:07–10:11.** Sara «Buona Vigilia! 😊». Nicolò «hey buona vigilia! allora come va oggi?». Lei risponde «Bene dai 😂 stiamo facendo le prove per vedere se domani ci stiamo tutti a tavola» e «A quanto pare sono ancora abbastanza giovane per stare al tavolo dei bambini 🙃 Tu come stai?».
 - **11:08–11:10.** Nicolò «tutto bene...un piccolo incidente con le scale...ma dovresti vedere come sono messe loro eh....». Sara scherza sulle scale, chiede di una possibile frattura e della sera prima, propone una chiamata. Lui «certo...dammi cinque minuti e ti chiamo». Lei «Va beneee 😊». Telefonata effettuata.
+
+## Sessione 5 in corso · 24 dicembre 2026, 11:30–13:02
+
+### Scambi e limiti delle conoscenze
+
+- **Martina.** Abbraccio e consegna del Samsung senza SIM con caricatore. Saluti e auguri di Sara riferiti, Martina chiede di ricambiarli. Apprende che la mano va meglio e che Nicolò ha raccontato la caduta dalle scale. Confida di aver parlato anche di lui ai propri genitori. Il disappunto di Nicolò e il rimprovero di Martina sono reali. Lei aveva promesso discrezione con i Ferri, senza impegnarsi a tacere con la propria famiglia. Alle 12:19 tramite Alessia conferma che i suoi non chiameranno. Non ha parlato con Giorgio dell'incidente.
+- **Chiarimento.** Su Instagram Martina dice che le è dispiaciuto separarsi così e suggerisce di parlare prima con Giorgio. Nicolò vuole aspettare, le dice che era scocciato ma che capisce la sua scelta e non ha vissuto lo scambio come un litigio. Lei riferisce che si stava preoccupando. Tornano a collaborare. Nicolò descrive la sala, le luci e il cilindro, ipotizza laboratorio e origine del bagliore. Martina aveva visto la luce, non l'interno del cilindro. Nessuna confidenza sul filamento o sull'altro paziente.
+- **Alessia.** Ringrazia per il prestito alla sorella. Chiede il permesso prima di comunicare il recapito del ragazzo ai carabinieri, sapendo della situazione coi Ferri. Consenso esplicito alle 12:55 circa. Propone il passaggio per il pomeriggio e Nicolò accetta. La battuta di Martina ad Alessia è «Digli che stavolta guidi tu, così magari torna a casa tutto intero!». Nessuna nuova promessa di pagamento.
+- **Sara.** Invia la foto promessa del buono per San Siro. Due figure rossonere, una con la maglia 22 di Kaká. Non va allo stadio col padre da quando aveva tredici anni. Nicolò la prende in giro sul disegno e le dice che suo padre è fortunato. Lei scherza e lo ringrazia. Alle 12:56 circa lui scrive «cosa mangi di buono?». Nessuna rivelazione su Segrate. Domenica confermata.
+- **Famiglia Ferri.** Giorgio assiste con Nicolò allo spettacolo di strada e riceve il video parziale. A pranzo Nicolò comunica ai genitori che uscirà con Alessia e Martina. Non ha comunicato la destinazione né dato una nuova scusa. Non dedurre che conoscano Segrate o la richiesta dei carabinieri.
+
+### Valutazione del Master al pranzo
+
+| Persona verso Nicolò | Fiducia | Affetto | Rispetto |
+|---|---|---|---|
+| Martina | La collaborazione e il chiarimento confermano la confidenza preesistente. Divergenza sulla discrezione in famiglia. | Legame saldo anche durante il disappunto. | Ha difeso la propria scelta e ha ricevuto comprensione. Nessuna svalutazione duratura. |
+| Alessia | Resta disponibile a coordinarsi con lui. | Gratitudine concreta per il prestito, nessun salto di intimità. | Recapito chiesto con riguardo. La questione della Fiat resta aperta. |
+| Sara | Continua a condividere ricordi familiari. | Calore e interesse già presenti. | Nessun cambiamento rilevante. |
+| Giorgio e madre | Nessuna scoperta della menzogna. | Premura e familiarità confermate. | Nessuna variazione accertata. |
+
+Nessuna variazione significativa e percepibile in questo tratto che richieda una notifica. Distinguere emozioni momentanee ed evoluzione del legame. Le emozioni di Nicolò sono soltanto quelle esplicitate dal giocatore.

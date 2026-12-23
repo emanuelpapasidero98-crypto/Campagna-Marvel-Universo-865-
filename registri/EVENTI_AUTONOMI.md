@@ -123,3 +123,12 @@ Mariani comunica a Nicolò solo l'esistenza di un caso simile fra i soccorritori
 ### Fine Sessione 4 · 24 dicembre 2026, ore 11:30 circa
 
 Ultimo controllo alla stessa ora, senza ulteriori azioni. E-025 attende una valutazione. S-01 attiva, S-02 e S-03 preparate. E-021 pubblico solo per quanto comunicato in E-022. E-024 non ancora pubblico. Nessuna conferma sulla disponibilità attuale di Martina o sull'esito delle ricerche del telefono. Consultare [archivio](../06_ARCHIVIO_MASTER.md) e [otto tiri già risolti](TIRI.md).
+
+## Sessione 5 · 24 dicembre, fino al pranzo
+
+- **Arco delle origini, E-026.** Alle 11:43 Ventresca inizia a verificare la copertura della custodia in sede. Alle 12:26 manda a Rizzi una bozza subordinata alla verifica dei costi. Propone di coprire la custodia fino al 6 gennaio in cambio di una finestra di trattativa esclusiva per il subentro. Nessuna firma, accesso o trasferimento. La direzione deve valutare. Nessuna informazione per Nicolò o collegamento a Segrate.
+- **Segrate, E-027.** Prima dell'ultima posizione delle 11:06, un addetto alla raccolta in superficie ha consegnato il cellulare al presidio logistico arretrato. Proprietaria non ancora identificata, integrità del filmato ignota. Alle 11:37 S05-F01. Non assumere la ricezione del messaggio di modalità smarrito. Nicolò ha localizzazione approssimativa e conferma della funzione del presidio, non del ritrovamento.
+- **E-028.** Alle 11:57 la seconda persona raggiunge la superficie con assistenza lungo il percorso aperto. Altri tre da localizzare. Notizia pubblica alle 12:17. Nessuna identificazione pubblica del gruppo stabilita.
+- **S-01.** Alle 12:12 Adele e la vicina scrivono a Santi per chiarire il calendario. In attesa. S-02 e S-03 restano separate.
+- **Famiglie.** Verso mezzogiorno Martina chiede discrezione ai propri genitori. Alle 12:19 rassicura Nicolò. Le sorelle verificano le possibilità di recupero. Martina non riceve risposta al telefono del negozio, scrive su Facebook. Alle 12:53 Alessia è stata richiamata per la Fiat e contatta Nicolò. Consenso ottenuto per comunicare il recapito. Non assumere che Nicolò sia già stato chiamato.
+- **Al pranzo.** L'uscita delle 15:30 è concordata, nessun viaggio iniziato. Per i messaggi e la distinzione tra quanto sanno le due famiglie vedi RELAZIONI.md.

@@ -30,3 +30,13 @@ Prove ordinarie dei soccorritori, lanciate separatamente con due estrazioni casu
 ### Chiusura · 11:30
 
 Otto prove fuori scena già registrate. Due successi pieni (F01, F08), quattro parziali (F04–F07), due fallimenti (F02, F03). Nessuna prova del protagonista o in presenza da risolvere, nessun rilancio. Le versioni date ai familiari non hanno comportato un tiro né stabilito che il racconto sia incontestabile. HP di Nicolò invariati a 15/20 rispetto all'apertura.
+
+## Sessione 5 in corso · 24 dicembre 2026
+
+| ID | Ora e contesto | Dado 1 | Dado 2 | Mod. | Totale | Esito ed effetto |
+|---|---|---:|---:|---:|---:|---|
+| S05-I01 | 11:32–11:51, tragitto da casa Ferri a casa di Martina, traffico ordinario | 3 | 1 | 0 | 4 | Fascia 1–6, nessun incontro. |
+| S05-F01 | 11:37, riservato. Martina tenta di localizzare il telefono dal computer con Alessia. Integrità e segnale incerti. | 4 | 4 | 0 | 8 | Parziale. Posizione delle 11:06 con raggio di circa 300 m, poi offline. Nessuna prova sulla registrazione. |
+| S05-I02 | Dalle 11:56, rientro attraverso il viale del mercatino, traffico ordinario | 5 | 4 | 0 | 9 | Fascia 9–10, occasione facoltativa al semaforo. Interazione con l'artista e la balena luminosa alle 12:04–12:05. |
+
+Nessuna prova personale di Nicolò fino al pranzo. Nessun tiro sociale per il normale scambio di confidenze o per la comunicazione dell'uscita.

@@ -123,3 +123,8 @@ Il farmacista, sulla sessantina, capelli bianchi e occhiali, ha visto il foglio 
 | Giorgio, papà | `#795548` | `#684A3D` |
 | Farmacista | `#456B84` | `#365A70` |
 | Mamma | `#A15046` | `#874239` |
+| Alessia | `#79B5AA` | `#A1CEC4` |
+
+## Sessione 5 in corso
+
+Martina usa Instagram via Wi-Fi sul Samsung di Nicolò. Alessia usa il proprio numero su WhatsApp e per le chiamate. Per il chiarimento, il passaggio e la diversa conoscenza dei genitori delle due famiglie consultare [relazioni](registri/RELAZIONI.md). In dialoghi a tre distinguere chi parla al telefono e chi si rivolge alla persona nella stanza.
