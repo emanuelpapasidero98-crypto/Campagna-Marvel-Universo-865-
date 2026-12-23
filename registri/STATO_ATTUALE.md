@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 5 in corso
 
-**Giovedì 24 dicembre 2026, ore 16:35 circa · Segrate, Area 04, via del Consorzio.**
+**Giovedì 24 dicembre 2026, ore 17:12 circa · Milano, in Golf con le sorelle.**
 
 ## Punto di gioco
 
-Terminato il colloquio, Nicolò è sulla panchina con Martina. Alessia si era allontanata per le bevande. Dopo il ritorno di Alessia, Martina ha chiesto un momento di riservatezza. Domanda aperta su quanto Nicolò abbia raccontato in ospedale. Ha rinnovato l'offerta per la Fiat in caso di problemi con l'assicurazione. Nessuna cifra o ripartizione concordata. Martina ha inviato il filmato danneggiato come documento WhatsApp, ancora da scaricare. Il video di Pioltello rimane da guardare. Alessia ha confermato alle 14:36 di aver dato il numero ai carabinieri. Vedi cronologia per Elettroforniture Colombo. Le informazioni date ai suoi e a Sara riguardano il telefono smarrito. Ignorano la destinazione.
+Di ritorno da Segrate con Alessia alla guida. Prima dell'ultimo tratto Alessia chiede se lasciare Nicolò dai genitori o al monolocale. Risposta da giocare. Ha rinnovato l'offerta per la Fiat in caso di problemi con l'assicurazione. Nessuna cifra o ripartizione concordata. Martina ha inviato il filmato danneggiato come documento WhatsApp, ancora da scaricare. Il video di Pioltello rimane da guardare. Alessia ha confermato alle 14:36 di aver dato il numero ai carabinieri. Vedi cronologia per Elettroforniture Colombo. Le informazioni date ai suoi e a Sara riguardano il telefono smarrito. Ignorano la destinazione.
 
 ## Nicolò · 15/20 HP
 
@@ -28,7 +28,7 @@ Terminato il colloquio, Nicolò è sulla panchina con Martina. Alessia si era al
 
 ## Impegni
 
-- **Oggi.** Al presidio con le sorelle, viaggio in Golf con Alessia alla guida. Rientro previsto entro le 20. Recuperati il cellulare e la borsa di Martina. Giorgio conta di prendere la nonna alle 17. Cena in quattro. La nonna dormirà nella vecchia camera di Nicolò. Alla proposta della madre di restare sul divano lui ha risposto «va bene va bene». Il piano precedente era rientrare al monolocale. Nessun pernottamento già avvenuto.
+- **Oggi.** In Golf verso casa con Alessia alla guida. Rientro previsto entro le 20. Recuperati il cellulare e la borsa di Martina. Giorgio aveva previsto di prendere la nonna alle 17, nessun aggiornamento dato a Nicolò. Cena in quattro. La nonna dormirà nella vecchia camera di Nicolò. Alla proposta della madre di restare sul divano lui ha risposto «va bene va bene». Il piano precedente era rientrare al monolocale. Nessun pernottamento già avvenuto.
 - **Martina.** Telefono acceso con batteria esterna. Borsa recuperata da Alessia e riposta nella Golf, contenuto da verificare. Trasporto della Fiat 500 in officina previsto, preventivo non prima del 28 dicembre. SIM ancora da trasferire nel Samsung a casa.
 - **25–27 dicembre.** Pranzi dai genitori. Il 25 in sei, con nonna, zia Roberta e zio Paolo. Due pigiamoni scelti per i genitori.
 - **Domenica 27.** Sentirsi in mattinata. Prenotazione per due a nome di Sara alle 20:30, Alzaia Naviglio Grande. Se la spalla limita l'uscita, alternativa concordata delle pizze al monolocale. Nessuna disdetta. Chi paga resta aperto.

@@ -80,3 +80,5 @@ Giorgio osserva che aveva capito che il telefono fosse rotto. Nicolò ha detto a
 ### Confidenza sulla panchina · 16:35 circa
 
 Martina sa da Nicolò che lui pensa di essere stato sfiorato o toccato da un raggio e che il guanto sfilato si è accartocciato a contatto con la luce. È la prima volta che ne parla apertamente con lei. Non le ha specificato il ferro, il trascinamento o l'ordine esatto dei sintomi. Martina cerca di tutelare la riservatezza e chiede che cosa ne sapessero in ospedale. Non conosce l'altro caso. Alessia era fuori portata della conversazione. Il coinvolgimento di Martina riflette il legame già stabilito. Nessuna variazione automatica.
+
+- **Martina, 16:35–16:40.** Nicolò rassicura Martina e le chiarisce di non aver raccontato ai medici che la luce lo avesse toccato. Ciò non nega l'accenno al raggio a Mariani. Martina osserva la mano offerta, nota miglioramento di temperatura e segni e si tranquillizza in parte. Riprendono a scherzare sulla vecchia storia di Mattia. Nessuna rivelazione ad Alessia o variazione significativa.
