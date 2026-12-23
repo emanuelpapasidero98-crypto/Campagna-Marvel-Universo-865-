@@ -128,3 +128,6 @@ Il farmacista, sulla sessantina, capelli bianchi e occhiali, ha visto il foglio 
 ## Sessione 5 in corso
 
 Martina usa Instagram via Wi-Fi sul Samsung di Nicolò. Alessia usa il proprio numero su WhatsApp e per le chiamate. Per il chiarimento, il passaggio e la diversa conoscenza dei genitori delle due famiglie consultare [relazioni](registri/RELAZIONI.md). In dialoghi a tre distinguere chi parla al telefono e chi si rivolge alla persona nella stanza.
+
+- **Appuntato scelto Davide Moretti** (nome `#91A7C0`, battuta `#B0C1D5`). Sulla trentina, capelli rasati ai lati, occhiaie marcate. Conduce il colloquio nell'ufficio mobile, dà del lei e distingue impressioni e identificazioni. Non è il maresciallo della sera prima.
+- **Sergio.** Militare più anziano con occhiali, cognome e grado non stabiliti. Si occupa delle comunicazioni radio nell'ufficio mobile.

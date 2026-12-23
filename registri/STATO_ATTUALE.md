@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 5 in corso
 
-**Giovedì 24 dicembre 2026, ore 16:10 circa · Segrate, Area 04, via del Consorzio.**
+**Giovedì 24 dicembre 2026, ore 16:16 circa · Segrate, Area 04, via del Consorzio.**
 
 ## Punto di gioco
 
-Le sorelle e Nicolò sono al presidio. Un telefono compatibile è stato trovato al banco, da verificare. Un carabiniere ha chiesto se Nicolò era il passeggero della Fiat e se può dedicargli qualche minuto. Nessuna risposta presunta. Il video di Pioltello rimane da guardare. Alessia ha confermato alle 14:36 di aver dato il numero ai carabinieri. Vedi cronologia per Elettroforniture Colombo. Le informazioni date ai suoi e a Sara riguardano il telefono smarrito. Ignorano la destinazione.
+Le sorelle e Nicolò sono al presidio. Un telefono compatibile è stato trovato al banco, da verificare. Nicolò ha accettato il colloquio ed è nell'ufficio mobile con Moretti e Sergio. Vedi cronologia per la deposizione. S05-P01 risolta con 8, nessun rilancio. Moretti chiede di eventuali voci dal sottosuolo oltre a Rinaldi. Risposta da giocare. Il video di Pioltello rimane da guardare. Alessia ha confermato alle 14:36 di aver dato il numero ai carabinieri. Vedi cronologia per Elettroforniture Colombo. Le informazioni date ai suoi e a Sara riguardano il telefono smarrito. Ignorano la destinazione.
 
 ## Nicolò · 15/20 HP
 
