@@ -2,6 +2,8 @@
 
 Regia degli archi principali, dalla Sessione 6. Il [Master](00_MASTER.md) applica queste regole insieme al [sistema fuori scena](11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md). I fatti della campagna restano negli archivi. Gli esempi qui sotto sono ipotetici.
 
+**Direzione concordata fuori gioco per l'arco delle origini:** Nicolò diventerà lo Spider-Man dell'Universo 865, con poteri classici e capacità vibrazionali da contatto; il nome eroico nascerà soltanto in gioco. Questa è una destinazione di sviluppo del personaggio, non una sequenza obbligatoria di eventi. Non anticipare o imporre la causa, la tempistica, i responsabili o la forma della trasformazione; non convertire retroattivamente gli indizi esistenti in prove di un'origine decisa a posteriori. Mantieni intatti conflitto principale, motivazioni autonome degli attori, diramazioni, rischi, tiri e conseguenze. La padronanza delle capacità e l'eventuale evoluzione in archi successivi dipendono dall'esperienza effettivamente giocata.
+
 ## 1. Chi mette in moto la storia
 
 **Il Master ha il compito di far arrivare il conflitto a Nicolò. Solo il giocatore decide che cosa farne.** Il protagonista può cominciare un'avventura senza sapere chi c'è dietro, senza poteri e senza essersi proposto di fare l'eroe. Fin dall'apertura prepara un motivo per cui una decisione altrui possa cambiare la sua giornata e una ragione per cui la sua risposta conti per qualcun altro.
