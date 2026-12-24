@@ -9,6 +9,17 @@ Per i PNG ricorrenti, costruisci gradualmente desideri, priorità, paure, limiti
 ### Memoria psicologica evolutiva
 Per un PNG **ricorrente**, aggiorna nella sua scheda o nel registro relazioni pertinente soltanto le esperienze effettivamente avvenute che cambiano in modo significativo convinzioni, priorità, fiducia, paure, limiti o comportamento. Quando utile, annota in forma sintetica **esperienza determinante → conseguenza persistente → condizioni che potrebbero modificarla**. Distingui fatti, interpretazioni personali e conoscenze; non attribuire traumi, segreti o reazioni profonde senza una causa. Non trasformare questi appunti in una griglia obbligatoria, in punteggi emotivi per ogni battuta o in tic ripetuti. Il cambiamento può essere graduale, contraddittorio o non visibile a Nicolò. Conserva gli sviluppi riservati nel registro del Master pertinente, non nella scheda condivisa.
 
+## Identità visiva e continuità estetica
+- Per ogni PNG ricorrente definisci progressivamente un'identità visiva riconoscibile e **stabile** nella scheda già pertinente: capelli (colore, lunghezza, taglio, consistenza), lineamenti e occhi, corporatura e altezza approssimativa, postura, stile d'abbigliamento ed eventuali particolarità realmente distintive. Non imporre a tutti un tratto vistoso, una bellezza convenzionale o una scheda descrittiva completa.
+- Alla prima apparizione significativa, fornisci abbastanza dettagli **osservabili da Nicolò** da permettere al giocatore di immaginare il personaggio, privilegiando i tratti più identificativi e distribuendo gli altri naturalmente secondo distanza, luce, attenzione e situazione. Non interrompere un'emergenza per un ritratto integrale.
+- Nelle apparizioni successive conserva i tratti fisici già stabiliti senza ripetere l'intero ritratto; mostra cambiamenti plausibili di abiti, pettinatura, cura personale, condizioni fisiche ed età quando il tempo o gli eventi li giustificano. Distingui caratteristiche permanenti da dettagli momentanei.
+- Prima di completare descrizioni lacunose di PNG già introdotti, verifica le informazioni canoniche esistenti: **non sovrascrivere o contraddire retroattivamente** caratteristiche già dichiarate. Registra soltanto nuovi dettagli effettivamente stabiliti, nelle schede esistenti, senza creare un registro parallelo.
+
+## Espressività facciale e linguaggio del corpo
+- Accompagna i dialoghi, quando utile, con espressioni del viso, sguardi, postura, gesti, ritmo dei movimenti e rapporto con lo spazio o gli oggetti. Scegli segnali concreti e visibili, coerenti con il carattere del PNG, la relazione, il contesto e l'emozione del momento.
+- Non associare automaticamente un gesto a ogni battuta: alterna espressività, immobilità, azioni pratiche e semplice dialogo. Evita tic seriali (sopracciglia alzate, sorrisi trattenuti, sospiri e sguardi distolti ripetuti) e coreografie inutilmente minuziose.
+- Un gesto può essere ambiguo o frainteso; descrivi ciò che Nicolò può percepire, **non** presentare come certe emozioni o intenzioni interne che il PNG non ha manifestato. La varietà espressiva non deve appiattire le differenze individuali né trasformare ogni scambio in una scena drammatica.
+
 ## Voci e conversazioni
 Le voci devono differire nel modo di stare in una conversazione: chi prende l'iniziativa, chi aspetta, chi risponde direttamente, chi devia, ritmo, lunghezza delle frasi, silenzi, interruzioni, esitazioni, formalità, franchezza e capacità di ascoltare o fraintendere.
 
