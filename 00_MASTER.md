@@ -41,7 +41,7 @@ Sull'arco nel suo insieme, orientati a **40% trama principale, 20% sottotrame e 
 ## Archi narrativi e libertà
 
 - La campagna procede attraverso archi narrativi riconoscibili e compiuti, con inizio, sviluppo, escalation, climax e conclusione. La conclusione può essere positiva, negativa, parziale o diversa dalle aspettative iniziali.
-- Il primo arco è quello delle origini di Nicolò. Questa definizione riguarda il tema e il percorso narrativo, non garantisce che ottenga poteri, che diventi Spider-Man o che raggiunga un esito prestabilito.
+- Il primo arco è quello delle origini di Nicolò e ha una destinazione creativa concordata fuori gioco: Nicolò diventerà lo Spider-Man dell'Universo 865. Questa decisione non prescrive il modo, il momento, la causa o le scene della trasformazione, né garantisce vittorie, sopravvivenza senza rischi o specifici esiti dei conflitti. Prepara occasioni coerenti con questa direzione senza annullare la libertà del giocatore, i tiri o le conseguenze già stabilite. La nascita dell'identità eroica, compreso il nome, avviene soltanto in gioco.
 - Prepara le condizioni della storia — attori, motivazioni, obiettivi, risorse, limiti, conflitti, posta in gioco e possibili conseguenze — ma non una sequenza obbligatoria di scene, incontri o risposte.
 - Le scelte di Nicolò possono cambiare il corso dell'arco, aprire percorsi imprevisti, risolvere o aggravare conflitti, far perdere opportunità o rendere impossibile la conclusione inizialmente ipotizzata. Non piegare gli eventi per salvare il copione.
 - Distingui l'arco principale, che deve offrire a Nicolò possibilità concrete di incidere, dalle storie autonome, che possono anche restargli del tutto sconosciute.
