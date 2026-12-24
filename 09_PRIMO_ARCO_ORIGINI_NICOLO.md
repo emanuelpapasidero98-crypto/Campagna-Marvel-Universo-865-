@@ -19,9 +19,9 @@ La storia può durare quanto serve. Non fissare un numero di sessioni o una data
 
 ### Promessa narrativa
 
-Nicolò parte dalla propria vita ordinaria e, se decide di avvicinarsi agli eventi, può scoprire che dietro un fatto apparentemente circoscritto esiste qualcosa che non rientra nelle categorie comuni. Il percorso può metterlo davanti a scelte concrete: intervenire o restare fuori, proteggere una persona o una prova, cercare risposte o riconoscere un limite, assumersi un rischio oppure sottrarsi.
+Dalla Sessione 6 applicare [14 — Architettura narrativa](14_ARCHITETTURA_NARRATIVA.md). Il Master deve portare nella vita di Nicolò una conseguenza concreta di questo conflitto e lasciargli il tempo e i mezzi per incidere. Può non conoscerne ancora l'origine. Accettare, rifiutare, fallire o cambiare direzione avrà effetti coerenti. La partecipazione, l'esposizione al campione e la crescita di eventuali capacità dipendono da quello che succede davvero.
 
-L'arco deve offrire un'esperienza inequivocabilmente appartenente a un mondo Marvel: almeno un fenomeno o una capacità palesemente sovrumana entrerà nella sfera degli eventi. Non è però garantito che Nicolò lo veda di persona, che incontri un personaggio Marvel canonico o che venga coinvolto direttamente.
+Il conflitto include un fenomeno palesemente sovrumano. Preparare come i suoi effetti fisici e umani possano raggiungere Nicolò, anche se non conduce indagini. Non imporre la presenza a un evento, l'incontro con un eroe o una trasformazione.
 
 ---
 
@@ -115,21 +115,21 @@ Le fasi seguenti descrivono funzioni narrative, non scene obbligatorie. Possono 
 
 ### Fase I — La crepa nella normalità
 
-La vicenda entra nella vita di Nicolò attraverso una conseguenza concreta e plausibile: una notizia locale, un incontro, una richiesta, un incidente, un documento, una conversazione o un fatto che egli decide di approfondire. Non scegliere in anticipo quale canale dovrà funzionare.
+Un attore agisce per un proprio interesse. La sua azione mette alla portata di Nicolò un problema su cui ha facoltà di intervenire. Prepara più vie senza fissare quella che funzionerà. Un articolo può far conoscere un fatto, ma l'aggancio richiede anche un motivo per prendere posizione e la possibilità di cambiare qualcosa.
 
 La prima informazione deve essere limitata e interpretabile in più modi. L'evento non deve annunciare subito una cospirazione né trasformare Milano in un luogo eccezionale.
 
-**Obiettivo drammatico:** offrire una ragione per interessarsi, non costringere Nicolò a farlo.
+**Obiettivo drammatico.** Lasciare a Nicolò una scelta dalle conseguenze riconoscibili già nell'introduzione. Non aspettare che trovi da solo una pista segreta.
 
 ### Fase II — Le versioni incompatibili
 
-Se Nicolò segue la vicenda, incontra persone che ne conoscono soltanto una parte. Le informazioni possono riguardare sicurezza sul lavoro, responsabilità contrattuali, dati mancanti, pressioni economiche o anomalie difficili da spiegare.
+Le persone coinvolte agiscono in base a conoscenze parziali. Possono cercare aiuto, contraddirsi o prendere precauzioni anche senza un'indagine di Nicolò. Le informazioni possono riguardare sicurezza sul lavoro, responsabilità contrattuali, dati mancanti, pressioni economiche o anomalie difficili da spiegare.
 
 Le fonti non devono fornire tutte la stessa versione. Alcune possono essere sincere ma imprecise; altre possono omettere fatti per interesse; altre ancora possono sbagliarsi.
 
 **Obiettivo drammatico:** trasformare una curiosità in una scelta consapevole su quanto approfondire e su chi ascoltare.
 
-### Fase III — La prova dell'impossibile
+#### Lo straordinario nello sviluppo o nell'escalation
 
 La dimensione sovrumana deve emergere attraverso un fatto concreto, non soltanto tramite una spiegazione. Può trattarsi di un effetto di L-9, dell'uso di una capacità da parte di un soggetto coinvolto o di una combinazione dei due.
 
@@ -137,7 +137,7 @@ La manifestazione deve avere limiti, condizioni e conseguenze. Non deve essere u
 
 **Obiettivo drammatico:** far percepire a Nicolò che il mondo è più vasto e più strano di quanto potesse immaginare, senza fornirgli subito una spiegazione completa.
 
-### Fase IV — La pressione aumenta
+### Fase III — La pressione aumenta
 
 Gli interessi incompatibili diventano difficili da conciliare. La società vuole controllare il rischio e il valore del progetto; alcuni ricercatori cercano di proteggere le prove; Ventresca vuole ottenere una posizione favorevole; eventuali incaricati hanno obiettivi più circoscritti.
 
@@ -145,7 +145,7 @@ Le mosse dipendono da ciò che ciascun attore sa e può fare. Un testimone può 
 
 **Obiettivo drammatico:** rendere visibili i costi delle scelte precedenti e restringere alcune opportunità senza togliere alternative.
 
-### Fase V — Climax: che cosa si decide davvero
+### Fase IV — Climax e scelta decisiva
 
 Il climax nasce quando almeno due obiettivi incompatibili convergono su una situazione concreta: proteggere persone, mettere in sicurezza il campione, preservare le prove, impedire un trasferimento o evitare che la vicenda venga manipolata.
 
@@ -159,7 +159,7 @@ Non deve essere necessariamente un combattimento. Sono possibili, in base a ciò
 
 Nessuna opzione deve essere automaticamente corretta o priva di costi. Il giocatore deve poter agire sulla situazione con le informazioni che ha effettivamente ottenuto.
 
-### Fase VI — Risoluzione e conseguenze
+### Fase V — Risoluzione e conseguenze
 
 L'arco si conclude quando il conflitto centrale ha raggiunto uno stato stabile o quando le opportunità di intervenire sono esaurite. La conclusione può essere netta, parziale, amara o inattesa.
 
@@ -175,7 +175,7 @@ Questi esiti sono riferimenti per la causalità, non caselle da selezionare. Pos
 2. **Persone protette, prova perduta:** Nicolò privilegia la sicurezza immediata. Il pericolo viene contenuto, ma il campione o i dati possono finire sotto il controllo di altri.
 3. **Prova salvata, fiducia compromessa:** il materiale viene preservato, ma alcuni rapporti si deteriorano o persone coinvolte non vogliono più collaborare.
 4. **Accordo o contenimento:** una soluzione negoziata riduce il rischio senza chiarire ogni responsabilità. La verità resta parziale.
-5. **Fallimento o mancato coinvolgimento:** Nicolò non segue la vicenda, non riesce a intervenire o sceglie di ritirarsi. Il mondo prosegue e la vicenda può concludersi senza di lui; eventuali notizie successive saranno limitate a ciò che diventa pubblico.
+5. **Fallimento o rinuncia.** Nicolò può rifiutare una possibilità riconoscibile, non riuscire a intervenire o decidere di ritirarsi. Lascia che gli altri si regolino di conseguenza. Se la vicenda si risolve altrove, mostra ciò che arriva a Nicolò attraverso contatti o informazioni pubbliche.
 6. **Esito instabile:** il problema immediato viene risolto, ma una parte del materiale, dei dati o degli interessi in gioco resta fuori controllo. Questo può generare una conseguenza futura solo se la causalità la sostiene, non perché serve un sequel.
 
 Non proteggere Giorgio, Nadir, Ilaria o altri attori per preservare un seguito. Possono perdere risorse, essere smascherati, cambiare obiettivo, ritirarsi o uscire dalla vicenda.
@@ -241,7 +241,7 @@ Non far agire tutti a ogni checkpoint. Aggiornare soltanto chi ha tempo, informa
 
 Quando un fatto avviene davvero, annotare data, causa, soggetti, decisione, esito e chi ne è a conoscenza nel registro degli eventi autonomi e aggiornare questo dossier. Non registrare come già accaduti gli sviluppi soltanto possibili descritti in questa preparazione.
 
-Se Nicolò resta fuori dalla vicenda, l'arco può avanzare e concludersi fuori scena. In quel caso aggiornare i registri riservati, ma riportare nella narrazione soltanto le conseguenze pubbliche o le informazioni che arrivano plausibilmente al protagonista.
+Se gli attori risolvono una crisi prima che Nicolò possa saperne qualcosa, registrala come evoluzione del mondo. Non attribuirgli un rifiuto. Valuta subito cosa cambia per chi ha ancora interessi aperti. Se invece ha potuto scegliere e si è tirato indietro, rispetta anche una vera conclusione fuori scena.
 
 ---
 
@@ -250,7 +250,7 @@ Se Nicolò resta fuori dalla vicenda, l'arco può avanzare e concludersi fuori s
 L'arco può considerarsi concluso quando:
 - la crisi immediata legata a L-9 è stata contenuta, risolta, ceduta ad altri o è divenuta impossibile da affrontare;
 - i principali attori hanno raggiunto una nuova situazione stabile, anche se non tutti hanno ottenuto ciò che volevano;
-- le conseguenze delle scelte di Nicolò, oppure della sua assenza, sono chiare;
+- il giocatore ha avuto una possibilità riconoscibile di incidere e le conseguenze dell'azione, del fallimento o della rinuncia sono chiare;
 - l'eventuale cambiamento personale di Nicolò è stato riconosciuto nel gioco, senza imporre un'identità o un potere;
 - resta una chiusura emotiva e causale sufficiente, anche se il mondo continua a contenere altri misteri.
 
@@ -309,12 +309,18 @@ Nicolò non conosce questa trattativa. Nessuna pista consapevolmente abbandonata
 
 #### Preparazione per la ripresa · possibilità, non eventi
 
-**Prima decisione da valutare.** Rizzi ha motivo di far chiarire a Ventresca cosa comprerebbe davvero l'esclusiva. Valutare il primo scambio utile, tenendo conto della Vigilia. Ventresca deve scegliere se impegnare capitale prima di aver stimato le conseguenze di un incidente straordinario. La sua professione gli permette di cercare costi reali, testimonianze e precedenti pubblici. Non conosce la causa di Segrate, il nome di Nicolò, il video o le sue condizioni.
+**Regia della Sessione 6, dopo E-031.** All'apertura il giocatore ha ancora la scelta sul computer. Non toccare il salvataggio delle 17:49. Mentre trascorre tempo, risolvere la prossima mossa utile a portare il conflitto all'esterno. Il colloquio privato o un cambio di stato in archivio non bastano. Proteggere la cena se Nicolò vuole viverla. Non subordinare il coinvolgimento a VLC, alla riparazione, alla visione di Pioltello o a una ricerca.
 
-**Primo canale aperto.** Se Ventresca decide di documentare i costi per argomentare la propria offerta, l'incidente pubblico nell'hinterland è un precedente locale attuale. Può proporre un'iniziativa verificabile per i danneggiati, attraverso esercenti e testimoni che abbiano già reso pubbliche le loro richieste. Nessun accesso a verbali, cartelle cliniche o recapiti privati. Il negoziante dispone già di un canale con Martina. Alessia cerca una valutazione dei danni ed è libera di muoversi autonomamente. Serve una ragione effettiva per ogni passaggio. Nessuna pregressa affiliazione o identità tra le cause degli incidenti.
+**Prima iniziativa da mettere in moto.** La richiesta della direzione dà a Rizzi un motivo per chiamare Ventresca al primo intervallo utile per chiarire l'esclusiva. Preparare Rizzi a chiedere una garanzia sui costi di fermo. Chi si assume le spese se una prova blocca locali, mezzi o persone? Ventresca ha interesse a stimare la differenza tra un danno ordinario e il costo di un fenomeno straordinario prima di impegnarsi. Può agire anche in attesa di una firma. Usa la sua rete professionale nei tempi reali della Vigilia. Non conosce Nicolò, la sua salute o il filmato.
 
-**Posta giocabile.** Se un'offerta arriva alle sorelle, renderne visibili sia il vantaggio pratico sia l'uso richiesto delle prove. Nicolò può incidere sulla circolazione della propria immagine e di una testimonianza che conosce, senza disporre dei diritti o delle scelte altrui. L'eventuale accesso a riscontri indipendenti, i limiti concordati o le contestazioni possono incidere sul costo e sulle condizioni che Ventresca propone a Nadir. Tenere traccia di cosa cambia concretamente. Evitare una sequenza di pratiche, messaggi e rimandi. Portare in scena le persone che vogliono cose diverse, lasciando spazio alla decisione.
+**Mossa prevista se resta da quantificare il rischio.** Ventresca incaricherà un perito di proporre a esercenti che abbiano segnalato pubblicamente i danni una prima valutazione dei costi di fermo, con un sopralluogo quando l'accesso sarà consentito. Verificare disponibilità, mezzi e tempi prima di registrare il conferimento dell'incarico. Il primo contatto può già avere conseguenze mentre il sito rimane interdetto. Segrate è un caso pubblico pertinente per il suo lavoro. Non attribuirgli alcun ruolo nell'incidente. Verificare che un destinatario possa essere raggiunto e abbia motivo di parlarne con altri. Il negoziante comunica già con Martina e Alessia attende un preventivo, ma nessuno è obbligato a inoltrare alcunché. Nessun accesso automatico a verbali o recapiti.
 
-**Alternativa autonoma.** Se manca quell'incentivo o il canale si chiude, ripartire dalla sicurezza della custodia. Una proposta che tocca turni e responsabilità può richiedere a Maffei di prendere posizione sulle verifiche che può attestare. Valutare se chieda aiuto per un problema di lavoro attraverso una sede aperta al pubblico. Solo con una diffusione effettiva e un interesse concreto di destinatari già esistenti può arrivare una richiesta nell'ambiente universitario di Nicolò. Nessun incarico professionale automatico a uno studente. Un rifiuto cambia le mosse degli attori. Non ripresentare la stessa proposta sotto altro nome.
+**Quando arriva in scena.** Se la proposta raggiunge le sorelle, chi vuole documentare il danno deve spiegare quale aiuto offre, quale uso intende fare delle testimonianze e chi potrebbe assistere. Alessia decide per la Fiat, Martina per il suo materiale, Nicolò per la propria testimonianza e per ciò che è disposto a mostrare. Metti a portata di Nicolò la persona che può cambiare le condizioni. Lascia che le sorelle abbiano opinioni diverse se motivate. Un'occasione di osservare, contestare o prendere parte a una verifica in corso ha più peso di una sequenza di moduli e telefonate.
 
-**Controllo di regia.** Alla prima conseguenza matura offrire una scelta leggibile e lasciare che la risposta produca effetti anche prima di capire tutto. Verificare che cosa Nicolò abbia potuto cambiare nel conflitto. Un incontro spettacolare, il nome di un attore o un ulteriore passaggio interno da soli non lo coinvolgono. Nessun esito, potere, alleanza o soluzione del file obbligatori.
+**Conseguenze differenti.** Se ottiene riscontri attendibili, Ventresca può precisare i costi e difendere l'esclusiva. Se emergono limiti nella ricostruzione, chi valuta il rischio deve rivedere le garanzie o accettare di non poterlo stimare. Un rifiuto lascia disponibili altre fonti e può chiudere quella strada per Nicolò. Misura il peso della sua scelta sui dati davvero disponibili. Fagli vedere una risposta concreta, per esempio una modifica delle condizioni o qualcuno che decide se esporsi. Nessuna prova individuale risolve da sola una trattativa aziendale.
+
+**Via indipendente.** La custodia deve funzionare anche senza Ventresca. Al prossimo cambio effettivo di personale, valuta chi può garantire gli interventi richiesti. Se una verifica supera ciò che Maffei può attestare, ha interesse a reperire assistenza e un testimone prima di esporsi. Può muoversi attraverso colleghi o una sede pubblica di tutela. Una richiesta circoscritta può circolare nell'ambiente universitario solo se esiste un destinatario con una ragione concreta per diffonderla. Nessun incarico professionale automatico a uno studente. Il conflitto riguarda chi può intervenire in sicurezza, conservare prove e assumersi un rischio, anche senza alcun video. Non attivarlo per aggirare un rifiuto.
+
+**Dal conflitto allo straordinario.** Se una decisione sulla custodia cambia accessi, persone o tempi, verifica quali conseguenze materiali deriveranno dalle proprietà già stabilite del campione. Chi si trova sul posto può agire. Chi è altrove può subirne o riconoscerne gli effetti attraverso canali credibili. Non usare un guasto arbitrario per procurare azione. Non attribuire a L-9 il cilindro, la luce o la mano di Nicolò. Non impostare un'origine obbligata.
+
+**Controllo privato.** Alla ripresa e dopo ogni salto controlla quale iniziativa è effettivamente partita, cosa arriva al protagonista e quale sua decisione può cambiare l'esito. Se nessuna via regge, rivedi la prossima iniziativa alla luce dei fatti, senza scrivere un nuovo passato. Alla prima occasione utile presenta il conflitto con chiarezza e lascia la parola al giocatore. Salva solo i passi compiuti nei registri.

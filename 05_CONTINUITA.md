@@ -12,7 +12,7 @@ Non interrompere il gioco per compilare registri. La priorità durante la scena 
 
 Accorpa le annotazioni di lavoro fra una scena e l'altra. Mantieni il controllo ogni due interventi circa e salva subito gli esiti irripetibili e i cambiamenti importanti. Una verifica senza mutamenti non richiede un nuovo salvataggio. Evita resoconti tecnici in partita, salvo richiesta del giocatore o problemi reali che incidano sulla continuità. Non rivelare in chat attività riservate attraverso avvisi o titoli.
 
-Prima di comprimere una sequenza individua il prossimo punto in cui il giocatore potrebbe voler intervenire. Durante il salto fai avanzare le linee pertinenti in ordine temporale e interrompi il salto al primo sviluppo giocabile. Applica [dossier 11, §§ 3.4, 5.4 e 7.4](11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md). Alla chiusura distingui i progressi fuori scena dalle scelte che il giocatore ha realmente potuto cogliere. Se l'arco è rimasto invisibile, conserva nel dossier riservato il primo canale plausibile ancora aperto e le condizioni che lo renderebbero accessibile.
+Prima di comprimere una sequenza individua il prossimo punto in cui il giocatore potrebbe voler intervenire. Durante il salto fai avanzare le linee pertinenti in ordine temporale e interrompi il salto al primo sviluppo giocabile. Applica [dossier 11, §§ 3.4, 5.4 e 7.4](11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md). Alla chiusura distingui i progressi fuori scena dalle scelte che il giocatore ha realmente potuto cogliere. Se l'arco è rimasto invisibile, correggi la preparazione prima della ripresa secondo [14, §§ 2–3](14_ARCHITETTURA_NARRATIVA.md). Il silenzio della scena non vale come un rifiuto.
 
 ## Verifica periodica degli sviluppi fuori scena
 
@@ -49,6 +49,8 @@ Quando il giocatore dichiara conclusa la sessione, prepara un aggiornamento ordi
 5. misteri e indizi, separando fatti e ipotesi;
 6. eventi autonomi e organizzazioni, solo se cambiati;
 7. punti aperti per la sessione successiva.
+
+Nel dossier riservato dell'arco bastano poche righe aggiornate. Fissa cosa è cambiato per gli attori, quale possibilità concreta è arrivata a Nicolò e cosa ha modificato la sua risposta. Se la decisione è in sospeso, conservala. Se il conflitto non lo ha raggiunto, individua chi è in grado di prendere l'iniziativa, quando, per quale interesse e quale via indipendente rimane se la prima fallisce. Tieni i piani distinti dagli eventi. Conserva nel registro pertinente anche le conseguenze ambientali e sociali che cambiano la vita di un luogo. Non duplicare il resoconto e non registrare ogni dettaglio di colore.
 
 Aggiorna i file pertinenti senza duplicare l'intera storia in ogni documento. Se un fatto è incerto, registralo come incerto.
 

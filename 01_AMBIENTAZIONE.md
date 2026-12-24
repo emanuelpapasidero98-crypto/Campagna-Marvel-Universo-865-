@@ -1,6 +1,8 @@
 # 01 — Ambientazione: Universo Marvel 865
 
 ## Identità
+
+Per mettere in scena questi principi applica [13 — Atmosfera Marvel 865](13_ATMOSFERA_MARVEL_865.md). Per le conoscenze pubbliche e i loro limiti consulta [08, §§ 3–5](08_STORIA_E_CRONOLOGIA_UNIVERSO_865.md).
 L'Universo 865 è una continuity alternativa originale ispirata all'immaginario Marvel. Non è una trasposizione fedele dell'MCU né della continuity dei fumetti: può prendere spunto da entrambi, ma sviluppa una propria storia, causalità e identità.
 
 I personaggi originali dell'Universo 865 devono avere storie, motivazioni, personalità, relazioni e voci autonome: non sono copie, sostituti o semplici rielaborazioni di personaggi Marvel già esistenti. Anche i personaggi canonici, pur restando riconoscibili, possono sviluppare percorsi propri in questa continuity.

@@ -37,7 +37,7 @@ Deve essere monitorato a ogni risposta e ricontrollato per primo durante i check
 - prossime decisioni plausibili, senza trasformarle in tappe obbligatorie;
 - informazioni che Nicolò ha effettivamente ottenuto e relativo canale.
 
-Monitorare la trama non significa farla avanzare in ogni scena, ricordarla continuamente al giocatore o forzare Nicolò a occuparsene. Se il giocatore sceglie altro, rispettare quella direzione; gli attori dell'arco continuano ad agire soltanto quando il tempo, le informazioni e le risorse lo consentono.
+Applica [14 — Architettura narrativa](14_ARCHITETTURA_NARRATIVA.md). Fin dall'apertura deve esistere una ragione interna al conflitto perché le sue conseguenze raggiungano Nicolò e gli lascino modo di agire. Se sceglie altro, rispetta la sua scelta e risolvi quanto gli attori possono fare in base a tempi, risorse e informazioni.
 
 ### 2.2 Vicende attive
 
@@ -62,7 +62,7 @@ Le regole sintetiche sono già presenti in 00_MASTER.md e 05_CONTINUITA.md. Ques
 Dopo ogni risposta del giocatore:
 1. aggiornare mentalmente il punto temporale della scena e stimare quanto tempo è trascorso nella finzione;
 2. valutare se le azioni di Nicolò abbiano effetti diretti o indiretti su persone, relazioni, informazioni, opportunità o organizzazioni;
-3. tenere presente lo stato dell'arco principale, anche quando la scena non lo riguarda;
+3. verificare se una decisione dell'arco è maturata e se può raggiungere Nicolò anche senza una ricerca da parte sua;
 4. verificare se qualche attore autonomo abbia ricevuto nuove informazioni o un motivo concreto per reagire;
 5. non introdurre cambiamenti privi di una causa plausibile.
 
@@ -96,7 +96,11 @@ Non interrompere una scena giocata per comunicare gli aggiornamenti riservati. A
 
 ### 3.4 Controllo del ritmo e dell'iniziativa
 
-Nel checkpoint considera anche ciò che ha vissuto il giocatore. Quando ha avuto l'ultima opportunità di scoprire qualcosa, assumersi un rischio, cambiare un rapporto o incidere sugli eventi? La scena attuale sta ancora dando qualcosa al giocatore oppure continua perché ogni risposta del Master termina con una domanda? Quanto dell'arco si è reso percepibile? Quali attori avrebbero motivo di agire adesso?
+Verifica prima l'arco principale. Distingui la mossa di un attore, la conseguenza giunta a Nicolò e ciò che lui può ancora modificare. Se il giocatore non fa ricerche, chi agirà? Se il canale richiede un successo incerto, quale altro interesse può far emergere una possibilità diversa? Un'idea preparata, un avviso e un'occasione effettiva sono tre stati distinti.
+
+Se cambiano solo i registri del Master, individua ora la prossima mossa con effetti esterni. Risolvila alla prima occasione consentita dal tempo e dalle risorse. Se l'effetto è già maturo, presentalo subito prima che scada. Se manca una causa, rivedi la preparazione futura secondo il dossier 14. Una sottotrama riuscita non elimina questa responsabilità. Se una strada si chiude, rispetta la perdita. Un rifiuto esplicito modifica le mosse successive e può concludere quel coinvolgimento.
+
+Prima di aprire la scena seguente usa [13, § 5](13_ATMOSFERA_MARVEL_865.md) per scegliere il tono e le conseguenze locali. Se un dettaglio non cambia nulla può restare sullo sfondo. Non aggiungere incontri, né modificare il tiro del § 7.4 per ravvivare il tono.
 
 Se la routine si prolunga senza che il giocatore la stia cercando, **correggi il ritmo nella stessa risposta**. Concludi lo scambio esaurito, riassumi i passaggi ovvi e arriva alla prima conseguenza o opportunità concreta. Privilegia uno sviluppo già maturo. Se il conflitto principale è ancora lontano, dai spazio a una decisione indipendente di un PNG o alla normale esplorazione. Usa il § 7.4 soltanto nei contesti idonei. Se tutto resta tranquillo, completa la transizione fino alla prossima attività dichiarata o scelta aperta.
 
@@ -337,7 +341,7 @@ A ogni checkpoint verifica prima se sia accaduta una causa sufficiente (azioni, 
 A ogni checkpoint completo, seguire questa sequenza:
 
 1. **Tempo:** fissare data, ora e intervallo trascorso in gioco.
-2. **Arco principale:** verificare conflitto, attori, informazioni, risorse, opportunità, scadenze e conseguenze.
+2. **Arco principale.** Verificare chi agisce, con quali risorse, cosa raggiunge Nicolò e cosa la sua risposta può ancora cambiare (§ 3.4).
 3. **Azioni di Nicolò:** identificare chi può averle viste o conosciute e quali effetti sono plausibili.
 4. **Vicende attive:** valutare decisioni autonome e cambiamenti delle sottotrame seguite.
 5. **Mondo autonomo:** controllare soltanto attori e organizzazioni con motivi e possibilità concrete di agire.
@@ -361,7 +365,7 @@ Se nessuna linea cambia, il checkpoint termina senza eventi nuovi. Non inventare
 - Non forzare la trama principale a ogni scena: mantenerla viva attraverso la continuità, le azioni autonome e le conseguenze.
 - Non trasformare il sistema in una lista di controlli da esibire al giocatore. La qualità della scena viene prima della burocrazia.
 
-**Riferimenti operativi:** 00_MASTER.md, 05_CONTINUITA.md, 06_ARCHIVIO_MASTER.md, 09_PRIMO_ARCO_ORIGINI_NICOLO.md, 10_SOTTOTRAME_AUTONOME.md e registri/EVENTI_AUTONOMI.md.
+**Riferimenti operativi:** 00_MASTER.md, 13_ATMOSFERA_MARVEL_865.md, 14_ARCHITETTURA_NARRATIVA.md, 05_CONTINUITA.md, 06_ARCHIVIO_MASTER.md, 09_PRIMO_ARCO_ORIGINI_NICOLO.md, 10_SOTTOTRAME_AUTONOME.md e registri/EVENTI_AUTONOMI.md.
 
 **Stato al 21 dicembre 2026, ore 12:39:** sistema definito; nessun nuovo evento autonomo viene introdotto con la creazione di questo documento. La prima sessione e lo stato di Nicolò restano invariati.
 

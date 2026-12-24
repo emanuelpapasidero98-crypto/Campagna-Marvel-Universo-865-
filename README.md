@@ -7,7 +7,7 @@ Leggere nell'ordine: 00_MASTER.md, 01_AMBIENTAZIONE.md, 02_NICOLO_FERRI.md, 03_R
 
 **Sessione 5 conclusa.** Per la Sessione 6 consultare [stato attuale](registri/STATO_ATTUALE.md), [cronologia](registri/CRONOLOGIA.md), [resoconto della Sessione 5](sessioni/SESSIONE_05.md), [schede dei PNG](04_NPG_E_DIALOGHI.md) e archivio Master. Ripresa il 24 dicembre 2026 alle 17:49, nella vecchia camera di Nicolò a casa Ferri. File copiato al computer, nessun tentativo di riparazione ancora effettuato. Attendere il via e la scelta del giocatore.
 
-**Dalla Sessione 5.** Applicare [regia dell'avventura](00_MASTER.md), [iniziativa dei PNG](04_NPG_E_DIALOGHI.md) e [ritmo, salti e incontri](11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md) (§§ 3.4, 5.4 e 7.4). Il testo completo da usare nel campo delle istruzioni del progetto è in [ISTRUZIONI_PROGETTO.md](ISTRUZIONI_PROGETTO.md). Non contiene retroscena.
+**Dalla Sessione 6.** Leggere [14 — Architettura narrativa](14_ARCHITETTURA_NARRATIVA.md) per iniziativa, scelte e conclusioni e [13 — Atmosfera Marvel 865](13_ATMOSFERA_MARVEL_865.md) per le scene. Applicare [iniziativa dei PNG](04_NPG_E_DIALOGHI.md) e [ritmo, salti e incontri](11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md) (§§ 3.4, 5.4 e 7.4). Il Master consulta anche il § 11 del dossier 09, riservato. [ISTRUZIONI_PROGETTO.md](ISTRUZIONI_PROGETTO.md) contiene il testo breve per il progetto, senza retroscena.
 
 ## Struttura
 - 00_MASTER.md — istruzioni e priorità del Master.
@@ -23,6 +23,8 @@ Leggere nell'ordine: 00_MASTER.md, 01_AMBIENTAZIONE.md, 02_NICOLO_FERRI.md, 03_R
 - 10_SOTTOTRAME_AUTONOME.md — sottotrame opzionali e metodo per gli incontri emergenti, riservato al Master.
 - 11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md — simulazione causale del mondo, decisioni autonome, gestione del tempo e checkpoint, riservato al Master.
 - 12_INTERFACCE_IMMERSIVE.md — stile grafico ibrido MCU + fumetto moderno e interfacce diegetiche interattive.
+- 13_ATMOSFERA_MARVEL_865.md — Milano, cultura, voci, meraviglia e conseguenze del sovrumano.
+- 14_ARCHITETTURA_NARRATIVA.md — archi proattivi centrati su Nicolò, coralità e libertà di risposta.
 - registri/ — stato vivo della campagna e [registro dei tiri](registri/TIRI.md).
 - sessioni/ — resoconti delle sessioni concluse.
 - modelli/ — modelli vuoti da duplicare quando servono.

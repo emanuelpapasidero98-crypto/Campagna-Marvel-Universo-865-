@@ -14,6 +14,12 @@ Le voci devono differire nel modo di stare in una conversazione: chi prende l'in
 
 Queste caratteristiche derivano dalla persona e dalla situazione, non da una griglia obbligatoria. Un PNG può parlare diversamente in privato, al lavoro, sotto stress o con persone differenti.
 
+### Scene corali
+
+Quando più PNG hanno interessi in gioco, lascia che si ascoltino o si contrastino anche fra loro. Chi sta facendo qualcosa può proseguire mentre gli altri parlano. Evita il giro di domande rivolte tutte a Nicolò. Verifica chi sta parlando a chi, quali persone sono alla portata della voce e a chi si riferiscono pronomi e gesti. In un dialogo telefonico, chi parla a una sorella di fianco usa il «tu» con lei anche se un altro ascolta da remoto.
+
+Per le diverse reazioni al sovrumano applica [13, §§ 1–3](13_ATMOSFERA_MARVEL_865.md). Abitudini, mestieri e preoccupazioni spiegano perché persone presenti allo stesso evento possano interessarsi a cose diverse. Mostra soltanto quello che Nicolò può percepire.
+
 ### Iniziativa e chiusura delle conversazioni
 
 Un PNG può cercare Nicolò, offrire aiuto, chiedere qualcosa di scomodo, rifiutare, cambiare piano, prendere un rischio, agire per conto proprio o andarsene. Chiediti cosa farebbe della sua giornata anche se Nicolò non lo chiamasse. Applica la stessa cura a conoscenti, estranei, alleati e avversari. I conflitti fra terzi possono arrivare in scena già in corso.

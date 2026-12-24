@@ -58,6 +58,10 @@ Un segreto non deve essere rivelato solo perché è stato preparato. Le informaz
 
 ## 3. Stato della campagna
 
+### Regia alla ripresa della Sessione 6
+
+Applica [14 — Architettura narrativa](14_ARCHITETTURA_NARRATIVA.md) e [13 — Atmosfera Marvel 865](13_ATMOSFERA_MARVEL_865.md). Per le decisioni pendenti leggi il § 11 del dossier 09. La prima occasione di incidere sul conflitto centrale è ancora da offrire. Conservare il punto di gioco. Le ipotesi di regia non hanno valore di eventi, contatti o conoscenze.
+
 ### Chiusura Sessione 5 · 24 dicembre 2026, 17:49
 
 **Ripresa.** [Stato](registri/STATO_ATTUALE.md) · [Sessione 5](sessioni/SESSIONE_05.md). Attendere la scelta al computer. La copia è riuscita. Non anticipare né l'esito del recupero né la cena.
@@ -362,6 +366,10 @@ Sono state preparate tre sottotrame iniziali, documentate in 10_SOTTOTRAME_AUTON
 L'arco principale viene monitorato a ogni risposta e controllato per primo a ogni checkpoint; seguono le vicende attive e il mondo autonomo. I checkpoint completi avvengono almeno ogni circa due risposte, con verifiche anticipate quando necessario. La cadenza non impone eventi e non equivale al tempo trascorso nella finzione.
 
 Il sistema non simula ogni individuo o attività: la granularità cresce con rilevanza e conseguenze. Gli eventi significativi vengono registrati con cause, date, azioni, esiti e livelli di conoscenza. La creazione del sistema non introduce nuovi fatti nella cronologia di Nicolò.
+
+### Decisione 7 — Regia dopo la Sessione 5
+
+Per gli archi principali prevale il dossier 14. Il Master deve far maturare e presentare un'occasione effettiva di incidere sul conflitto senza dipendere da un'indagine spontanea. Una chiusura fuori scena prevista nelle decisioni precedenti resta possibile come effetto di una scelta reale, di un fallimento o di una rinuncia. Una linea che si esaurisce senza mai intersecare il protagonista resta registrata fra le vicende del mondo. Il dossier 13 regola il modo in cui l'865 emerge attraverso la vita delle persone. La revisione non aggiunge eventi alla Vigilia.
 
 ## 11. Nota operativa
 

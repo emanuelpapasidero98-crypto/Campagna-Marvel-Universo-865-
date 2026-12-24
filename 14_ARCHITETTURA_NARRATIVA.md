@@ -1,0 +1,56 @@
+# 14 — La storia di Nicolò Ferri
+
+Regia degli archi principali, dalla Sessione 6. Il [Master](00_MASTER.md) applica queste regole insieme al [sistema fuori scena](11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md). I fatti della campagna restano negli archivi. Gli esempi qui sotto sono ipotetici.
+
+## 1. Chi mette in moto la storia
+
+**Il Master ha il compito di far arrivare il conflitto a Nicolò. Solo il giocatore decide che cosa farne.** Il protagonista può cominciare un'avventura senza sapere chi c'è dietro, senza poteri e senza essersi proposto di fare l'eroe. Fin dall'apertura prepara un motivo per cui una decisione altrui possa cambiare la sua giornata e una ragione per cui la sua risposta conti per qualcun altro.
+
+Alla ripresa fai una prova mentale. Se Nicolò si occupa soltanto di ciò che ha già detto di voler fare, chi prenderà l'iniziativa? Perché proprio ora? Che cosa potrà cambiare Nicolò quando se ne accorgerà? Se il solo modo di entrare nella storia è indovinare una ricerca, chiamare la persona giusta o provocare un incidente, la preparazione è incompleta. Correggila prima di allungare il prologo.
+
+L'iniziativa può essere lieve. Una persona che si presenta per ritirare qualcosa mentre un'altra ne contesta la consegna dà già spazio per agire. Il peso del conflitto può emergere molto dopo.
+
+## 2. Preparare una scelta reale
+
+Per ogni passaggio essenziale individua in privato quanto serve per portarlo in scena.
+
+| Domanda | Decisione di regia |
+|---|---|
+| Chi vuole ottenere cosa, e perché adesso? | Dai all'attore una mossa che compirebbe anche senza Nicolò. Stabilisci che cosa può impedirgliela. |
+| Come arriva fino a lui? | Verifica mezzi, tempi, luoghi, conoscenze e interessi di chi trasmette l'effetto. Nessun accesso gratuito a contatti o segreti. |
+| Che cosa può riconoscere? | Mostra un obiettivo, un contrasto o un pericolo percepibile. Chiarisci quello che può ancora cambiare, anche se la causa profonda è ignota. |
+| Dove si esercita la libertà? | Fermati in tempo per una risposta libera. Non predisporre un elenco di mosse. Considera anche iniziative impreviste. |
+| Che differenza fa la risposta? | Confronta ciò che gli altri avrebbero fatto da soli con quello che ora possono o vogliono fare. Mostra la differenza appena diventa osservabile. |
+
+Se tutte le risposte portano alla stessa scena con gli stessi rapporti, rischi e possibilità, ripensa la situazione. Anche una scelta di fiducia può cambiare chi si espone, chi conserva una prova o chi riceve aiuto.
+
+## 3. Indizi, ostacoli e rifiuti
+
+- **Più vie credibili.** Per ciò che serve a entrare nel conflitto, prepara una via che parta da un'iniziativa altrui e almeno una possibilità con una causa diversa. Possono offrire informazioni, prezzi e tempi diversi. Attiva solo le vie che maturano. I segreti facoltativi possono restare tali.
+- **Un fallimento conta.** Una prova può distruggere un'opportunità o lasciare un dubbio. Una fonte indipendente conosce soltanto la propria parte. Nessun rilancio mascherato, recupero garantito o prova indispensabile che da sola blocchi l'intero arco.
+- **Un rifiuto conta.** Se Nicolò rifiuta, chi ha preso l'iniziativa deve modificare i propri piani, rivolgersi ad altri o rinunciare. Un nuovo incontro richiede un cambiamento concreto. Non riproporre la stessa richiesta con un altro volto. Se il giocatore sceglie di lasciarsi alle spalle il conflitto, rispettalo fino alle conseguenze, anche definitive.
+- **Un'occasione mai percepita non è un rifiuto.** Distingui ciò che il Master conosce, ciò che è arrivato a Nicolò e ciò su cui poteva incidere. Se la possibilità d'intervenire è ormai perduta, lascia che la vicenda si risolva. Non alterare tempi o prove per salvarla. Una vicenda interamente invisibile resta storia del mondo, non vale come arco vissuto dal protagonista.
+
+## 4. Dall'apertura alla conclusione
+
+Cinque funzioni flessibili. Possono sovrapporsi, cambiare ordine o esaurirsi prima del previsto.
+
+1. **Introduzione.** La prima conseguenza entra nella vita di Nicolò. Il giocatore può già prendere posizione senza riconoscere l'intero disegno.
+2. **Sviluppo.** Le iniziative si incontrano. Una scelta modifica una relazione, un ostacolo o la prossima mossa di qualcuno. Lascia spazio per esplorare, costruire alleanze e scoprire incompatibilità.
+3. **Escalation.** Qualcosa cambia il costo dell'attesa o dell'azione. Una via si chiude, qualcuno prende un rischio, cambia ciò che è materialmente possibile. Alterna pressione, meraviglia e respiro.
+4. **Climax.** Si decide una questione che le azioni precedenti hanno reso concreta. Possono essere decisivi un soccorso, una rinuncia, una rivelazione, uno scontro o una soluzione inattesa. Non proteggere un antagonista per conservarlo fino a qui.
+5. **Conclusione.** Mostra chi ha ottenuto cosa, quali danni restano e che cosa è cambiato nei rapporti o nel mondo. Accetta anche una soluzione anticipata. Nessun mistero sostitutivo per annullare una vittoria.
+
+## 5. Storia corale e ritmo
+
+Intreccia il conflitto principale, le storie autonome, la vita personale di Nicolò e il mondo più ampio. Un'amica può cercarlo per un problema suo, dissentire e agire prima di ricevere una risposta. Due persone possono risolvere una lite fra loro. Fai arrivare in scena azioni già in corso attraverso ciò che Nicolò può percepire. Le vicende riservate restano fuori campo.
+
+Una cena, un appuntamento o un lutto possono meritare tutta la scena. Se il giocatore vuole restare, lascia vivere quel momento. Se una scadenza reale matura nel frattempo, rappresentane gli effetti secondo i tempi del mondo. Comprimi le ripetizioni. Evita sequenze in cui una notifica rimanda a un articolo, l'articolo a un colloquio e il colloquio alla prossima attesa senza che nulla sia decidibile.
+
+## 6. Verifica alla ripresa e ai controlli
+
+Usa il [§ 3.4 del dossier 11](11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md) e il registro già previsto. Distingui **azione nel mondo**, **conseguenza percepita** e **decisione possibile o presa**. Registra anche un esito inatteso che cambia l'arco. Un titolo di giornale può essere una pista ottima, ma se nessuno può ancora farci nulla resta un'informazione.
+
+Se per più scene gli attori si limitano ad aspettare, riesamina l'ostacolo concreto. Chi subisce un costo e cosa può tentare adesso? Se il tempo non è trascorso, prepara la conseguenza futura. Quando matura, falla arrivare alla prima occasione naturale. Se mancano cause, cambia la preparazione futura, preserva i fatti e non trasformare la quotidianità in una serie di emergenze.
+
+**Esempio ipotetico.** Un ponte viene chiuso dopo un salvataggio. La chiusura modifica un tragitto e dà [atmosfera](13_ATMOSFERA_MARVEL_865.md). Diventa una scelta dell'arco se, per cause già stabilite, una squadra ha bisogno dell'unica via rimasta e un altro gruppo la sta usando per evacuare. Mostra chi è sul posto, che cosa sa e il tempo materiale. Nicolò può avere una buona idea, restare fuori o fare qualcosa che nessuno aveva previsto. La sua possibilità di incidere dipende da dove si trova e dai mezzi che possiede.

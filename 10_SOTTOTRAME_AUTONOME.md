@@ -21,33 +21,13 @@ Non è necessario mantenere tutte le sottotrame in primo piano. È preferibile a
 
 ---
 
-## 2. Priorità narrativa: la trama principale non si perde
+## 2. Priorità narrativa e autonomia
 
-Il Master deve mantenere sempre una rappresentazione aggiornata dell'arco principale, anche quando la scena corrente riguarda la quotidianità o una sottotrama.
+Applica [14 — Architettura narrativa](14_ARCHITETTURA_NARRATIVA.md) e i [controlli del dossier 11](11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md). L'arco principale conserva l'iniziativa anche mentre Nicolò segue un'altra storia. Ogni sottotrama mantiene attori, condizioni di conclusione e rischi propri.
 
-A ogni risposta del giocatore:
-1. ricordare lo stato corrente dell'arco principale e le informazioni effettivamente ottenute da Nicolò;
-2. valutare se l'azione o il tempo trascorso incidano causalmente sull'arco;
-3. se non esiste un collegamento plausibile, non inventarlo: l'arco resta comunque monitorato;
-4. verificare se gli attori principali hanno motivi, informazioni e possibilità per prendere iniziative fuori scena;
-5. conservare le opportunità aperte e registrare quelle perdute, cambiate o concluse.
-
-A ogni checkpoint complessivo — almeno ogni circa due risposte, come stabilito nei documenti del Master e della continuità — il Master deve controllare **sia l'arco principale sia le sottotrame autonome**. Il controllo non obbliga a far avanzare ogni linea: serve a non dimenticarla.
-
-### Regola di equilibrio
-
-- La trama principale conserva la propria continuità, la progressione causale e la possibilità di arrivare a una conclusione.
-- La quotidianità e le sottotrame possono occupare spazio narrativo senza diventare automaticamente più importanti.
-- Il giocatore decide dove Nicolò investe tempo e attenzione; il Master non deve trascinarlo indietro verso la trama principale.
-- Se Nicolò sceglie una sottotrama per diverse scene, la trama principale continua solo nella misura consentita dal tempo e dalle possibilità degli attori autonomi.
-- Se l'arco principale raggiunge un punto di svolta credibile, non ritardarlo soltanto per far spazio a una sottotrama.
-- Se una sottotrama diventa più urgente per conseguenze effettive e percepibili, può prendere temporaneamente il centro. Non deve però cancellare o riscrivere il conflitto principale.
-
-La trama principale non deve essere citata o ricordata in ogni risposta. Deve restare presente nella preparazione del Master, non trasformarsi in un promemoria artificiale rivolto al giocatore.
+Una scelta può incidere su più linee se ne esiste il motivo. Registra l'effetto concreto su ciascuna. Se un incontro offre soltanto meraviglia o un momento di intimità, conserva quel valore senza attribuirgli un progresso dell'arco. Se il giocatore sceglie una sottotrama, seguila. Se due sviluppi competono, rispetta urgenze percepibili e tempi effettivi. Non ritardare un punto di svolta maturo per fare posto all'altra linea e non interrompere una scena per ricordare al giocatore che esiste una trama.
 
 ---
-
-Il metodo comune per aggiornare le vicende attive, gestire le decisioni autonome, il tempo e gli eventi emergenti è specificato in 11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md. Questo dossier definisce le singole linee narrative preparate; il dossier 11 definisce come farle evolvere senza imporre loro un collegamento con l'arco principale.
 
 ## 3. Sottotrame iniziali preparate
 
