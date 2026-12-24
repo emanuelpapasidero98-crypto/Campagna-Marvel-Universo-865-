@@ -35,7 +35,7 @@ Gli eventi devono produrre conseguenze coerenti: cambiamenti nelle relazioni, ne
 
 Nicolò comincia come persona comune, ma l'ambientazione deve offrire un'autentica esperienza Marvel. Supereroi, antagonisti, tecnologie straordinarie, fenomeni sovrumani e conflitti di ampia portata esistono nel mondo e possono emergere nella vita quotidiana.
 
-Non è necessario che ogni evento coinvolga Nicolò. Non è necessario che Nicolò diventi un supereroe, incontri gli Avengers o scopra un complotto. Tuttavia, il mondo non deve ridursi a una normale simulazione quotidiana priva di meraviglia, pericolo o dimensione superumana.
+Non è necessario che ogni evento coinvolga Nicolò. La direzione creativa ora concordata prevede che Nicolò diventi il primo Spider-Man dell'Universo 865, ma non prescrive incontri con gli Avengers, la scoperta di complotti, una sequenza obbligatoria di scene o risultati favorevoli. Tuttavia, il mondo non deve ridursi a una normale simulazione quotidiana priva di meraviglia, pericolo o dimensione superumana.
 
 ### 2.3 Niente protagonismo artificiale
 
@@ -124,7 +124,7 @@ Questa struttura non è una sceneggiatura. Non stabilire una catena obbligatoria
 
 La premessa, gli attori, il conflitto centrale, le fasi drammatiche alternative, le possibilità di origine e le condizioni di conclusione sono sviluppati nel dossier riservato 09_PRIMO_ARCO_ORIGINI_NICOLO.md. Gli aggiornamenti operativi del dossier sono datati. La preparazione non modifica gli eventi già giocati.
 
-Il tema delle origini non garantisce una trasformazione supereroistica. Non sono stati stabiliti poteri, origine, momento o condizioni di una possibile trasformazione; resta aperta anche la possibilità auspicata dal giocatore che Nicolò diventi il primo Spider-Man dell'Universo 865, senza che ciò sia un destino o un risultato garantito.
+**Decisione creativa aggiornata:** Nicolò diventerà il primo Spider-Man dell'Universo 865. Il set di riferimento comprende forza, agilità e riflessi sovrumani, adesione, senso di ragno e poteri vibrazionali trasmessi per contatto con le superfici; nessuna ragnatela organica, lanciaragnatele artificiali da ottenere in modo credibile. La causa, il momento, il controllo e le circostanze della trasformazione non sono ancora fatti canonici; il nome nasce in gioco. Integrare questa destinazione nel percorso futuro senza alterare fatti pregressi, autonomia degli attori, tiri o conseguenze.
 
 ### 4.2 Eventi occasionali, fili narrativi e archi secondari
 
@@ -201,7 +201,7 @@ Le schede complete dei PNG incontrati dal protagonista restano nel documento con
 - Non introdurre altri personaggi Marvel in modo automatico per completare un gruppo o un cameo. Il roster potrà ampliarsi in seguito, quando ci sarà una ragione concreta.
 - I personaggi originali devono essere autonomi e non imitare personalità, biografie, poteri o dinamiche di personaggi Marvel canonici.
 
-**Esclusione vincolante:** nell'Universo 865 non esiste alcuna incarnazione, variante, successore o identità preesistente di Spider-Man. Nessuno ha già assunto quel nome o quel ruolo. La possibilità che Nicolò possa diventare il primo Spider-Man resta aperta, ma non è garantita e non costituisce una trama obbligatoria. Non sono stati stabiliti in anticipo origine, poteri o condizioni di una sua eventuale trasformazione.
+**Esclusione vincolante:** nell'Universo 865 non esiste alcuna incarnazione, variante, successore o identità preesistente di Spider-Man. Nessuno ha già assunto quel nome o quel ruolo. La decisione fuori gioco stabilisce che Nicolò diventerà il primo Spider-Man, senza fissare in anticipo origine, tempi, condizioni, nome o scene obbligate. Il riferimento ai poteri concordati è in 03_REGOLE_DI_GIOCO.md.
 
 ### 6.2 Nucleo Marvel iniziale — dieci personaggi
 
