@@ -213,3 +213,9 @@ S-01, S-02 e S-03 restano preparate. Nessun elemento permette di identificarle c
 - **S-01 · Le chiavi degli altri, attiva.** E-018 e seguito delle 11:18. Valli chiede disponibilità per visite entro il 30, Santi non ha fissato un sopralluogo delle parti comuni. Adele ha controllato il testo della vicina. Vogliono chiarire il calendario con Santi. La richiesta non prova un obbligo. Se il chiarimento risolve la divergenza la questione può chiudersi localmente. Eventuali pressioni o contestazioni dipendono dagli atti successivi. Nessun contatto con Nicolò, nessuna informazione pubblica stabilita.
 - **S-02 e S-03.** Preparate, non attivate. Nessuna identificazione con i filmati citati.
 - **Segrate.** Linea emersa attiva. Il primo ferito è stato estratto. La squadra ha raggiunto una seconda persona dietro la porta e ne prepara il rientro. Altri tre da localizzare secondo la testimonianza. Nicolò sa solo dell'estrazione resa pubblica. Telefono, registrazione, danni all'auto e conseguenze personali ancora aperti. [Eventi E-010–E-025](registri/EVENTI_AUTONOMI.md).
+
+### Verifica alla fine della Sessione 5 · 24 dicembre 2026, 17:49
+
+- **S-01.** Adele e la vicina hanno chiesto il calendario a Santi alle 12:12. Risposta non accertata. S-02 e S-03 restano in preparazione.
+- **Segrate.** Due persone estratte, tre disperse. Per il mezzo e le conoscenze effettive distinguere il titolo delle 17:19 e [E-032](registri/EVENTI_AUTONOMI.md). Nicolò ha testimoniato, ritrovato con le sorelle il telefono, ricevuto il filmato e copiato il file. Nessuna riparazione già tentata sul computer. L'originale resta di Martina. Pioltello è una pista da verificare.
+- La balena luminosa e il volontario con protesi restano episodi indipendenti. Nessuna conoscenza retroattiva. Per il bilancio dell'arco principale usare il dossier 09.

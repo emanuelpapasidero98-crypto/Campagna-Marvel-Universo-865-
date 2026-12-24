@@ -64,7 +64,7 @@ Registro degli eventi confermati, in ordine temporale.
 
 Aggiornare solo con eventi avvenuti o confermati. Distinguere la data dell'evento dalla data in cui Nicolò ne viene a conoscenza, se differenti.
 
-## Sessione 5 in corso · giovedì 24 dicembre 2026
+## Sessione 5 · giovedì 24 dicembre 2026
 
 | Ora | Luogo | Evento |
 |---|---|---|
@@ -77,7 +77,7 @@ Aggiornare solo con eventi avvenuti o confermati. Distinguere la data dell'event
 | 12:54–12:56 | Camera, porta chiusa | Chiamata ad Alessia. Auto identificata, punto di raccolta, autorizzazione a dare il numero ai carabinieri, passaggio concordato per le 15:30 circa. Saluta e chiude. Scrive a Sara. |
 | 13:00 circa | Pranzo dai genitori | Nicolò comunica che uscirà con Martina e Alessia, senza specificare dove. |
 
-### Pomeriggio, Sessione 5 in corso
+### Pomeriggio, Sessione 5
 
 - 13:02–15:24. Spiegazione del telefono smarrito ai genitori. Rientro entro le 20. Sara risponde alle 13:17. Alle 14:36 Alessia conferma di aver dato il numero ai carabinieri. Alle 15:24 avviso della partenza e screenshot di Elettroforniture Colombo.
 - 15:26–15:35. Assunti i medicinali per la spalla, senza dosi o nomi fissati. Vocale a Martina e messaggi a Sara. Saluto ai genitori. Golf blu scuro, Alessia al volante, Martina davanti, Nicolò dietro. Nessun nuovo danno o recupero numerico.
@@ -90,3 +90,4 @@ Aggiornare solo con eventi avvenuti o confermati. Distinguere la data dell'event
 - 16:40–17:12 circa. S05-I04. Rientro a Milano in Golf. Destinazione finale da indicare ad Alessia prima della deviazione.
 - 17:12–17:26. Nicolò indica alle sorelle il Babbo Natale con protesi e sceglie casa dei genitori. Alessia lascia Nicolò al portone. Battuta su Sara, auguri e saluti per entrambe le famiglie.
 - 17:30–17:35. Abbraccio con la nonna paterna. Nicolò parla di una botta e delle medicine. Dice alla madre che il telefono è stato ritrovato danneggiato e verrà riparato dopo le feste. Chiede di essere chiamato per cena e adduce come scusa delle cose universitarie da sistemare al computer. Nessuna operazione sul file ancora eseguita.
+- 17:36–17:49. Controllo delle notifiche. Conferma della SIM di Martina alle 17:31, messaggi di Sara e reel inviato, titolo di MilanoToday sul cingolato. Scaricato il documento e trasferito il file da 86,4 MB via USB al PC. Ricerca degli strumenti di riparazione. **Fine Sessione 5**, prima di provare un metodo. [Resoconto](../sessioni/SESSIONE_05.md) · [Ripresa](STATO_ATTUALE.md)

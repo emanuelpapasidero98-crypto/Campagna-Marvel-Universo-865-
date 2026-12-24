@@ -31,7 +31,7 @@ Prove ordinarie dei soccorritori, lanciate separatamente con due estrazioni casu
 
 Otto prove fuori scena già registrate. Due successi pieni (F01, F08), quattro parziali (F04–F07), due fallimenti (F02, F03). Nessuna prova del protagonista o in presenza da risolvere, nessun rilancio. Le versioni date ai familiari non hanno comportato un tiro né stabilito che il racconto sia incontestabile. HP di Nicolò invariati a 15/20 rispetto all'apertura.
 
-## Sessione 5 in corso · 24 dicembre 2026
+## Sessione 5 · 24 dicembre 2026
 
 | ID | Ora e contesto | Dado 1 | Dado 2 | Mod. | Totale | Esito ed effetto |
 |---|---|---:|---:|---:|---:|---|
@@ -49,3 +49,7 @@ Nessuna prova personale di Nicolò fino al pranzo. Nessun tiro sociale per il no
 - **S05-F03 · 16:21–16:23**, Martina prova ad aprire la registrazione sul telefono recuperato. Ordinaria, +1 apparecchio acceso sotto alimentazione, −1 urto con interruzione, totale 0. ≤6 galleria inutilizzabile per quel file, 7–9 riproduzione fino alla caduta, 10+ anche audio dopo l'urto, doppio 6 scorcio dal terreno, doppio 1 cedimento schermo. **1 + 4 + 0 = 5, fallimento.** Voce presente ma video non riproducibile dalla galleria. Serve un metodo diverso, nessun accertamento sulla perdita definitiva.
 - **S05-I04**, dalle 16:40 circa, rientro dalla zona del presidio a Milano in Golf. Traffico urbano ordinario, modificatore 0. **4 + 4 + 0 = 8**, fascia 7–8. Davanti a una libreria un volontario con protesi meccanica chiude i pacchi per una raccolta di regali. Nessun ostacolo.
 - **S05-F04 · 17:14–17:34, riservato.** Ricognizione della diramazione con il cingolato. +2 specialisti e mezzo idoneo, −1 macerie, −1 geometria ignota. ≤6 accesso bloccato, 7–9 vista parziale di un passaggio oltre il muro, 10+ percorso e parte dei dispersi localizzati, doppio 6 tutti localizzati, doppio 1 mezzo immobilizzato. **2 + 6 + 0 = 8**, parziale. Vedi E-032.
+
+### Chiusura · 17:49
+
+Quattro tiri di incontro, quattro prove autonome e una prova di Nicolò. S05-P01 conserva il totale 8 comunicato dal giocatore, senza inventare i due valori. Nessun rilancio. Il trasferimento via USB è riuscito senza prova. Il file rimane da esaminare, nessun esito prenotato per il computer.

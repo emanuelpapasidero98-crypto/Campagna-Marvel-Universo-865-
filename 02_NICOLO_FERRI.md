@@ -48,3 +48,7 @@ Nicolò ha assistito direttamente a fenomeni anomali a Segrate. Ha coperto Marti
 ## Sessione 4 conclusa · 24 dicembre 2026, ore 11:30 circa
 
 Dimesso alle 07:52. **15/20 HP**. Spalla sinistra in fascia, dolorosa e limitata. La mano destra è utilizzabile, con lieve intorpidimento residuo e tre segni sbiaditi. Nessuna spiegazione certa né nuova capacità accertata. Nicolò ha riferito una parte di quanto ha visto ai sanitari e ha raccontato a familiari e Sara di una caduta dalle scale. Ha preparato il vecchio Samsung per Martina. Per l'ultima battuta e gli impegni consultare lo [stato attuale](registri/STATO_ATTUALE.md).
+
+## Sessione 5 conclusa · 24 dicembre 2026, ore 17:49
+
+**15/20 HP.** Medicinali assunti prima dell'uscita pomeridiana. Spalla sinistra in fascia, dolorosa a tratti. Mano destra mobile, dorso lievemente intorpidito, segni pallidi. Nessun potere dimostrato. Ha firmato la testimonianza, parlato in privato con Martina del guanto e rinnovato ad Alessia l'offerta di contribuire alle spese. È nella vecchia camera dai genitori, con la copia danneggiata sul PC. [Stato e ripresa](registri/STATO_ATTUALE.md).

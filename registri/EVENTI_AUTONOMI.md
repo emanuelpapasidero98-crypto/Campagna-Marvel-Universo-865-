@@ -144,3 +144,9 @@ Ultimo controllo alla stessa ora, senza ulteriori azioni. E-025 attende una valu
 - **17:12 circa.** E-029 rimane all'esame della direzione. Nessuna firma. S-01 attende chiarimenti. I tecnici e i soccorritori confrontano i rilievi sul posto con la documentazione e preparano l'uso del cingolato visto uscire dal presidio per esaminare una diramazione non raggiungibile a piedi. Nessuna localizzazione ulteriore stabilita. Giorgio si è mosso per andare a prendere la nonna come previsto. Nessuna comunicazione a Nicolò.
 - **E-031, 17:23.** La direzione chiede a Rizzi di esplicitare durata e oggetto dell'esclusiva prima di sottoporre la proposta a decisione e di mantenere separata la disponibilità economica per la custodia. Nessun accordo raggiunto né dato tecnico diffuso. S-01 senza risposta accertata.
 - **E-032, 17:34.** Dal ramo laterale il cingolato inquadra oltre l'estremità del muro un varco con gradini discendenti, per ora visibili solo in parte. Dimensioni utili e stabilità da valutare. Nessun disperso ancora localizzato da questa via. Vedi S05-F04. Nessuna notizia ai Ferri.
+
+### Fine Sessione 5 · 24 dicembre 2026, 17:49
+
+- **Arco.** E-031 attende il seguito di Rizzi. Nessuna approvazione o informazione giunta a Nicolò. Possibili iniziative future solo nel [dossier 09, § 11](../09_PRIMO_ARCO_ORIGINI_NICOLO.md).
+- **Soccorsi.** Conferme pubbliche di due estrazioni e delle differenze nelle piante. Notifica delle 17:19 sull'invio del mezzo. E-032 successivo e riservato. Nessuna nuova prova prima della chiusura.
+- **Vite autonome.** Giorgio ha accompagnato a casa la nonna. Sara alle 17:08 annuncia il reel, Martina alle 17:31 la SIM. Nicolò controlla le notifiche alle 17:36. S-01 ancora in attesa, nessuna attivazione di S-02 o S-03. Nessun avanzamento oltre le 17:49.

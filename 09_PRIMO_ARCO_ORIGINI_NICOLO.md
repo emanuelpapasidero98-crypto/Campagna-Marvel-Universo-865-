@@ -8,7 +8,7 @@
 ## 1. Stato e funzione dell'arco
 
 **Tipo:** primo arco principale della campagna; storia delle origini di Nicolò.  
-**Stato alla fine della Sessione 4, 24 dicembre 2026, 11:30 circa.** Trattativa preliminare. Dettagli al § 11.
+**Stato alla fine della Sessione 5, 24 dicembre 2026, 17:49.** Bozza di esclusiva in esame. Nessun ingresso consapevole di Nicolò nel conflitto. Dettagli al § 11.
 **Area di riferimento:** Milano e hinterland lombardo, con possibili ricadute altrove soltanto se causate dagli sviluppi.  
 **Tono:** thriller urbano e umano che si apre progressivamente al sovrumano; alternanza di quotidianità, indagine, tensione, pericolo e meraviglia.  
 **Tema centrale:** responsabilità in una situazione in cui la verità è incompleta, il rischio è reale e le persone hanno interessi incompatibili.
@@ -300,3 +300,21 @@ Rispetto al § 10, Nicolò è ora testimone di fenomeni anomali e ha affrontato 
 [E-014, E-015, E-017, E-023, E-025](registri/EVENTI_AUTONOMI.md). Bellini ha specificato presidi e costi per la permanenza in sede. Rizzi ha chiarito per iscritto i limiti del proprio ruolo e inoltrato una prima stima. Ventresca può ora valutare se formulare una proposta, chiedere altri elementi o ritirarsi. Nessuna scelta già compiuta, nessun trasferimento. Bellini non ha ricevuto l'identità della controparte.
 
 Nicolò non conosce questa trattativa. Nessuna pista consapevolmente abbandonata, nessuna origine assegnata. I riscontri clinici e le notizie di Segrate non provano un legame con L-9. Al prossimo controllo valutare la ricaduta osservabile delle azioni già compiute, tenendo conto dei canali reali e dei tempi festivi.
+
+### 24 dicembre, 17:49 · chiusura della Sessione 5
+
+**Fatti.** [E-026, E-029, E-031](registri/EVENTI_AUTONOMI.md) superano E-025. Ventresca ha proposto la copertura della custodia fino al 6 gennaio in cambio di una finestra di trattativa esclusiva. Rizzi ha trasmesso la bozza. La direzione ha chiesto durata, oggetto e separazione della copertura economica. Nessun accordo, nuovo accesso o trasferimento. Nessun interesse di Nadir per Nicolò risulta stabilito.
+
+**Esperienza di Nicolò.** Le sue azioni hanno avuto effetti a Segrate e nei rapporti. L'arco preparato non gli ha ancora presentato una scelta riconoscibile. Non ha scartato una pista centrale. Il giocatore si è divertito e ha segnalato la distanza dal conflitto. Alla ripresa, rispettare la scelta al computer. Un filmato illeggibile o la scelta di trascorrere il Natale in famiglia non devono impedire l'iniziativa degli altri attori.
+
+#### Preparazione per la ripresa · possibilità, non eventi
+
+**Prima decisione da valutare.** Rizzi ha motivo di far chiarire a Ventresca cosa comprerebbe davvero l'esclusiva. Valutare il primo scambio utile, tenendo conto della Vigilia. Ventresca deve scegliere se impegnare capitale prima di aver stimato le conseguenze di un incidente straordinario. La sua professione gli permette di cercare costi reali, testimonianze e precedenti pubblici. Non conosce la causa di Segrate, il nome di Nicolò, il video o le sue condizioni.
+
+**Primo canale aperto.** Se Ventresca decide di documentare i costi per argomentare la propria offerta, l'incidente pubblico nell'hinterland è un precedente locale attuale. Può proporre un'iniziativa verificabile per i danneggiati, attraverso esercenti e testimoni che abbiano già reso pubbliche le loro richieste. Nessun accesso a verbali, cartelle cliniche o recapiti privati. Il negoziante dispone già di un canale con Martina. Alessia cerca una valutazione dei danni ed è libera di muoversi autonomamente. Serve una ragione effettiva per ogni passaggio. Nessuna pregressa affiliazione o identità tra le cause degli incidenti.
+
+**Posta giocabile.** Se un'offerta arriva alle sorelle, renderne visibili sia il vantaggio pratico sia l'uso richiesto delle prove. Nicolò può incidere sulla circolazione della propria immagine e di una testimonianza che conosce, senza disporre dei diritti o delle scelte altrui. L'eventuale accesso a riscontri indipendenti, i limiti concordati o le contestazioni possono incidere sul costo e sulle condizioni che Ventresca propone a Nadir. Tenere traccia di cosa cambia concretamente. Evitare una sequenza di pratiche, messaggi e rimandi. Portare in scena le persone che vogliono cose diverse, lasciando spazio alla decisione.
+
+**Alternativa autonoma.** Se manca quell'incentivo o il canale si chiude, ripartire dalla sicurezza della custodia. Una proposta che tocca turni e responsabilità può richiedere a Maffei di prendere posizione sulle verifiche che può attestare. Valutare se chieda aiuto per un problema di lavoro attraverso una sede aperta al pubblico. Solo con una diffusione effettiva e un interesse concreto di destinatari già esistenti può arrivare una richiesta nell'ambiente universitario di Nicolò. Nessun incarico professionale automatico a uno studente. Un rifiuto cambia le mosse degli attori. Non ripresentare la stessa proposta sotto altro nome.
+
+**Controllo di regia.** Alla prima conseguenza matura offrire una scelta leggibile e lasciare che la risposta produca effetti anche prima di capire tutto. Verificare che cosa Nicolò abbia potuto cambiare nel conflitto. Un incontro spettacolare, il nome di un attore o un ulteriore passaggio interno da soli non lo coinvolgono. Nessun esito, potere, alleanza o soluzione del file obbligatori.

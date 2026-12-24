@@ -125,12 +125,15 @@ Il farmacista, sulla sessantina, capelli bianchi e occhiali, ha visto il foglio 
 | Mamma | `#A15046` | `#874239` |
 | Alessia | `#79B5AA` | `#A1CEC4` |
 
-## Sessione 5 in corso
+## Sessione 5 · chiusura del 24 dicembre, 17:49
 
-Martina usa Instagram via Wi-Fi sul Samsung di Nicolò. Alessia usa il proprio numero su WhatsApp e per le chiamate. Per il chiarimento, il passaggio e la diversa conoscenza dei genitori delle due famiglie consultare [relazioni](registri/RELAZIONI.md). In dialoghi a tre distinguere chi parla al telefono e chi si rivolge alla persona nella stanza.
+Martina ha usato Instagram via Wi-Fi sul Samsung di Nicolò e alle 17:31 ha confermato il trasferimento della SIM. Alessia usa il proprio numero su WhatsApp e per le chiamate. Per il chiarimento, il passaggio e la diversa conoscenza dei genitori delle due famiglie consultare [relazioni](registri/RELAZIONI.md). In dialoghi a tre distinguere chi parla al telefono e chi si rivolge alla persona nella stanza.
 
 - **Appuntato scelto Davide Moretti** (nome `#91A7C0`, battuta `#B0C1D5`). Sulla trentina, capelli rasati ai lati, occhiaie marcate. Conduce il colloquio nell'ufficio mobile, dà del lei e distingue impressioni e identificazioni. Non è il maresciallo della sera prima.
-- **Sergio.** Militare più anziano con occhiali, cognome e grado non stabiliti. Si occupa delle comunicazioni radio nell'ufficio mobile.
-- **Sergio** (nome `#A6B69B`, battuta `#BFCBB5`). Alle 16:17 circa esce per far controllare la pianta ai tecnici.
+- **Sergio.** Militare più anziano con occhiali, cognome e grado non stabiliti. Si occupa delle comunicazioni radio nell'ufficio mobile (nome `#A6B69B`, battuta `#BFCBB5`). Alle 16:17 circa esce per far controllare la pianta ai tecnici.
 - **Presidio, briefing.** Funzionario dei vigili del fuoco (nome `#C69565`, battuta `#D9B58D`), giornalista dal cappotto crema (nome `#AD93BE`, battuta `#C9AFD8`).
 - **Nonna paterna** (nome `#C599A5`, battuta `#DAB4BE`). Affettuosa, scherza con il figlio Giorgio e commenta la barba di Nicolò. Conosce la botta e i farmaci, ignora Segrate. Ospite nella vecchia camera del nipote per la Vigilia.
+
+- **Alessia.** Apprezza che Nicolò abbia confermato da lucido la disponibilità a contribuire. Preventivo atteso dal 28, nessun debito concordato. [Legami](registri/RELAZIONI.md).
+- **Martina.** Le pesa non ricordare bene i secondi dello scoppio. Conosce la confidenza sul guanto, ignora l'altro caso clinico. Ha inviato il file per tentare di recuperarlo.
+- **Sara.** Ha mantenuto la promessa della foto del buono e inviato il reel. Ignora i due viaggi a Segrate. Domenica 27 resta confermata.

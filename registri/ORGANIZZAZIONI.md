@@ -25,3 +25,9 @@ Nessuna organizzazione coinvolta alla chiusura della prima sessione. Nella secon
 - **Nadir.** Rizzi ha dichiarato i limiti del suo ruolo e trasmesso la stima di custodia in sede. Ventresca dispone degli elementi richiesti per valutare la trattativa. Nessuna offerta vincolante o accesso. Bellini conosce le richieste tecniche interne. Vedi E-014, E-015, E-017, E-023, E-025.
 - **Soccorsi.** Un ferito estratto dal sottosuolo e preso in carico (E-021), un secondo raggiunto dietro una porta (E-024). Il recupero del carabiniere della sera prima è distinto. Pubblica solo la prima estrazione delle due, senza nome. Ospedale e farmacia non divulgano il verbale ai genitori.
 - **S-01.** Il rappresentante della società e l'amministratore si rivolgono a destinatari diversi. Nessun mandato di accesso presunto, nessuna affiliazione con altri attori attribuita. [E-018 e seguito](EVENTI_AUTONOMI.md).
+
+## Chiusura Sessione 5 · 24 dicembre 2026, ore 17:49
+
+- **Nadir e interlocutori.** E-026, E-029, E-031. Bozza di copertura dei costi in cambio di una finestra di esclusiva sottoposta alla direzione. Chiesti chiarimenti. Nessun mandato, movimento del campione o accesso ai dati. Nicolò non sa della trattativa.
+- **Carabinieri.** Moretti ha il verbale firmato da Nicolò, il rapporto del maresciallo e immagini del negozio. Ha promesso di non dare personalmente nome e immagini alla stampa. Non conosce per questo la dinamica del filamento. Sergio ha portato la pianta ai tecnici.
+- **Presidio e Vigili del Fuoco.** Effetti recuperati e ritiro confermato per il cellulare. Due lavoratori in superficie, tre ancora da localizzare. Le discrepanze delle piante sono pubbliche. L'impiego del cingolato è in cronaca, il dettaglio di E-032 rimane riservato. Nessun dato sanitario riservato è stato diffuso.

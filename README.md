@@ -5,7 +5,7 @@ Repository di riferimento per una campagna narrativa Play by Chat ambientata in 
 ## Avvio rapido
 Leggere nell'ordine: 00_MASTER.md, 01_AMBIENTAZIONE.md, 02_NICOLO_FERRI.md, 03_REGOLE_DI_GIOCO.md, 04_NPG_E_DIALOGHI.md e 05_CONTINUITA.md.
 
-**Sessione 4 conclusa.** Per la Sessione 5 consultare [stato attuale](registri/STATO_ATTUALE.md), [cronologia](registri/CRONOLOGIA.md), [resoconto della Sessione 4](sessioni/SESSIONE_04.md), [schede dei PNG](04_NPG_E_DIALOGHI.md) e archivio Master. Ripresa il 24 dicembre 2026 alle 11:30 circa nel soggiorno di casa Ferri. Giorgio ha chiesto se Martina sappia della visita. Attendere il via e la risposta del giocatore.
+**Sessione 5 conclusa.** Per la Sessione 6 consultare [stato attuale](registri/STATO_ATTUALE.md), [cronologia](registri/CRONOLOGIA.md), [resoconto della Sessione 5](sessioni/SESSIONE_05.md), [schede dei PNG](04_NPG_E_DIALOGHI.md) e archivio Master. Ripresa il 24 dicembre 2026 alle 17:49, nella vecchia camera di Nicolò a casa Ferri. File copiato al computer, nessun tentativo di riparazione ancora effettuato. Attendere il via e la scelta del giocatore.
 
 **Dalla Sessione 5.** Applicare [regia dell'avventura](00_MASTER.md), [iniziativa dei PNG](04_NPG_E_DIALOGHI.md) e [ritmo, salti e incontri](11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md) (§§ 3.4, 5.4 e 7.4). Il testo completo da usare nel campo delle istruzioni del progetto è in [ISTRUZIONI_PROGETTO.md](ISTRUZIONI_PROGETTO.md). Non contiene retroscena.
 

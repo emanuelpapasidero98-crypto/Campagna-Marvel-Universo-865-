@@ -47,7 +47,7 @@ Non dedurre ulteriori relazioni o sentimenti oltre ai fatti confermati in 04_NPG
 - **10:07–10:11.** Sara «Buona Vigilia! 😊». Nicolò «hey buona vigilia! allora come va oggi?». Lei risponde «Bene dai 😂 stiamo facendo le prove per vedere se domani ci stiamo tutti a tavola» e «A quanto pare sono ancora abbastanza giovane per stare al tavolo dei bambini 🙃 Tu come stai?».
 - **11:08–11:10.** Nicolò «tutto bene...un piccolo incidente con le scale...ma dovresti vedere come sono messe loro eh....». Sara scherza sulle scale, chiede di una possibile frattura e della sera prima, propone una chiamata. Lui «certo...dammi cinque minuti e ti chiamo». Lei «Va beneee 😊». Telefonata effettuata.
 
-## Sessione 5 in corso · 24 dicembre 2026, 11:30–13:02
+## Sessione 5 · 24 dicembre 2026, 11:30–17:49
 
 ### Scambi e limiti delle conoscenze
 
@@ -84,3 +84,9 @@ Martina sa da Nicolò che lui pensa di essere stato sfiorato o toccato da un rag
 - **Martina, 16:35–16:40.** Nicolò rassicura Martina e le chiarisce di non aver raccontato ai medici che la luce lo avesse toccato. Ciò non nega l'accenno al raggio a Mariani. Martina osserva la mano offerta, nota miglioramento di temperatura e segni e si tranquillizza in parte. Riprendono a scherzare sulla vecchia storia di Mattia. Nessuna rivelazione ad Alessia o variazione significativa.
 
 - **17:26–17:35.** Alessia sente Martina scherzare sui cuoricini con Sara e le chiede chi sia. Nessuna confidenza di Nicolò ad Alessia in merito. La nonna paterna sa da Giorgio di una botta, vede la fascia e riceve rassicurazioni dal nipote. La madre sa che il telefono è stato recuperato e deve essere riparato. Nicolò adduce un impegno universitario per il tempo al computer. Nessun segnale di sfiducia o variazione significativa.
+
+### Chiusura · 17:49
+
+- **Martina.** Messaggio delle 17:31, SIM trasferita e Samsung funzionante. Ha chiesto di essere avvisata quando Nicolò proverà il recupero, anche il giorno successivo. Collaborazione e confidenza confermate. La prova in galleria non le dà conoscenza dell'esito sul computer.
+- **Sara.** Alle 15:48 scherza sul ruolo di Martina. Alle 17:08 annuncia di aver inviato su Instagram il reel della pianista e chiede se abbiano recuperato il telefono. Messaggi controllati alle 17:36, nessuna risposta giocata o visualizzazione del reel. Nessun aggiornamento sulla reale destinazione.
+- **Alessia.** Variazione di rispetto già notificata al presidio. Nessun secondo incremento per la ripetizione dell'offerta. Resta in sospeso la spesa effettiva.

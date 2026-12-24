@@ -58,6 +58,15 @@ Un segreto non deve essere rivelato solo perché è stato preparato. Le informaz
 
 ## 3. Stato della campagna
 
+### Chiusura Sessione 5 · 24 dicembre 2026, 17:49
+
+**Ripresa.** [Stato](registri/STATO_ATTUALE.md) · [Sessione 5](sessioni/SESSIONE_05.md). Attendere la scelta al computer. La copia è riuscita. Non anticipare né l'esito del recupero né la cena.
+
+1. **Origini.** E-031, bozza senza firma. Il giocatore ha avuto iniziativa e si è divertito, ma il conflitto centrale gli è rimasto distante. Vedi [dossier 09, § 11](09_PRIMO_ARCO_ORIGINI_NICOLO.md) per il primo canale plausibile, i suoi limiti e l'alternativa. Sono ipotesi future. Non attribuire a Nicolò un rifiuto mai giocato.
+2. **Segrate.** E-028 pubblico, E-030 percepito solo in parte, E-032 riservato. Nessun esito definitivo per i tre dispersi. Il recupero del video dipende dal metodo e dai dati effettivamente disponibili. Il filmato non ha ancora rivelato nulla a Nicolò.
+3. **Legami.** Martina conosce la confidenza sul guanto, Alessia no. Aumento di rispetto di Alessia già segnalato. Famiglia e Sara ignorano il coinvolgimento a Segrate. [Relazioni](registri/RELAZIONI.md).
+4. **Tiri.** [Nove esiti](registri/TIRI.md) registrati. Per S05-P01 disponibile solo il totale. Nessuna ripetizione. 15/20 HP, nessuna capacità nuova accertata.
+
 ### Chiusura Sessione 4 · 24 dicembre 2026, ore 11:30 circa
 
 **Ripresa.** [Stato](registri/STATO_ATTUALE.md) · [Sessione 4](sessioni/SESSIONE_04.md). Giorgio chiede se Martina sappia della visita e sia a casa. Nessuna risposta, telefonata, partenza o consegna giocata. Il giocatore ha segnalato un eccesso di quotidianità. Conservare il punto di scelta, usare i salti temporali già previsti e lasciare che siano le conseguenze a determinare cosa merita spazio. Nessun salto o nuovo evento effettuato durante il salvataggio.
@@ -103,7 +112,7 @@ Questa sezione distingue la storia che Nicolò sta vivendo dalle altre vicende c
 
 ### 4.1 Arco principale della campagna — le origini di Nicolò
 
-**Stato al 24 dicembre, ore 11:30 circa.** Attivo fuori scena, trattativa preliminare senza mandato. Stato operativo in 09_PRIMO_ARCO_ORIGINI_NICOLO.md, sezione 11.
+**Stato al 24 dicembre, ore 17:49.** Attivo fuori scena, richiesta di chiarimenti sulla bozza di esclusiva. Stato operativo in 09_PRIMO_ARCO_ORIGINI_NICOLO.md, sezione 11.
 
 Il primo arco narrativo riguarda le origini di Nicolò. Ha una propria situazione iniziale, uno sviluppo, un'escalation, un climax e una conclusione riconoscibile, come una storia completa. La preparazione del Master definisce attori, motivazioni, obiettivi, risorse, limiti, conflitti, posta in gioco, informazioni disponibili e conseguenze plausibili.
 
@@ -130,7 +139,7 @@ Le linee iniziali e il metodo per gli incontri emergenti sono raccolti in 10_SOT
 - S-02 — La frequenza che manca: filo narrativo mutante nel Nord Italia.
 - S-03 — Quello che il mare restituisce: possibile arco soprannaturale lungo la costa ligure.
 
-**Al 24 dicembre, 11:30.** S-01 attiva, S-02 e S-03 preparate. Nessun incontro di Nicolò con questi filoni. Consultare il dossier 10 e il registro E-018.
+**Al 24 dicembre, 17:49.** S-01 attiva, S-02 e S-03 preparate. Nessun incontro di Nicolò con questi filoni. Consultare il dossier 10 e il registro E-018.
 
 ### 4.4 Vicende autonome del mondo
 
@@ -156,7 +165,7 @@ Non compilare schede per ogni dettaglio quotidiano: approfondisci ciò che ha co
 
 ## 5. Organizzazioni e istituzioni
 
-**Sessione 4.** [Organizzazioni](registri/ORGANIZZAZIONI.md) e [azioni fino a E-025](registri/EVENTI_AUTONOMI.md). Pronto soccorso, farmacia, organizzazioni e stampa hanno informazioni differenti.
+**Sessione 5.** [Organizzazioni](registri/ORGANIZZAZIONI.md) e [azioni fino a E-032](registri/EVENTI_AUTONOMI.md). Distinguere il verbale, le conoscenze cliniche e le comunicazioni pubbliche.
 
 **Sessione 3.** Sviluppi delle organizzazioni in E-004–E-009. Distinguere comunicazioni pubbliche, soccorsi e informazioni cliniche.
 
@@ -291,6 +300,10 @@ Non ogni evento deve essere straordinario o collegato a una trama. La quotidiani
 | 09:50–10:33 | E-019–E-022 | Soccorsi e stampa | Contatto oltre la porta, primo ferito estratto. | Solo la parte riportata in E-022 pubblica. |
 | 10:41–11:14 | E-023, E-025 | Bellini, Rizzi, Ventresca | Stima disponibile. | Riservata. |
 | 10:54–11:30 | E-024 | Soccorsi | Seconda persona raggiunta, rientro in preparazione. | Riservata. |
+| 11:06–11:37 | E-027 | Area 04, Martina | Telefono localizzato in modo approssimativo, ritirato nel pomeriggio. | Privata. |
+| 11:57–12:17 | E-028 | Soccorritori | Seconda estrazione. | Pubblica. |
+| 12:26–17:23 | E-026, E-029, E-031 | Ventresca, Rizzi, direzione | Bozza di esclusiva e richiesta di chiarimenti. | Riservata. |
+| 13:20–17:34 | E-030, E-032 | Soccorritori, tecnici | Difficoltà di orientamento, ricognizione del ramo laterale. | Pubbliche le discrepanze e l'invio del mezzo, riservato il varco. |
 
 Aggiungere voci solo quando gli eventi sono stati effettivamente stabiliti nella continuity.
 
