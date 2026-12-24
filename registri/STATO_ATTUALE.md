@@ -1,10 +1,10 @@
 # Stato attuale · Sessione 5 in corso
 
-**Giovedì 24 dicembre 2026, ore 17:12 circa · Milano, in Golf con le sorelle.**
+**Giovedì 24 dicembre 2026, ore 17:35 circa · Milano, casa Ferri.**
 
 ## Punto di gioco
 
-Di ritorno da Segrate con Alessia alla guida. Prima dell'ultimo tratto Alessia chiede se lasciare Nicolò dai genitori o al monolocale. Risposta da giocare. Ha rinnovato l'offerta per la Fiat in caso di problemi con l'assicurazione. Nessuna cifra o ripartizione concordata. Martina ha inviato il filmato danneggiato come documento WhatsApp, ancora da scaricare. Il video di Pioltello rimane da guardare. Alessia ha confermato alle 14:36 di aver dato il numero ai carabinieri. Vedi cronologia per Elettroforniture Colombo. Le informazioni date ai suoi e a Sara riguardano il telefono smarrito. Ignorano la destinazione.
+Rientrato dai genitori per la cena delle 20, Nicolò ha salutato la nonna paterna e ha detto che deve occuparsi dell'università al computer. La madre lo chiamerà per cena. Nessuna attività informatica già svolta dopo il rientro. Ha rinnovato l'offerta per la Fiat in caso di problemi con l'assicurazione. Nessuna cifra o ripartizione concordata. Martina ha inviato il filmato danneggiato come documento WhatsApp, ancora da scaricare. Il video di Pioltello rimane da guardare. Alessia ha confermato alle 14:36 di aver dato il numero ai carabinieri. Vedi cronologia per Elettroforniture Colombo. Le informazioni date ai suoi e a Sara riguardano il telefono smarrito. Ignorano la destinazione.
 
 ## Nicolò · 15/20 HP
 
@@ -23,13 +23,13 @@ Di ritorno da Segrate con Alessia alla guida. Prima dell'ultimo tratto Alessia c
 | Nicolò | Ha visto il cilindro orizzontale squarciato, la massa azzurra e i frammenti in orbita. Non ha visto il cilindro volare. Il freddo ha preceduto la perdita del guanto. Filamento sul guanto già sfilato, contatto cutaneo incerto. Rinaldi recuperato vivo. Il secondo caso riferito da Mariani non è Rinaldi. Dalla stampa sa di due estrazioni e tre dispersi. Vedi [indizi](MISTERI_E_INDIZI.md) per Area 04, telecamera, ricerca e fonti. |
 | Mariani | Conosce i sintomi, il racconto della sala, di un possibile raggio e della perdita del guanto. Non sa come il filamento abbia raggiunto il guanto. |
 | Martina e Alessia | Martina era presente, ha visto i segni e sa di freddo e sensibilità attenuata. Non ha assistito al colloquio privato. Entrambe hanno ricevuto l'aggiornamento notturno. Martina ha raccontato ai suoi della presenza di Nicolò e ottenuto discrezione. Nicolò le ha descritto la luce dentro il cilindro, il possibile contatto con un raggio e il guanto accartocciato. Martina ignora i particolari riferiti a Mariani e l'altro caso. Alessia non ha sentito la confidenza. Alessia ha dato il recapito del ragazzo ai carabinieri col suo consenso. Nessun alibi concordato. Nessuna certezza sul recupero del video. |
-| Giorgio e madre | Versione della caduta dalle scale. Giorgio sa del pronto soccorso. Nicolò gli ha detto che alle 07:46 era già a casa, ma era ancora in osservazione. Sanno che uscirà con le sorelle. Ignorano la presenza a Segrate e la destinazione pomeridiana. Giorgio ha visto la foto del parcheggio e sa che Nicolò attribuisce a un guasto l'assenza del telefono di Martina. |
+| Giorgio e madre | Versione della caduta dalle scale. Giorgio sa del pronto soccorso. Nicolò gli ha detto che alle 07:46 era già a casa, ma era ancora in osservazione. Sanno che è uscito con le sorelle per il telefono e che è rientrato. Ignorano la presenza a Segrate in entrambe le occasioni. Giorgio ha visto la foto del parcheggio. Nicolò ha spiegato in famiglia che il telefono è stato trovato danneggiato e andrà riparato. |
 | Sara | Ha visto la fascia nel selfie e sentito la versione delle scale. Conosce la notizia pubblica e il progetto del prestito. Ignora la visita serale a Segrate, l'osservazione e le circostanze della perdita del telefono. |
 
 ## Impegni
 
-- **Oggi.** In Golf verso casa con Alessia alla guida. Rientro previsto entro le 20. Recuperati il cellulare e la borsa di Martina. Giorgio aveva previsto di prendere la nonna alle 17, nessun aggiornamento dato a Nicolò. Cena in quattro. La nonna dormirà nella vecchia camera di Nicolò. Alla proposta della madre di restare sul divano lui ha risposto «va bene va bene». Il piano precedente era rientrare al monolocale. Nessun pernottamento già avvenuto.
-- **Martina.** Telefono acceso con batteria esterna. Borsa recuperata da Alessia e riposta nella Golf, contenuto da verificare. Trasporto della Fiat 500 in officina previsto, preventivo non prima del 28 dicembre. SIM ancora da trasferire nel Samsung a casa.
+- **Oggi.** Rientrato dai genitori verso le 17:30. Recuperati il cellulare e la borsa di Martina. Giorgio è tornato con la nonna. Cena in quattro. La nonna dormirà nella vecchia camera di Nicolò. Alla proposta della madre di restare sul divano lui ha risposto «va bene va bene». Il piano precedente era rientrare al monolocale. Nessun pernottamento già avvenuto.
+- **Martina.** Telefono acceso con batteria esterna. Borsa recuperata da Alessia e riposta nella Golf, Martina vi ha ritrovato portafogli, chiavi e auricolari. Trasporto della Fiat 500 in officina previsto, preventivo non prima del 28 dicembre. SIM ancora da trasferire nel Samsung a casa.
 - **25–27 dicembre.** Pranzi dai genitori. Il 25 in sei, con nonna, zia Roberta e zio Paolo. Due pigiamoni scelti per i genitori.
 - **Domenica 27.** Sentirsi in mattinata. Prenotazione per due a nome di Sara alle 20:30, Alzaia Naviglio Grande. Se la spalla limita l'uscita, alternativa concordata delle pizze al monolocale. Nessuna disdetta. Chi paga resta aperto.
 - **Altri fili.** Sara ha mandato la foto del buono per San Siro e cercherà il video della pianista. Caffè promesso da Sara a Martina. Gruppo Procedura Civile, quesito di Luca e anteprima di Giulia invariati.

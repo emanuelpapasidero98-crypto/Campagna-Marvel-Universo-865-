@@ -133,3 +133,4 @@ Martina usa Instagram via Wi-Fi sul Samsung di Nicolò. Alessia usa il proprio n
 - **Sergio.** Militare più anziano con occhiali, cognome e grado non stabiliti. Si occupa delle comunicazioni radio nell'ufficio mobile.
 - **Sergio** (nome `#A6B69B`, battuta `#BFCBB5`). Alle 16:17 circa esce per far controllare la pianta ai tecnici.
 - **Presidio, briefing.** Funzionario dei vigili del fuoco (nome `#C69565`, battuta `#D9B58D`), giornalista dal cappotto crema (nome `#AD93BE`, battuta `#C9AFD8`).
+- **Nonna paterna** (nome `#C599A5`, battuta `#DAB4BE`). Affettuosa, scherza con il figlio Giorgio e commenta la barba di Nicolò. Conosce la botta e i farmaci, ignora Segrate. Ospite nella vecchia camera del nipote per la Vigilia.
