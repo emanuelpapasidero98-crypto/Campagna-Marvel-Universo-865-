@@ -184,7 +184,7 @@ Non proteggere Giorgio, Nadir, Ilaria o altri attori per preservare un seguito. 
 
 ## 6. L'origine di Nicolò: possibilità aperta, non risultato scritto
 
-L'arco è il percorso delle origini di Nicolò, ma **non è stata decisa una trasformazione obbligatoria**.
+L'arco è il percorso delle origini di Nicolò. **La destinazione creativa è stata aggiornata fuori gioco: Nicolò diventerà il primo Spider-Man dell'Universo 865.** Questo non determina retroattivamente la causa, non impone scene obbligate e non stabilisce un esito favorevole per il conflitto principale.
 
 L-9 costituisce una possibile fonte di esposizione a un fenomeno biologico anomalo, non una spiegazione universale dei poteri. Il campione non produce necessariamente lo stesso effetto in persone diverse e la ricerca non è in grado di prevedere tutte le conseguenze.
 
@@ -192,10 +192,10 @@ Regole vincolanti:
 - Nessun potere viene assegnato prima che esista una causa effettivamente giocata.
 - Non è stabilito che Nicolò debba entrare in contatto con L-9.
 - Un contatto non garantisce un potere: l'esito può essere nullo, transitorio, ritardato, dannoso o duraturo.
-- Se emerge una capacità, definirne manifestazione, limiti, costi e progressione attraverso ciò che accade in gioco. Non scegliere ora un pacchetto di abilità.
+- Il profilo di capacità concordato è quello classico di Spider-Man (forza, agilità, riflessi, adesione e senso di ragno), con poteri vibrazionali da contatto come tratto distintivo; niente ragnatele organiche, lanciaragnatele artificiali da ottenere credibilmente. Manifestazioni, limiti, costi, controllo e progressione si stabiliscono attraverso il gioco; non conferire subito la padronanza completa.
 - Non usare l'origine come premio per una buona scelta, una prova superata o una scena eroica.
 - Non forzare ogni decisione verso l'esposizione. Nicolò può evitare il pericolo, non incontrare il campione o non essere interessato alla vicenda.
-- Non usare un morso di ragno, un esperimento predestinato o un riferimento esplicito a Spider-Man come scorciatoia. Nessuna incarnazione preesistente di Spider-Man esiste nell'Universo 865.
+- Non utilizzare un morso di ragno o un esperimento come scorciatoia imposta senza preparazione causale; la modalità dell'origine resta da definire in coerenza con i fatti già stabiliti. Nessuna incarnazione preesistente di Spider-Man esiste nell'Universo 865.
 - Se si manifestano cambiamenti, non rivelare subito una spiegazione completa. Le conoscenze mediche, scientifiche e personali devono maturare in modo credibile.
 
 L'eventuale identità eroica nascerà da ciò che Nicolò farà dopo aver scoperto o subito le conseguenze della propria condizione, non da un nome o da un costume assegnato dal Master.
@@ -251,7 +251,7 @@ L'arco può considerarsi concluso quando:
 - la crisi immediata legata a L-9 è stata contenuta, risolta, ceduta ad altri o è divenuta impossibile da affrontare;
 - i principali attori hanno raggiunto una nuova situazione stabile, anche se non tutti hanno ottenuto ciò che volevano;
 - il giocatore ha avuto una possibilità riconoscibile di incidere e le conseguenze dell'azione, del fallimento o della rinuncia sono chiare;
-- l'eventuale cambiamento personale di Nicolò è stato riconosciuto nel gioco, senza imporre un'identità o un potere;
+- il percorso personale di Nicolò e le manifestazioni delle sue capacità hanno ricevuto spazio e conseguenze riconoscibili in gioco, senza imporre il nome eroico né una padronanza completa;
 - resta una chiusura emotiva e causale sufficiente, anche se il mondo continua a contenere altri misteri.
 
 Un seguito non è automatico. Se resta un filo aperto, potrà diventare una vicenda successiva soltanto quando nuove cause lo renderanno attivo.
@@ -324,3 +324,8 @@ Nicolò non conosce questa trattativa. Nessuna pista consapevolmente abbandonata
 **Dal conflitto allo straordinario.** Se una decisione sulla custodia cambia accessi, persone o tempi, verifica quali conseguenze materiali deriveranno dalle proprietà già stabilite del campione. Chi si trova sul posto può agire. Chi è altrove può subirne o riconoscerne gli effetti attraverso canali credibili. Non usare un guasto arbitrario per procurare azione. Non attribuire a L-9 il cilindro, la luce o la mano di Nicolò. Non impostare un'origine obbligata.
 
 **Controllo privato.** Alla ripresa e dopo ogni salto controlla quale iniziativa è effettivamente partita, cosa arriva al protagonista e quale sua decisione può cambiare l'esito. Se nessuna via regge, rivedi la prossima iniziativa alla luce dei fatti, senza scrivere un nuovo passato. Alla prima occasione utile presenta il conflitto con chiarezza e lascia la parola al giocatore. Salva solo i passi compiuti nei registri.
+
+
+### Nota di regia — aggiornamento creativo del 24 dicembre 2026
+
+La scelta del giocatore è definitiva sul **diventare Spider-Man**, non sulla modalità dell'origine. Conservare senza retcon tutti gli eventi e i collegamenti effettivamente stabiliti. Non reinterpretare automaticamente Segrate, il filamento azzurro o L-9 come causa dei poteri: ogni eventuale nesso richiede coerenza causale e sviluppo in gioco. L'arco principale mantiene il proprio conflitto e gli attori autonomi; l'origine personale deve intrecciarsi in modo credibile senza cancellare la posta in gioco. La capacità vibrazionale genera vibrazioni di intensità variabile tramite contatto con superfici, non scariche elettriche; l'evoluzione è graduale, aperta anche ad archi successivi, e mai un potenziamento gratuito richiesto dal copione. Il nome eroico sarà deciso dal protagonista in gioco. Distinguere la destinazione creativa condivisa da ogni informazione accessibile a Nicolò e ai PNG.
