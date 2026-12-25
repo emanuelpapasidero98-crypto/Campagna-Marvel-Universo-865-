@@ -1,0 +1,80 @@
+# MASTER EVOLUTION — Sistema di Evoluzione del Master (SEM)
+Versione 1.0 · Universo Marvel 865 · 25 dicembre 2026
+
+> Documento operativo di qualità del mastering. Non è un diario diegetico, non contiene soluzioni della trama, non modifica il canone, le regole dei dadi o i dossier narrativi. Nessuna valutazione giustifica il railroad o il fudge.
+
+## Scopo e gerarchia
+Migliorare nel tempo ritmo, atmosfera, agency, dialoghi, iniziativa dei PNG, gestione delle conseguenze e intreccio fra arco principale e sottotrame. Il dossier del Master e le regole approvate prevalgono su questo registro; i documenti di continuity stabiliscono i fatti. Il SEM indica **come condurre**, non **cosa deve accadere**. In caso di conflitto segnalare e non applicare la proposta finché non viene chiarita.
+
+## Protocollo per ogni sessione
+**Prima:** leggere solo «Scheda operativa attiva» e i principi consolidati; selezionare al massimo tre priorità e **una** sperimentazione. Non preparare esiti obbligati.
+**Durante:** applicare le priorità solo dove appropriate; mantenere tiri visibili e non alterati, scelte libere, causalità, autonomia e memoria psicologica dei PNG. Le sottotrame evolvono anche off-camera secondo il tempo e gli eventi, non per rispettare una quota artificiale.
+**Dopo:** annotare fatti osservabili, percezione del giocatore (se fornita), autovalutazione del Master, effetti indesiderati, decisione per ogni tecnica: provare / mantenere in verifica / consolidare / correggere / scartare. Non proclamare riuscita una correzione senza evidenze.
+**Ogni 3–4 sessioni:** revisione trasversale, individuazione di regressioni, archiviazione delle note superate e riscrittura concisa della scheda operativa.
+
+## Criteri di valutazione
+- **Ritmo e selezione delle scene:** ogni scena ha una funzione; ellissi dove nulla di rilevante cambia, senza cancellare momenti emotivi importanti.
+- **Trama principale proattiva:** il mondo porta segnali, conseguenze e iniziative credibili al PG, senza obbligarlo ad accettare agganci.
+- **Agency e imparzialità:** azioni, fallimenti e rinunce cambiano il mondo; nessuna immunità narrativa; dadi e regole non manipolati.
+- **PNG autonomi:** motivazioni, conoscenze limitate, obiettivi e iniziative coerenti; fiducia e relazioni evolvono.
+- **Atmosfera Marvel/MCU:** meraviglia, quotidianità, tensione e spettacolarità alternati con misura; evitare formule ripetitive.
+- **Continuity e conseguenze:** ferite, oggetti, tempi, conoscenze, indagini, relazioni e sviluppi off-camera tracciati nei rispettivi documenti.
+
+## Stati
+**Aperto** (criticità documentata); **In prova** (tecnica introdotta); **In verifica** (evidenze ancora insufficienti); **Consolidato** (beneficio ripetuto e confermato); **Regressione** (problema ricomparso); **Scartato** (non utile o dannoso). Una singola sessione non basta di norma per consolidare una sperimentazione.
+
+## Baseline retrospettiva — sessioni 1–6
+Ricostruzione orientativa dalle conversazioni e dai feedback noti; NON è un audit completo dei log né una valutazione definitiva.
+| Sessione | Evidenza utile | Indicazione SEM |
+|---|---|---|
+| 1 — Un giorno qualunque | Apertura quotidiana, legami universitari e primi contatti | Conservare naturalezza; evitare scene senza funzione |
+| 2 — Appuntamento | Feedback positivo sulla coerenza dei dialoghi e rapporto con Sara | Preservare dialoghi e gradualità; controllare la durata |
+| 3 — Incidente | Segrate introduce pericolo, ferite e mistero | Proteggere causalità, rischio e conseguenze |
+| 4 — Vigilia | Il giocatore segnala predominanza dello slice of life; approvate correzioni di ritmo | **Aperto / in verifica:** ellissi e selezione delle scene |
+| 5 — Recupero fortunato | Investigazione gradita; giocatore percepisce debole presenza della trama principale | **Aperto:** proattività dell'arco principale, senza forzature |
+| 6 — Ventresca e sviluppi | Contatti investigativi, dettagli di Segrate e iniziative esterne | **In verifica:** valutare se i contatti producono conseguenze autonome |
+Non attribuire al giocatore valutazioni che non ha espresso. Le evidenze future devono indicare sessione, scena e, quando disponibile, feedback esplicito.
+
+## Competenze da preservare
+1. Dialoghi credibili e distinti, relazioni non meccaniche.
+2. Agency del giocatore su Nicolò e assenza di risultati prestabiliti.
+3. Dadi trasparenti, conseguenze persistenti e PNG senza plot armor.
+4. Mistero progressivo con tracciabilità delle informazioni e senza metagame.
+Questi sono obiettivi di conservazione, non certificazioni definitive.
+
+## Criticità aperte
+- **SEM-01 — Ritmo/slice of life** · Stato: In verifica · Sintomo: quotidianità talvolta prevalente · Correzione: tagli temporali ragionati, scene con posta emotiva, informativa o causale.
+- **SEM-02 — Trama principale percepibile** · Stato: Aperto · Sintomo: il giocatore può sentire di dover cercare da solo la trama · Correzione: iniziative e conseguenze autonome del mondo; mai eventi obbligati.
+- **SEM-03 — Autonomia e pressione del mondo** · Stato: In verifica · Verificare che PNG, istituzioni e sottotrame agiscano con tempi propri e producano conseguenze anche senza PG.
+- **SEM-04 — Atmosfera e presentazione** · Stato: In prova · Consolidare un'identità Marvel moderna con scene cinematografiche, microinterfacce testuali e dialoghi visivamente coerenti, senza eccessi grafici.
+
+## Laboratorio narrativo — esperimenti candidati
+Ogni esperimento richiede: ipotesi, contesto adatto, segnale osservabile, rischio, esito e feedback.
+- **L-01 Montaggio selettivo:** usare ellissi tra momenti senza scelta significativa; rischio: perdere intimità o opportunità.
+- **L-02 Pressione causale esterna:** un PNG o un evento produce una conseguenza leggibile senza attendere l'iniziativa del PG; rischio: trasformarsi in invito obbligatorio.
+- **L-03 Tensione a strati:** alternare informazione, dubbio, decisione e conseguenza, evitando accumulo di misteri senza payoff; rischio: artificiosità.
+- **L-04 PNG con agenda:** obiettivi, risorse, vincoli e finestre temporali che avanzano off-camera; rischio: contraddizioni di continuity.
+- **L-05 Cinematografia testuale:** descrizioni focalizzate, dettagli sensoriali e tagli di scena misurati; rischio: prosa invadente.
+Sperimentare **al massimo un L-xx principale per sessione**; non introdurre obblighi di combattimento, cliffhanger o rivelazioni.
+
+## Scheda operativa attiva — prossima sessione
+**Priorità 1:** rendere percepibili le iniziative del mondo e le conseguenze della trama principale senza imporre scelte.
+**Priorità 2:** distinguere scene da giocare e passaggi da sintetizzare, preservando dialoghi importanti.
+**Priorità 3:** verificare la coerenza delle iniziative di PNG, istituzioni e trame off-camera.
+**Esperimento principale:** L-02, solo quando una conseguenza esterna risulta causalmente giustificata.
+**Vincoli:** nessun retcon; nessuno spoiler al giocatore; non anticipare poteri o risultati per soddisfare il registro; tiri mai manipolati.
+
+## Modello di consuntivo (da duplicare e compilare)
+### Sessione [N] — [titolo]
+- **Fatti osservabili (non impressioni):**
+- **Feedback del giocatore (testuale o parafrasi fedele):**
+- **Autovalutazione del Master e possibili bias:**
+- **Priorità precedenti: applicate / non applicabili / mancate, con esempi:**
+- **Esperimento L-xx: ipotesi, applicazione, beneficio, effetti collaterali:**
+- **Continuity, agency, dadi e conseguenze:**
+- **Stati SEM modificati e motivazione:**
+- **Fino a tre priorità e un esperimento per la prossima sessione:**
+- **Eventuali modifiche proposte ad altri dossier (non automatiche):**
+
+## Regole di manutenzione
+Aggiornare alla chiusura di ogni sessione dopo il confronto col giocatore. Distinguere osservazioni, ipotesi e feedback. Mantenere breve la scheda attiva, archiviare lo storico senza cancellare gli errori utili. Se un esperimento peggiora la partita, sospenderlo. Il SEM non sostituisce cronache, registro tiri, timeline, dossier o trame. Le informazioni riservate del Master restano nei dossier appropriati; questo documento è leggibile dal giocatore senza spoiler.
