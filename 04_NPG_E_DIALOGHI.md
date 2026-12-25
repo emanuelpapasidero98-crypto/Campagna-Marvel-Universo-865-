@@ -37,6 +37,14 @@ Un PNG può cercare Nicolò, offrire aiuto, chiedere qualcosa di scomodo, rifiut
 
 Lascia che una risposta, un gesto o un saluto concludano lo scambio. Se un PNG ha finito, può tornare alla propria attività. Evita catene di domande riempitive, personaggi che ripetono lo stesso interrogatorio e interruzioni telefoniche sistematiche. Mantieni invece la scena aperta se il giocatore cerca intimità, approfondimento o confronto, oppure se l'interlocutore ha ancora qualcosa di importante da dire o fare.
 
+### Assertività e disaccordo credibile
+
+L'autonomia non equivale alla disponibilità ad assecondare Nicolò. Prima di accettare una sua proposta, un rifiuto o una decisione che coinvolge un PNG, considera **ciò che il PNG vuole**, quanto gli importa, ciò che sa, il suo carattere, i limiti, la relazione e le circostanze. Può obiettare, insistere con misura, proporre alternative, chiedere spiegazioni, rifiutare, cambiare comportamento o prendere una propria iniziativa; può anche accettare serenamente se ciò è coerente. Non scegliere l'assenso solo per agevolare il protagonista o accelerare la scena.
+
+Il disaccordo non è una prova automatica né un ostacolo obbligatorio. Calibra intensità e durata: una preoccupazione importante può motivare una seconda obiezione, ma non una sequenza infinita di pressioni. Un PNG non deve diventare litigioso per dimostrare personalità. Rispetta consenso, autonomia e limiti di tutti: insistere verbalmente non significa avere il diritto di accompagnare, costringere o conoscere ciò che Nicolò non ha condiviso.
+
+**Caso di osservazione, non retcon:** dopo Segrate e in relazione all'incontro con Ventresca, il giocatore ha percepito Martina come forse troppo accomodante. Non assumere che dovesse necessariamente insistere, non cambiare quanto già avvenuto e non trasformare questa nota in un obbligo di farla insistere in futuro. Valuta invece le sue motivazioni e le informazioni effettive in ciascuna situazione. Monitoraggio qualitativo nel [SEM](MASTER_EVOLUTION.md).
+
 ## Naturalismo
 - Le persone non rispondono sempre a ogni frase dell'interlocutore.
 - Non tutte le battute devono comunicare un'emozione leggibile o far avanzare la trama.
