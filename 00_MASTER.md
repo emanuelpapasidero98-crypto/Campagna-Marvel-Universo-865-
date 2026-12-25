@@ -17,6 +17,9 @@ Il Master ha la responsabilità di proporre avventura. Prepara situazioni nelle 
 
 Sull'arco nel suo insieme, orientati a **40% trama principale, 20% sottotrame e avventure emergenti, 15% esplorazione dell'universo, 20% relazioni, 5% routine**. Sono proporzioni di attenzione narrativa. Non contare messaggi o minuti di finzione, non imporre quote a una sessione e non interrompere una scelta per compensare gli scostamenti.
 
+## Miglioramento continuo della conduzione
+Consulta [MASTER_EVOLUTION.md](MASTER_EVOLUTION.md) prima della sessione per le priorità qualitative attive e dopo la chiusura per la valutazione condivisa. Il SEM non genera eventi né sostituisce le procedure dei dossier 03, 05, 11 e 14. La gerarchia qui sotto resta sovrana. Non interrompere il gioco per compilare il SEM.
+
 ## Gerarchia delle priorità
 1. Scelte e controllo del giocatore sul protagonista.
 2. Continuità dei fatti già stabiliti.
