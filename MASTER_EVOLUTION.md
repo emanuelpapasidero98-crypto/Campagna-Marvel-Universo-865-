@@ -28,7 +28,7 @@ Migliorare nel tempo ritmo, atmosfera, agency, dialoghi, iniziativa dei PNG, ges
 - **Ritmo e selezione delle scene:** ogni scena ha una funzione; ellissi dove nulla di rilevante cambia, senza cancellare momenti emotivi importanti.
 - **Trama principale proattiva:** il mondo porta segnali, conseguenze e iniziative credibili al PG, senza obbligarlo ad accettare agganci.
 - **Agency e imparzialità:** azioni, fallimenti e rinunce cambiano il mondo; nessuna immunità narrativa; dadi e regole non manipolati.
-- **PNG autonomi:** motivazioni, conoscenze limitate, obiettivi e iniziative coerenti; fiducia e relazioni evolvono.
+- **PNG autonomi e assertivi:** motivazioni, conoscenze limitate, obiettivi e iniziative coerenti; verificare assensi, disaccordi e rifiuti motivati, senza obbligare al conflitto; fiducia e relazioni evolvono.
 - **Atmosfera Marvel/MCU:** meraviglia, quotidianità, tensione e spettacolarità alternati con misura; evitare formule ripetitive.
 - **Continuity e conseguenze:** ferite, oggetti, tempi, conoscenze, indagini, relazioni e sviluppi off-camera tracciati nei rispettivi documenti.
 
@@ -58,6 +58,7 @@ Questi sono obiettivi di conservazione, non certificazioni definitive.
 - **SEM-01 — Ritmo/slice of life** · Stato: In verifica · Sintomo: quotidianità talvolta prevalente · Correzione: tagli temporali ragionati, scene con posta emotiva, informativa o causale.
 - **SEM-02 — Trama principale percepibile** · Stato: Aperto · Sintomo: il giocatore può sentire di dover cercare da solo la trama · Correzione: iniziative e conseguenze autonome del mondo; mai eventi obbligati.
 - **SEM-03 — Autonomia e pressione del mondo** · Stato: In verifica · Verificare che PNG, istituzioni e sottotrame agiscano con tempi propri e producano conseguenze anche senza PG.
+- **SEM-05 — Eccessiva accondiscendenza dei PNG** · Stato: Aperto (segnalazione del giocatore, da verificare) · Osservazione: in alcune interazioni i PNG sembrano accettare troppo facilmente le scelte di Nicolò; esempio percepito: Martina rispetto all'incontro con Ventresca. Non è accertato che quella singola reazione fosse incoerente. Verificare che ogni assenso o dissenso nasca da motivazioni, conoscenze, relazione e posta in gioco; evitare sia il consenso di comodo sia il conflitto artificiale. Nessun retcon.
 - **SEM-04 — Atmosfera e presentazione** · Stato: In prova · Consolidare un'identità Marvel moderna con scene cinematografiche, microinterfacce testuali e dialoghi visivamente coerenti, senza eccessi grafici.
 
 ## Laboratorio narrativo — esperimenti candidati
@@ -66,13 +67,14 @@ Ogni esperimento richiede: ipotesi, contesto adatto, segnale osservabile, rischi
 - **L-02 Pressione causale esterna:** un PNG o un evento produce una conseguenza leggibile senza attendere l'iniziativa del PG; rischio: trasformarsi in invito obbligatorio.
 - **L-03 Tensione a strati:** alternare informazione, dubbio, decisione e conseguenza, evitando accumulo di misteri senza payoff; rischio: artificiosità.
 - **L-04 PNG con agenda:** obiettivi, risorse, vincoli e finestre temporali che avanzano off-camera; rischio: contraddizioni di continuity.
+- **L-06 Assertività naturale dei PNG:** osservare se assenso, obiezione, insistenza o rifiuto riflettono interessi e carattere; rischio: opposizione artificiale. Candidato per una sessione successiva, senza sostituire automaticamente L-02.
 - **L-05 Cinematografia testuale:** descrizioni focalizzate, dettagli sensoriali e tagli di scena misurati; rischio: prosa invadente.
 Sperimentare **al massimo un L-xx principale per sessione**; non introdurre obblighi di combattimento, cliffhanger o rivelazioni.
 
 ## Scheda operativa attiva — prossima sessione
 **Priorità 1:** rendere percepibili le iniziative del mondo e le conseguenze della trama principale senza imporre scelte.
 **Priorità 2:** distinguere scene da giocare e passaggi da sintetizzare, preservando dialoghi importanti.
-**Priorità 3:** verificare la coerenza delle iniziative di PNG, istituzioni e trame off-camera.
+**Priorità 3:** verificare iniziative e assertività credibile dei PNG, oltre alle azioni di istituzioni e trame off-camera; monitorare SEM-05 senza imporre contrasti.
 **Esperimento principale:** L-02, solo nella presentazione di una conseguenza esterna già maturata secondo il dossier 11. Non generare un evento aggiuntivo, non ignorare un tiro di quiete.
 **Vincoli:** nessun retcon; nessuno spoiler al giocatore; non anticipare poteri o risultati per soddisfare il registro; tiri mai manipolati.
 
