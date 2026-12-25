@@ -25,6 +25,7 @@ Leggere nell'ordine: 00_MASTER.md, 01_AMBIENTAZIONE.md, 02_NICOLO_FERRI.md, 03_R
 - 12_INTERFACCE_IMMERSIVE.md — stile grafico ibrido MCU + fumetto moderno e interfacce diegetiche interattive.
 - 13_ATMOSFERA_MARVEL_865.md — Milano, cultura, voci, meraviglia e conseguenze del sovrumano.
 - 14_ARCHITETTURA_NARRATIVA.md — archi proattivi centrati su Nicolò, coralità e libertà di risposta.
+- MASTER_EVOLUTION.md — sistema di valutazione e sperimentazione del Master, subordinato alle regole e ai dossier canonici.
 - registri/ — stato vivo della campagna e [registro dei tiri](registri/TIRI.md).
 - sessioni/ — resoconti delle sessioni concluse.
 - modelli/ — modelli vuoti da duplicare quando servono.
