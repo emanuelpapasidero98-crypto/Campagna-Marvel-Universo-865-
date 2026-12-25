@@ -1,40 +1,42 @@
-# Stato attuale · Sessione 5 conclusa
+# Stato attuale · Sessione 6 conclusa
 
-**Giovedì 24 dicembre 2026, ore 17:49 · Milano, vecchia camera di Nicolò a casa dei genitori.**
+**Sabato 26 dicembre 2026, ore 11:24 · Milano, Porta Nuova, piazzale della Torre Bellavista.**
 
-## Ripresa della Sessione 6
+## Ripresa della Sessione 7
 
-Nicolò è al computer. Ha scaricato il documento WhatsApp di Martina e trasferito via USB **VID_20261223_2228.mp4** (86,4 MB). Anteprima, durata, risoluzione e frequenza dei fotogrammi non disponibili. VLC installato ma non ancora provato. Untrunc e servizi online emersi nella ricerca, nessun programma nuovo installato, nessun invio esterno. Non risulta acquisito un video di riferimento.
+Nicolò è uscito dall'incontro al quattordicesimo piano di Ventresca & Associati. Ha la cartellina blu sotto il braccio destro. Si è congedato da Ventresca. Piazzale animato, sole, neve residua. Il telefono vibra. Le due notifiche sono visibili.
 
-**La prossima azione spetta al giocatore.** Nessun tiro pendente. Il fallimento nella galleria del telefono non determina l'esito di un metodo diverso sul computer. Non avviare il recupero o la riproduzione senza una dichiarazione. La madre chiamerà per cena verso le 20. Nessun salto automatico.
+- **Martina, 11:24.** «Allora? Ti ha già inscatolato insieme agli altri tonni? 🐟»
+- **Sara, 11:13.** «Disdetto il ristorante! Domani sera sono ufficialmente nelle tue mani 😌❤️»
 
-## Nicolò · 15/20 HP
+**La prossima azione spetta al giocatore.** Non ha ancora risposto né scelto dove andare. Nessun tiro pendente. Nessun salto automatico a casa o a lunedì. L'incontro è terminato. Nessun sopralluogo a Segrate concordato con Ventresca.
 
-- All'apertura della Sessione 4 sono stati ricostruiti 5 HP di danno complessivo per l'urto in S03-01. Nessun nuovo danno o recupero numerico nelle sessioni 4 e 5. Nessuna capacità straordinaria dimostrata.
-- **Sinistra.** Spalla gonfia e dolente, livido sul tratto superiore del braccio. Fascia reggibraccio applicata da Elena, rimessa dopo la doccia. Mano libera, movimenti della spalla limitati e dolorosi. Radiografia senza fratture o lussazioni. TAC senza lesioni acute. Perdita di coscienza iniziale incerta. Nessun disturbo alla testa riferito al controllo del mattino.
-- **Destra.** Mano mobile e utilizzabile. Tre segni ramificati appena visibili. Freddo molto attenuato, pressione e puntura distinguibili alle dimissioni, residuo intorpidimento sul dorso. Un solo episodio di formicolio durante la visita di Riva. Nessuna causa accertata. Dimesso alle 07:52, da ricontrollare se il disturbo persiste.
-- **Oggetti.** Cappotto tolto dopo il rientro, fitta transitoria alla spalla. Nessun nuovo danno. Chiavi, portafogli, telefono personale funzionante con pellicola crepata in alto a destra, suoneria riattivata alle 11:04. Batteria attuale ignota. Il 43% era la lettura delle 22:47 del 23. Giubbotto sporco al monolocale, guanto destro perso.
-- **Farmacia.** Sacchetto con verbale e due confezioni annotate dal farmacista. Medicinali per la spalla assunti poco prima delle 15:26. Nomi e dosi non fissati. Verbale con arrivo in ambulanza il 23 alle 23:06 e dimissioni il 24 alle 07:52. I genitori non lo hanno letto.
-- **Samsung di riserva.** Prestato a Martina con caricatore e scatola. Instagram attivo via Wi-Fi. SIM inserita da Martina e funzionamento confermato alle 17:31. Codice ricordato, vecchi dati conservati, caricatore disponibile. Distinto dal telefono di Nicolò e da quello recuperato di Martina.
-- **Spese note.** 10,80 € per le colazioni e 17,40 € con carta in farmacia. Importi dei trasporti e saldo ignoti. Nessun pagamento per l'auto.
+## Salute e oggetti · 17/20 HP
+
+- 15/20 all'inizio. +1 dopo il riposo fra il 24 e il 25 sul divano, +1 tra il 25 e il 26 al monolocale. Nessun nuovo danno. Spalla **sinistra** ancora in fascia, gonfiore diminuito, ematoma in evoluzione, dolore modesto a riposo e limitazioni con movimenti ampi. Fitta transitoria abbracciando il padre. Nessuna frattura o lussazione rilevata. Radiografia e TAC, dimissioni il 24 alle 07:52. Possibile breve perdita di coscienza non confermata.
+- **Mano destra** mobile e calda, sensibilità quasi normale, tre ramificazioni sul dorso appena visibili presso la base dell'indice. Nessuna capacità dimostrata. Causa ignota. Freddo prima che il guanto si sfilasse, filamento sul guanto già sfilato. Contatto cutaneo incerto. Controllo se il disturbo persiste.
+- Medicine per la spalla assunte il 24 prima delle 15:26, mattina e sera del 25 e mattina del 26. Nomi e dosi mai fissati. Verbale sanitario non letto dai genitori.
+- Indossa il cappotto e ha telefono personale funzionante con pellicola crepata, chiavi, portafogli, foto del disegno, copie dei documenti firmati e fascicolo riservato. Batteria ignota. **Foglio originale lasciato sulla scrivania del monolocale**. Lì anche giubbotto sporco, busta della nonna ancora chiusa e tazzine. Guanto destro perso a Segrate.
+- Samsung di riserva con SIM di Martina in prestito a lei. L'originale del filmato è sul telefono di Martina recuperato. Copie di lavoro al PC dai genitori. Vedi [indizi](MISTERI_E_INDIZI.md).
+- Spese certe 10,80 € di colazioni e 17,40 € in farmacia. Trasporti e saldo ignoti. Nessun rimborso auto, introito da lavoro o contenuto della busta conteggiato.
+
+## Agenda e decisioni aperte
+
+| Quando | Impegni |
+|---|---|
+| Oggi, 26 | Pomeriggio libero. Ha parlato di studiare e sistemare il monolocale. **Cena e pernottamento dai genitori** al posto del pranzo. La madre ha ricordato il pigiama. Non risulta preso. |
+| Domenica 27 | Pranzo dai genitori ancora previsto. Sentirsi con Sara in mattinata. Cena leggera al monolocale, Sara porta il dolce, Nicolò si occupa del resto. Film *La mummia* con Brendan Fraser. Ristorante disdetto, nessuna caparra. Le 20:30 erano l'orario del ristorante, orario a casa da concordare. |
+| Lunedì 28 | **Prova firmata, 09:00–16:00 indicative, 100 € lordi**. Ingegnere Lorenzo Bassi, Residenze Aurora a Lambrate. Leggere il fascicolo, assistere al sopralluogo e redigere una relazione preliminare. Nessun lavoro manuale. Riservatezza su clienti, informazioni aziendali e materiale. Bassi ha ricevuto il numero di Nicolò. Luogo di ritrovo esatto e istruzioni operative da comunicare. Nessuna sua chiamata già giocata. |
+| Dopo le feste | Preventivo Fiat 500 non prima del 28. Alessia intende contattare Ventresca dopo Santo Stefano. Offerta di contribuire rinnovata, nessuna somma decisa. Pizza con Giorgio senza data. |
+
+**Lavoro continuativo solo prospettato** per circa 15 ore settimanali, in parte da casa, 800 € lordi al mese. Nessuna assunzione garantita. Il fascicolo non è ancora stato studiato per intero. Ruolo di supporto, nessun accesso automatico ad altri progetti. Valenti non ancora contattata. La sigla «…R-27» e il simbolo non sono identificati. Restano da vedere il reel della pianista e il filmato di Pioltello al secondo 48. Caffè fra Sara e Martina ancora aperto.
 
 ## Chi sa cosa
 
-| Persona | Limite attuale |
-|---|---|
-| Nicolò | Ha visto il cilindro orizzontale squarciato, la massa azzurra e i frammenti in orbita. Non ha visto il cilindro volare. Il freddo ha preceduto la perdita del guanto. Filamento sul guanto già sfilato, contatto cutaneo incerto. Rinaldi recuperato vivo, Moretti riferisce fratture e prospettive favorevoli. Il secondo caso riferito da Mariani non è Rinaldi. Dalla stampa sa di due estrazioni e tre dispersi. Moretti ha confermato che l'uomo con la gamba bloccata è stato il primo estratto. Ha firmato il verbale e chiesto discrezione. Il funzionario ha confermato che alcuni locali mancano nella documentazione. Vedi [indizi](MISTERI_E_INDIZI.md) per Area 04, telecamera, ricerca e fonti. |
-| Mariani | Conosce i sintomi, il racconto della sala, di un possibile raggio e della perdita del guanto. Non sa come il filamento abbia raggiunto il guanto. |
-| Martina e Alessia | Martina era presente, ha visto i segni e sa di freddo e sensibilità attenuata. Non ha assistito al colloquio privato. Entrambe hanno ricevuto l'aggiornamento notturno. Martina ha raccontato ai suoi della presenza di Nicolò e ottenuto discrezione. Nicolò le ha descritto la luce dentro il cilindro, il possibile contatto con un raggio e il guanto accartocciato. Martina ignora i particolari riferiti a Mariani e l'altro caso. Alessia non ha sentito la confidenza. Alessia ha dato il recapito del ragazzo ai carabinieri col suo consenso. Nessun alibi concordato. Nessuna certezza sul recupero del video. |
-| Giorgio e madre | Versione della caduta dalle scale. Giorgio sa del pronto soccorso. Nicolò gli ha detto che alle 07:46 era già a casa, ma era ancora in osservazione. Sanno che è uscito con le sorelle per il telefono e che è rientrato. Ignorano la presenza a Segrate in entrambe le occasioni. Giorgio ha visto la foto del parcheggio. Nicolò ha spiegato in famiglia che il telefono è stato trovato danneggiato e andrà riparato. |
-| Moretti | Conosce la testimonianza e quanto riportato dal maresciallo. Nicolò ha riferito gli esami e la mano fredda, senza raccontargli del filamento. Moretti ha promesso discrezione a titolo personale. |
-| Sara | Ha visto la fascia nel selfie e sentito la versione delle scale. Sa del prestito e della ricerca del telefono. Ignora la visita serale a Segrate, l'osservazione e le circostanze della perdita del telefono. |
+- **Nicolò.** Percezioni e fonti in [Misteri e indizi](MISTERI_E_INDIZI.md). Ultimo bilancio noto a Segrate, tre estratti, una quarta persona raggiunta, una da localizzare. Rinaldi, carabiniere recuperato vivo con fratture, è distinto dai cinque e dal secondo caso clinico.
+- **Ventresca.** Ha nome e cognome dati di persona, numero, dati d'incarico, testimonianza, schizzo fotografato e racconto sulla mano. Il tiro sociale ha lasciato dubbi. Non sa della confidenza a Martina, del video recuperato o del suo contenuto. Discrezione sulla mano e autonomia di contatto con Valenti promesse.
+- **Martina.** Presente a Segrate, conosce segni, guanto, luce, menzogna ai genitori, sigla e incontro allo studio. Ignora l'altro caso e il colloquio privato appena terminato. Vuole essere consultata prima di un eventuale invio del filmato al privato. **Alessia** ha visto il pezzo dei finestrini, non ha sentito la confidenza sulla mano. Nessuna intesa per un alibi.
+- **Famiglia e Sara.** Conservano la versione delle scale. Giorgio sa del PS, ignora i due viaggi a Segrate e la discrepanza dell'orario di uscita. Ha visto la foto del parcheggio. Sa di un incontro con «colleghi». Sara conosce il selfie con la fascia e il recupero del telefono. Nessuno di loro è stato informato del nuovo incarico.
+- **Mariani e Moretti.** Alla prima Nicolò ha accennato al raggio e al guanto perso, senza descriverne l'impatto. A Moretti ha detto degli esami e del freddo, tacendo il filamento. Il materiale è arrivato ai carabinieri tramite Martina. Nessuna consultazione personale di Moretti accertata.
 
-## Impegni
-
-- **Oggi.** Rientrato dai genitori verso le 17:30. Recuperati il cellulare e la borsa di Martina. Giorgio è tornato con la nonna. Cena in quattro alle 20. La nonna dormirà nella vecchia camera di Nicolò. Alla proposta della madre di restare sul divano lui ha risposto «va bene va bene». Il piano precedente era rientrare al monolocale. Nessun pernottamento già avvenuto.
-- **Martina.** Al presidio ha riacceso il proprio telefono con una batteria esterna. Borsa recuperata da Alessia e riposta nella Golf, Martina vi ha ritrovato portafogli, chiavi e auricolari. Trasporto della Fiat 500 in officina previsto, preventivo non prima del 28 dicembre. Rinnovata offerta di contribuire alle spese, nessuna somma concordata. Martina ha chiesto di essere avvisata quando Nicolò proverà il recupero.
-- **25–27 dicembre.** Pranzi dai genitori. Il 25 in sei, con nonna, zia Roberta e zio Paolo. Due pigiamoni scelti per i genitori.
-- **Domenica 27.** Sentirsi in mattinata. Prenotazione per due a nome di Sara alle 20:30, Alzaia Naviglio Grande. Se la spalla limita l'uscita, alternativa concordata delle pizze al monolocale. Nessuna disdetta. Chi paga resta aperto.
-- **Altri fili.** Sara ha mandato la foto del buono per San Siro e il reel della pianista. Restano da vedere il reel e il video di Pioltello, segnalazione di Martina al secondo 48. Sara ha chiesto se il telefono sia stato recuperato, nessuna risposta ancora giocata. Caffè promesso da Sara a Martina. Gruppo Procedura Civile, quesito di Luca e anteprima di Giulia invariati.
-
-[Resoconto precedente](../sessioni/SESSIONE_05.md) · [Cronologia](CRONOLOGIA.md) · [Relazioni](RELAZIONI.md) · [Schede e colori](../04_NPG_E_DIALOGHI.md) · [Tiri](TIRI.md)
+[Sessione 6](../sessioni/SESSIONE_06.md) · [Cronologia](CRONOLOGIA.md) · [Relazioni](RELAZIONI.md) · [Schede e colori](../04_NPG_E_DIALOGHI.md) · [Tiri](TIRI.md)

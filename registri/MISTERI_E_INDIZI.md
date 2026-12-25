@@ -68,3 +68,31 @@ Non sono emersi elementi che colleghino l'incidente al dossier 09, all'operaio v
 La copia via USB è riuscita. Il PC mostra 86,4 MB e non legge metadati audiovisivi né anteprima. Restano ignoti i dati effettivamente decodificabili, compreso l'audio. La ricerca suggerisce un confronto con una registrazione integra dello stesso dispositivo. Nessun file campione disponibile confermato. Nessuna correlazione dimostrata fra Segrate, Pioltello, il reel non ancora visionato e gli altri fenomeni. Lo spettacolo della balena e la protesi osservata al rientro restano eventi di ambiente.
 
 Moretti ha riconosciuto di non saper identificare l'attrezzatura. Nella fotografia dello squarcio l'interno è buio. L'assenza di luce al momento della foto non prova che il cilindro fosse vuoto. La conferma delle discrepanze nella documentazione non identifica autori, finalità né contenuto delle stanze.
+
+## Sessione 6 · Quadro noto a Nicolò al 26 dicembre, ore 11:24
+
+### Materiale video e audio di Segrate
+
+- Originale VID_20261223_2228.mp4, 86,4 MB, sul telefono recuperato di Martina. Copia di lavoro sul PC dai Ferri. VLC si ferma a 14 s. VID_20261218_1843.mp4, 18,7 MB, gatto di Antonella, campione dello stesso dispositivo. Untrunc genera VID_20261223_2228_fixed.mp4, sempre 14 s. FrameRescue separa i frammenti. Recupero pieno nei limiti del supporto, con lacune e senza sincronizzazione certificata.
+- **Recovered_Video_01.mp4, 14 s.** Flash, vetro, guanto alla catena, oggetti leggeri che si alzano, avvertimento di Martina, finestrino integro, grido di Nicolò. Nella vetrina i piedi di entrambi sollevati, poi crepe e distorsione.
+- **Recovered_Video_02.mp4, 9 s.** Due urti, visuale di traverso da terra. Attorno a 00:17 i finestrini laterali della 500 esplodono verso l'esterno quando i due sono già a terra. A 00:20 risalgono vetri e polvere, si apre la fenditura azzurra. A 00:24 circa Martina tocca lo zigomo e il bavero di Nicolò. Nessuna inquadratura della sala.
+- **Recovered_Audio.aac, 31 s.** Rumore crescente prima dell'onda. Martina chiama Nicolò senza che ciò provi lo svenimento. Rumore metallico, voce «…GIÙ! SONO SCESI GIÙ!», seconda voce «…la scala…». Provenienza, identità, destinazione e soggetti ignoti. Non attribuire la localizzazione dei superstiti all'audio.
+- I tre file sono arrivati a Martina e poi ai carabinieri. Alessia ha visto il pezzo dell'auto. Nessuna cessione a Gatti o Ventresca. La telecamera Colombo si ferma prima dell'esplosione. La dashcam delle 11:06 riguarda il primo evento.
+
+### Ricordo recuperato e confronto
+
+- **S06-P04.** Nella seconda foto di Moretti, a sinistra sul cilindro sopra una fascia metallica, stencil biancastro parzialmente distrutto «…R-27». Subito a sinistra tre trapezi attorno a uno spazio esagonale, uno parzialmente cancellato. La sera, bagliore sulla zona. Disegno approssimativo sul retro di appunti, lasciato al monolocale. Solo la fotografia dello schizzo è stata trasmessa al privato.
+- Immagine di catalogo ricevuta il 25 alle 21:16. Trapezi uniti da un anello esterno, sigla non confermata. Nessuna identificazione di fabbricante, modello o contenuto. Nicolò ha detto che lo squarcio **sembrava** aperto dall'interno. Dinamica ignota.
+- **Modello Ventresca, 26.** Risultano 18,6 m fra il punto indicato e il muro perimetrale, misura del modello, non rilievo fisico. Sala assente dalle piante esibite del 1998 e 2016. Ipotesi di estensione sotto strada pubblica. Il volume sotterraneo e il cilindro di 6,5 m sono ricostruzioni. Passerelle, tubi, cavi, luci rosse e porta deformata ricordati, posizioni non misurate.
+- Sette scenari non riproducono l'intero quadro secondo Ventresca. Nicolò ne vede due. Un'esplosione radiale proietta l'Opel nella direzione sbagliata, un cedimento non spiega il sollevamento anticipato. La regolazione manuale del software prova solo che si può imitare l'effetto. Accumulo e rilascio sono ipotesi di Nicolò. Nessun veicolo visto fluttuare nella fase iniziale.
+- Il freddo precedette la perdita del guanto. Filamento sul guanto, pelle non verificata. Mariani riferì un soccorritore con striature all'avambraccio e freddo, diverso da Rinaldi. Nicolò ha detto a Ventresca che si trattava di un soccorritore, senza identificarlo. Valenti è solo un recapito.
+
+### Studio e ricerca
+
+Nicolò ha visto il nome Tommaso Rizzi e sentito Ventresca chiedergli di parlare con la dottoressa Bellini per ottenere una valutazione indipendente. Conosce l'oggetto generale, custodia, esclusiva, medicina rigenerativa e connessioni nervose. Ignora ragione sociale, dettagli riservati e contenuto dell'altra parte della telefonata. Ventresca dichiara di non conoscere legami con Segrate. Secondo Ventresca il filmato di Anversa del 17 febbraio 2023 mostra la prima manifestazione di un magazziniere mutante di 22 anni. Parete e travi si deformano, il camion scivola senza rotazione delle ruote. Ventresca riferisce undici milioni di danni, di averlo incontrato e che il ragazzo temeva di fare male alla figlia di otto mesi. Gli esempi non sono prove. Il drone sanitario visto dal vivo è distinto. L'indice 2022–25 elenca Anversa, Lione, Verona, Rotterdam e Milano, senza dimostrare nessi con altre notizie.
+
+### Residenze Aurora · Lambrate
+
+Materiale riservato mostrato il 26. Secondo il fascicolo e Ventresca il 19 dicembre poco dopo le 08 crollano parte della facciata e due balconi del quinto piano di un edificio di otto. Una commessa di 24 anni residente al terzo è fotografata sospesa tra quarto e quinto piano con macerie su una superficie trasparente iridescente. In un'altra immagine è sul marciapiede con sangue dal naso, coperta e sanitari.
+
+La costruttrice attribuisce il cedimento all'uso dei poteri nell'appartamento. La ragazza riferisce di aver sentito il boato mentre faceva colazione e di essere intervenuta dopo. Le fotografie non stabiliscono l'ordine causale. Nicolò propone testimonianze separate, ricerca di riprese e origine del rumore. Il boato ricordato a Segrate non dimostra un nesso. Nessuna prova sulla responsabilità della ragazza, nessun incontro diretto ancora avvenuto.

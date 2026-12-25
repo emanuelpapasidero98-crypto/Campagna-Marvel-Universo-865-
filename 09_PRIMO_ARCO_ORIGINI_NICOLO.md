@@ -8,7 +8,7 @@
 ## 1. Stato e funzione dell'arco
 
 **Tipo:** primo arco principale della campagna; storia delle origini di Nicolò.  
-**Stato alla fine della Sessione 5, 24 dicembre 2026, 17:49.** Bozza di esclusiva in esame. Nessun ingresso consapevole di Nicolò nel conflitto. Dettagli al § 11.
+**Stato alla fine della Sessione 6, 26 dicembre 2026, 11:24.** Nicolò ha inciso sulla valutazione di Ventresca. Trattativa aperta, accesso indipendente richiesto. Vedi § 11.
 **Area di riferimento:** Milano e hinterland lombardo, con possibili ricadute altrove soltanto se causate dagli sviluppi.  
 **Tono:** thriller urbano e umano che si apre progressivamente al sovrumano; alternanza di quotidianità, indagine, tensione, pericolo e meraviglia.  
 **Tema centrale:** responsabilità in una situazione in cui la verità è incompleta, il rischio è reale e le persone hanno interessi incompatibili.
@@ -329,3 +329,9 @@ Nicolò non conosce questa trattativa. Nessuna pista consapevolmente abbandonata
 ### Nota di regia — aggiornamento creativo del 24 dicembre 2026
 
 La scelta del giocatore è definitiva sul **diventare Spider-Man**, non sulla modalità dell'origine. Conservare senza retcon tutti gli eventi e i collegamenti effettivamente stabiliti. Non reinterpretare automaticamente Segrate, il filamento azzurro o L-9 come causa dei poteri: ogni eventuale nesso richiede coerenza causale e sviluppo in gioco. L'arco principale mantiene il proprio conflitto e gli attori autonomi; l'origine personale deve intrecciarsi in modo credibile senza cancellare la posta in gioco. La capacità vibrazionale genera vibrazioni di intensità variabile tramite contatto con superfici, non scariche elettriche; l'evoluzione è graduale, aperta anche ad archi successivi, e mai un potenziamento gratuito richiesto dal copione. Il nome eroico sarà deciso dal protagonista in gioco. Distinguere la destinazione creativa condivisa da ogni informazione accessibile a Nicolò e ai PNG.
+
+### 26 dicembre, 11:24 · chiusura della Sessione 6
+
+**Fatti.** [E-033–E-071](registri/EVENTI_AUTONOMI.md). Fallita la via dei negozianti, la mappa pubblica ha raggiunto Alessia. Dopo la chiamata delle sorelle Nicolò ha scelto contatto, schizzo e incontro di persona. La sua testimonianza ha esteso lo scenario dei danni oltre il perimetro iniziale. Ventresca ha rivisto le condizioni di copertura e ora chiede di far intervenire i suoi tecnici prima di esporsi oltre. Rizzi deve confrontarsi con Bellini. Nessun accordo firmato per Nadir. L'incarico firmato da Nicolò concerne solo Lambrate. Non collegare automaticamente i due casi.
+
+**Controllo successivo, non eventi.** Seguire anzitutto la risposta alla richiesta di accesso e la copertura dopo le 20. Verificare chi può autorizzare cosa e con quali limiti. Se una parte usa la ricostruzione di Nicolò per sostenere un rischio o negarlo, rendere percepibile tramite un interlocutore credibile l'uso concreto e lasciargli possibilità di rettifica o dissenso. Non attribuirgli incarichi tecnici per convenienza. Conservare il canale indipendente della custodia. La confidenza sulla mano è separata dalla relazione. Nessuna origine acquisita, causa scientifica dedotta o protezione narrativa.

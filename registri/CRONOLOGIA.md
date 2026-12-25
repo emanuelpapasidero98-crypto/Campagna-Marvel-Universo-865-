@@ -91,3 +91,35 @@ Aggiornare solo con eventi avvenuti o confermati. Distinguere la data dell'event
 - 17:12–17:26. Nicolò indica alle sorelle il Babbo Natale con protesi e sceglie casa dei genitori. Alessia lascia Nicolò al portone. Battuta su Sara, auguri e saluti per entrambe le famiglie.
 - 17:30–17:35. Abbraccio con la nonna paterna. Nicolò parla di una botta e delle medicine. Dice alla madre che il telefono è stato ritrovato danneggiato e verrà riparato dopo le feste. Chiede di essere chiamato per cena e adduce come scusa delle cose universitarie da sistemare al computer. Nessuna operazione sul file ancora eseguita.
 - 17:36–17:49. Controllo delle notifiche. Conferma della SIM di Martina alle 17:31, messaggi di Sara e reel inviato, titolo di MilanoToday sul cingolato. Scaricato il documento e trasferito il file da 86,4 MB via USB al PC. Ricerca degli strumenti di riparazione. **Fine Sessione 5**, prima di provare un metodo. [Resoconto](../sessioni/SESSIONE_05.md) · [Ripresa](STATO_ATTUALE.md)
+
+## Sessione 6 · I secondi mancanti
+
+### Giovedì 24 dicembre 2026
+
+- **17:49–18:08, casa Ferri.** VLC legge 14 secondi. Martina, avvisata della necessità di un campione, manda il filmato del gatto del 18. Untrunc non estende la durata. Nicolò risponde a Sara sul telefono e scherza con lei sui ravioli. S06-P01 e P02.
+- **18:08–18:35.** Ricerca sul forum, scansione locale e S06-P03. Due video e un audio. Nessun caricamento esterno.
+- **18:35–18:48.** Riascolto, invio a Martina alle 18:39. Possibile svenimento, finestrini verso l'esterno e voci finali. Martina mostra il tratto della Fiat ad Alessia e inoltra la mappa della perita Gatti. Alle 18:49 Nicolò lascia telefonare le sorelle.
+- **19:04–23:55.** Messaggio di Martina sulla chiamata, cena alle 20, carte e famiglia. Promessa a Giorgio e proposta di pizza. Busta della nonna ricevuta e riposta chiusa. Messaggio di Sara delle 23:48.
+
+### Venerdì 25 dicembre
+
+- **00:00–01:12.** Regali e auguri. Risposte alle sorelle e a Sara, selfie e confidenze. Verifica mano. Pernottamento sul divano dei genitori.
+- **09:15–09:19.** 16/20 HP. TV, terza persona raggiunta. Telefonata di Martina in bagno, recapito di Ventresca alle 09:18.
+- **10:02–10:14.** Dopo colazione e medicine, telefonata di 12 minuti e 7 secondi dallo studio nella vecchia camera. Anonimato richiesto. S06-P04, disegno a penna. Ventresca disponibile a sentire Alessia per la Fiat.
+- **10:15–10:28.** Aggiornate le sorelle. Ore 10:19 foto del disegno a Ventresca, conferma alle 10:21. Martina comunica la consegna dei file ai carabinieri alle 10:28.
+- **Pranzo–21:17.** Natale in sei. Notizia terza estrazione alle 15:23. Ore 21:16 confronto da catalogo e invito di Ventresca.
+- **21:20–21:45.** Incontro confermato alle 11 del 26, posizione della Torre ricevuta. Martina avvisata, chiede notizie dopo. Nuovo programma con Sara, cena e film a casa.
+- **21:46–22:11.** S06-I01. Giorgio accompagna Nicolò al monolocale. Cambio di programma del 26 e abbraccio. Busta ancora chiusa.
+- **22:46–23:07.** Medicine, doccia, messaggi con Sara, buonanotte e sonno al monolocale.
+
+### Sabato 26 dicembre
+
+- **08:32–09:29.** 17/20 HP. Notizia del quarto superstite raggiunto. Colazione, messaggi, medicine. Fotografia del simbolo con sé, originale al monolocale.
+- **09:29–10:25.** S06-I02, trasporti pubblici e piazza Gae Aulenti. Alle 10:18 davanti alla Torre. Telefonata, poi accoglienza di Ventresca.
+- **10:25–10:35.** Presentazioni col nome completo, drone e salita al 14° piano. Confidenza sulla mano, S06-P05 e contatto Valenti. Nicolò chiarisce anche che l'altro caso riguardava un soccorritore.
+- **10:35–10:49.** Modello di Segrate, sala mancante, planimetrie, filmato di Anversa. Telefonata di Tommaso Rizzi e nome Bellini.
+- **10:49–10:58.** Ventresca distingue l'investimento da Segrate. Confronto delle simulazioni con i ricordi della sera e salvataggio di una nuova configurazione.
+- **10:58–11:09.** Proposta di lavoro, confronto sul caso Lambrate, presentazione indiretta di Bassi e condizioni della prova.
+- **11:09–11:24.** Lettura e firma, consegna di copie e cartellina blu, contatto comunicato a Bassi. Sara conferma disdetta alle 11:13, Martina scrive alle 11:24. **Fine sul piazzale della Torre**, prima di rispondere.
+
+[Sessione 6](../sessioni/SESSIONE_06.md) · [Stato](STATO_ATTUALE.md) · [Tiri](TIRI.md)

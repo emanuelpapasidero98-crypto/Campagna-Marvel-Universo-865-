@@ -58,7 +58,15 @@ Un segreto non deve essere rivelato solo perché è stato preparato. Le informaz
 
 ## 3. Stato della campagna
 
-### Regia alla ripresa della Sessione 6
+### Ripresa della Sessione 7 · sabato 26 dicembre 2026, 11:24
+
+[Stato corrente](registri/STATO_ATTUALE.md) · [Sessione 6](sessioni/SESSIONE_06.md) · [Eventi E-033–E-071](registri/EVENTI_AUTONOMI.md) · [Tiri](registri/TIRI.md) · [Arco, § 11](09_PRIMO_ARCO_ORIGINI_NICOLO.md). Piazza davanti alla Torre Bellavista, 17/20 HP, dossier in mano, messaggi di Martina e Sara ancora senza risposta. Nessuna avanzata automatica.
+
+- **Arco.** La stima economica è cambiata in seguito alla testimonianza. Nicolò conosce Ventresca, sa di una negoziazione e ha sentito Rizzi e Bellini nominare, senza conoscere Nadir o L-9. Il contatto professionale con Bassi ha scopo circoscritto. La decisione creativa aggiornata in 03 e 09 prevale sulle precedenti note storiche, senza anticipare origine o nome in scena.
+- **Informazioni sensibili.** Ventresca dubita della completezza del racconto, non ha scoperto la confidenza a Martina. Mano mostrata in privato. Video ai carabinieri, schizzo a Ventresca. Nessuna identificazione del logo.
+- **Autonomia.** Seguire la richiesta di verifica indipendente e il cambio della copertura dopo le 20. Lambrate è un incarico concreto con testimoni e interessi distinti. Rispettare il tempo per la famiglia, la cena con Sara e le scelte del giocatore. Richiamo visivo del giocatore recepito in 04.
+
+### Regia storica all'apertura della Sessione 6 · superata dal salvataggio del 26
 
 Applica [14 — Architettura narrativa](14_ARCHITETTURA_NARRATIVA.md) e [13 — Atmosfera Marvel 865](13_ATMOSFERA_MARVEL_865.md). Per le decisioni pendenti leggi il § 11 del dossier 09. La prima occasione di incidere sul conflitto centrale è ancora da offrire. Conservare il punto di gioco. Le ipotesi di regia non hanno valore di eventi, contatti o conoscenze.
 
@@ -116,7 +124,7 @@ Questa sezione distingue la storia che Nicolò sta vivendo dalle altre vicende c
 
 ### 4.1 Arco principale della campagna — le origini di Nicolò
 
-**Stato al 24 dicembre, ore 17:49.** Attivo fuori scena, richiesta di chiarimenti sulla bozza di esclusiva. Stato operativo in 09_PRIMO_ARCO_ORIGINI_NICOLO.md, sezione 11.
+**Stato al 26 dicembre, ore 11:24.** Primo coinvolgimento concreto di Nicolò. La verifica indipendente è stata richiesta, non autorizzata. Stato operativo in 09_PRIMO_ARCO_ORIGINI_NICOLO.md, sezione 11.
 
 Il primo arco narrativo riguarda le origini di Nicolò. Ha una propria situazione iniziale, uno sviluppo, un'escalation, un climax e una conclusione riconoscibile, come una storia completa. La preparazione del Master definisce attori, motivazioni, obiettivi, risorse, limiti, conflitti, posta in gioco, informazioni disponibili e conseguenze plausibili.
 
@@ -143,7 +151,7 @@ Le linee iniziali e il metodo per gli incontri emergenti sono raccolti in 10_SOT
 - S-02 — La frequenza che manca: filo narrativo mutante nel Nord Italia.
 - S-03 — Quello che il mare restituisce: possibile arco soprannaturale lungo la costa ligure.
 
-**Al 24 dicembre, 17:49.** S-01 attiva, S-02 e S-03 preparate. Nessun incontro di Nicolò con questi filoni. Consultare il dossier 10 e il registro E-018.
+**Al 26 dicembre, 11:24.** Lambrate emersa a parte. S-01 attiva, S-02 e S-03 preparate. Nessun incontro di Nicolò con questi filoni. Consultare il dossier 10 e il registro E-018.
 
 ### 4.4 Vicende autonome del mondo
 

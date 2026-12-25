@@ -30,3 +30,10 @@ Per ogni PNG, annotare il nome e rimandare alla scheda dedicata in caso di rilev
 
 - Dalle 10:02 incontri con Giorgio (padre), farmacista e madre. Sara in chat e al telefono. Dettagli nelle [schede](../04_NPG_E_DIALOGHI.md) e nelle [relazioni](RELAZIONI.md).
 - **Solo Master.** Il padre Giorgio e Giorgio Ventresca sono persone distinte. Il nome comune non implica legami. Bellini risponde a Rizzi, che scrive a Ventresca (E-023, E-025). Vedi [eventi](EVENTI_AUTONOMI.md).
+
+## Aggiornamento Sessioni 5 e 6 · 26 dicembre, 11:24
+
+- **In presenza.** Appuntato scelto Davide Moretti, Sergio e personale al presidio, nonna paterna, famiglia Ferri, zii Roberta e Paolo. Profili disponibili in [04](../04_NPG_E_DIALOGHI.md). Giorgio, il padre, è distinto da Giorgio Ventresca.
+- **Giorgio Ventresca.** Telefonata il 25, incontro il 26. Conosce ora nome, cognome, numero di Nicolò, dettaglio sulla mano e menzione di un soccorritore con sintomi simili. Ignora l'identità di costui, le confidenze a Martina e il video. Conosce l'esistenza di un'amica presente e della proprietaria Alessia. Non è autorizzato a disporre del materiale delle sorelle. La riservatezza promessa è un impegno da seguire.
+- **Solo contatti o riferimenti.** Laura Gatti è la perita di Ventresca, distinta da Adele Gatti di S-01. Nessuna parentela stabilita. Bassi non è stato identificato come il collaboratore consultato sul logo. Valenti non è stata contattata da Nicolò. Rizzi noto per nome sul display, Bellini per cognome udito. Nessuno dei due ha incontrato Nicolò. Nessun passaggio automatico delle sue informazioni cliniche. Residente di Lambrate solo in foto.
+- **Rete attiva.** Sorelle, Sara e famiglia in [Relazioni](RELAZIONI.md). Maffei, Bellini e Rizzi in [Eventi](EVENTI_AUTONOMI.md).

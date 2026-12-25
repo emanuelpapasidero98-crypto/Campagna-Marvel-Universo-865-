@@ -199,3 +199,9 @@ S-01, S-02 e S-03 restano preparate. Nessun elemento permette di identificarle c
 - **S-01.** Adele e la vicina hanno chiesto il calendario a Santi alle 12:12. Risposta non accertata. S-02 e S-03 restano in preparazione.
 - **Segrate.** Due persone estratte, tre disperse. Per il mezzo e le conoscenze effettive distinguere il titolo delle 17:19 e [E-032](registri/EVENTI_AUTONOMI.md). Nicolò ha testimoniato, ritrovato con le sorelle il telefono, ricevuto il filmato e copiato il file. Nessuna riparazione già tentata sul computer. L'originale resta di Martina. Pioltello è una pista da verificare.
 - La balena luminosa e il volontario con protesi restano episodi indipendenti. Nessuna conoscenza retroattiva. Per il bilancio dell'arco principale usare il dossier 09.
+
+### Chiusura Sessione 6 · 26 dicembre, 11:24
+
+- **Segrate.** E-066. Tre estratti e quarto raggiunto, manca la localizzazione dell'ultimo. Filmato parzialmente recuperato e consegnato ai carabinieri. Nessun riscontro alla famiglia sul suo uso. Valenti disponibile solo come recapito. Auto di Alessia, stima e assicurazione ancora aperte.
+- **Lambrate · Residenze Aurora.** Vicenda emersa, pratica affidata allo studio dall'amministratore. Il 28 dicembre Bassi guida il sopralluogo previsto. Nicolò ha firmato una prova occasionale, non garantita assunzione. [Fonti e testimonianze discordanti](registri/MISTERI_E_INDIZI.md). Separare la causa del crollo dal successivo intervento visibile nelle fotografie. Restano da verificare disponibilità dei testimoni e accessi. Nessun legame automatico con l'arco principale.
+- **S-01** in attesa di chiarimenti. **S-02/S-03** non attivate. Conservare l'autonomia di Sara, Martina, Alessia e della famiglia. Per scadenze e prossima scena usare lo [stato attuale](registri/STATO_ATTUALE.md).

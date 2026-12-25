@@ -150,3 +150,57 @@ Ultimo controllo alla stessa ora, senza ulteriori azioni. E-025 attende una valu
 - **Arco.** E-031 attende il seguito di Rizzi. Nessuna approvazione o informazione giunta a Nicolò. Possibili iniziative future solo nel [dossier 09, § 11](../09_PRIMO_ARCO_ORIGINI_NICOLO.md).
 - **Soccorsi.** Conferme pubbliche di due estrazioni e delle differenze nelle piante. Notifica delle 17:19 sull'invio del mezzo. E-032 successivo e riservato. Nessuna nuova prova prima della chiusura.
 - **Vite autonome.** Giorgio ha accompagnato a casa la nonna. Sara alle 17:08 annuncia il reel, Martina alle 17:31 la SIM. Nicolò controlla le notifiche alle 17:36. S-01 ancora in attesa, nessuna attivazione di S-02 o S-03. Nessun avanzamento oltre le 17:49.
+
+## Sessione 6 · 24 dicembre 17:49 → 26 dicembre 11:24 · riservato
+
+[Prove S06-F01–F17](TIRI.md). Gli ID seguono la registrazione. Per l'ordine degli eventi usare le date e le ore.
+
+### 24 dicembre · Due esigenze di copertura
+
+- **E-033 · 17:53.** In risposta a E-031 Rizzi chiama Ventresca. Chiede di distinguere custodia ed esclusiva e chi coprirebbe il fermo di mezzi e locali durante una prova.
+- **E-034 · 17:57.** Ventresca distingue il costo ordinario dai danni per il fermo. Vuole una stima indipendente prima di impegnarsi.
+- **E-035 · 18:06.** F01. Laura Gatti accetta la valutazione preliminare da remoto fino alle 19. Nessuna garanzia di sopralluogo.
+- **E-036 · 18:24.** F02. Nessun esercente disponibile a fornire riscontri diretti. Nessun passaggio attraverso Colombo.
+- **E-037 · 18:20.** Bellini chiede all'appaltatrice i nominativi per il turno delle 20, tra i soli autorizzati.
+- **E-038 · 18:27.** Gatti rifiuta di certificare una cifra in assenza di riscontri e propone una mappa provvisoria da fonti pubbliche con rettifiche volontarie.
+- **E-039 · 18:30.** F03. Oltre il varco E-032 si vede il primo pianerottolo. Nessun disperso localizzato in questa fase.
+- **E-040 · 18:33.** Ventresca accetta solo confronto su fonti aperte e segnalazioni prive di nominativi nel prospetto.
+- **E-041 · 18:41.** Gatti pubblica l'invito con committente, finalità privata e limite delle 19. Danni ai veicoli presso Colombo di orario incerto.
+- **E-042 · 18:48.** F04. Gatti ha condiviso il post in uno spazio locale. Alessia cerca riscontri e trova la mappa. Martina la inoltra a Nicolò e offre la chiamata insieme. Lui preferisce la famiglia e chiede notizie.
+- **E-043 · 18:51–18:59.** F05. Le sorelle ottengono una scheda con orario riferito, non verificato. Nessun filmato, nome o recapito di Nicolò al committente. Martina lo aggiorna alle 19:04.
+- **E-044 · 19:08.** Ventresca propone copertura della custodia, con esclusiva di trattativa fino al 6 gennaio ed esclusione del fermo straordinario. Nulla firmato.
+- **E-045 · 19:25.** F06. Disponibile per la notte solo Maffei.
+- **E-046 · 19:28.** F07. Rumori ritmati oltre la parete inferiore verso est, fonte non visibile.
+- **E-047 · 20:00.** Maffei attesta la reperibilità impianti e chiede del secondo addetto in caso di allarme. Rizzi sollecita la separazione fra impegno ordinario ed esclusiva.
+- **E-048 · 22:15.** F08. Microcamera e comunicazione debole con la terza persona. Nessuna estrazione.
+- **E-049 · 21:05.** Bellini vieta accessi solitari e chiede a Maffei di chiamarla in caso di allarme. Lui chiede conferma scritta alla ditta. Nessun nuovo autorizzato.
+
+### 25 dicembre · Testimonianza e stima
+
+- **E-050 · 00:40.** F09. Un soccorritore raggiunge fisicamente la terza persona.
+- **E-051 · 07:55–08:05.** F10. Fine turno di Maffei senza allarmi o accessi. Nuova coppia confermata. Chiarimento scritto ancora aperto.
+- **E-052 · 04:20.** F11. Passaggio insufficiente per barella. Assistenza sul posto, necessario nuovo puntellamento.
+- **E-053 · 07:10.** Comunicato sulla terza persona raggiunta. Arriva a Nicolò tramite la TV al risveglio.
+- **E-054 · 08:15.** Rizzi respinge l'esclusiva senza condivisione del fermo e chiede una controproposta con massimale. Decisione finale alla direzione.
+- **E-055 · 08:44.** Ventresca chiede a Gatti di inoltrare il recapito per approfondire le segnalazioni discordanti e valutare una seconda interdizione estesa.
+- **E-056 · 09:02–09:19.** La perita passa il recapito alle sorelle senza consegnare quello di Nicolò. Martina glielo gira su sua richiesta. Nessun appuntamento fissato in questa fase.
+- **E-057 · 10:02–10:21.** Nicolò chiama e poi manda lo schizzo. Ventresca incarica un collaboratore di confrontarlo senza numero del testimone. Include il parcheggio nel secondo scenario come possibile estensione del danno. Nessuna certificazione per la Fiat.
+- **E-058 · 10:20–10:28.** Con l'accordo di Nicolò, Martina contatta i carabinieri e invia i file recuperati. Le chiedono di conservare l'originale.
+- **E-059 · 13:40.** F13. Audio valutato dai soccorsi ma insufficiente per localizzare qualcuno. Esito non comunicato ai due amici.
+- **E-060 · 14:50.** F14. Terza persona estratta con difficoltà grazie ai lavori sul passaggio. Notizia alle 15:23. Nessun nesso causale con l'audio.
+- **E-061 · 16:10.** F12. Il collaboratore trova un confronto con anello esterno discordante e nessuna sigla coincidente. Nessuna identificazione.
+- **E-062 · 16:45.** La testimonianza di Nicolò fa includere i veicoli oltre il cordone. Ventresca propone per ora copertura limitata alla sede e subordina la valutazione di ulteriori garanzie alla simulazione di un doppio evento.
+- **E-063 · 20:35.** F15. Voce di una quarta persona oltre le macerie. Nessun accesso ancora.
+- **E-064 · 21:16–21:21.** Ventresca restituisce il confronto incompleto e offre la verifica in presenza o da remoto. Nicolò accetta in presenza per il 26 alle 11. Ventresca invia la posizione.
+- **E-065 · sera.** Rizzi sottopone la copertura limitata alla direzione. Ventresca prepara la simulazione. Nessuna firma o autorizzazione.
+
+### 26 dicembre · Conseguenze al tavolo
+
+- **E-066 · 04:45.** F16. Quarta persona raggiunta, ancora da estrarre. Una da localizzare. Diffusione alle 07:55, notifica a Nicolò alle 08:32.
+- **E-067 · turno del 26.** F17. Conferma dalla sera precedente di due reperibili fino alle 20. Non estendere oltre senza verifica.
+- **E-068 · 10:25–10:43.** Presentazione, nome offerto dal protagonista, confidenza sulla mano e secondo caso. P05 in parità. Ventresca promette riservatezza, trasmette solo a Nicolò il recapito Valenti. Nessuna sua telefonata alla dottoressa. Ricostruzione dell'ambiente con elementi ipotetici distinti dai rilievi.
+- **E-069 · 10:43–10:49.** Rizzi richiama. Ventresca risponde dopo il primo rifiuto. Chiede valutazione indipendente prima dell'ulteriore copertura e confronto con Bellini possibilmente in giornata. Nessun permesso concesso. Nicolò sente solo il lato di Ventresca, vede il nome sul telefono.
+- **E-070 · 10:53–10:58.** Ventresca registra la successione degli oggetti leggeri sospesi prima dell'onda. Nessuno dei sette scenari riproduce il quadro completo. Configurazione di prova salvata, modello da valutare. Nessuna causa dimostrata.
+- **E-071 · 10:58–11:24.** Prova occasionale distinta dalla testimonianza e dalla trattativa industriale. Firma e consegna cartellina. Ventresca informa Bassi e gli dà il recapito, senza passargli le confidenze. Nessuna risposta di Bassi giocata. Sara conferma disdetta alle 11:13. Martina scrive alle 11:24.
+
+**Verifica finale.** Al 26 dicembre 11:24 nessun ulteriore sviluppo stabilito. S-01 attende chiarimenti da Santi, nessun invito trasformato in obbligo. S-02 e S-03 restano in preparazione. Il crollo di Lambrate del 19 è un fatto pregresso riferito in scena il 26. Non riclassificare come già note cause, responsabilità o connessioni con le altre linee.

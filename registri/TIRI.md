@@ -53,3 +53,52 @@ Nessuna prova personale di Nicolò fino al pranzo. Nessun tiro sociale per il no
 ### Chiusura · 17:49
 
 Quattro tiri di incontro, quattro prove autonome e una prova di Nicolò. S05-P01 conserva il totale 8 comunicato dal giocatore, senza inventare i due valori. Nessun rilancio. Il trasferimento via USB è riuscito senza prova. Il file rimane da esaminare, nessun esito prenotato per il computer.
+
+## Sessione 6 · 24–26 dicembre 2026
+
+**24 prove, 25 lanci** inclusi i due della contrapposta. Nessun rilancio al salvataggio. Per i cinque lanci di Nicolò il giocatore ha fornito solo il totale. Somma naturale ricavata per sottrazione, singole facce sconosciute. Per completarle servono i risultati originali. Ordinaria secondo § Dadi del dossier 03 salvo confronto o incontro.
+
+### Nicolò e opposizione
+
+| ID e ora | Prova e modificatori | D1 | D2 | Naturale | Totale | Esito |
+|---|---|---|---|---:|---:|---|
+| S06-P01 · 24, 17:57 | VLC +1 lettore, −1 metadati | ? | ? | 7 | 7 | Parziale, primi 14 s con salti |
+| S06-P02 · 24, 18:07 | Untrunc +1 software, +1 campione dello stesso telefono, −1 interruzione violenta | ? | ? | 5 | 6 | Fallimento, 14 s più fluidi, nessuna estensione. Il giocatore ha confermato il totale modificato |
+| S06-P03 · 24, 18:31 | FrameRescue +1 scansione mirata, +1 guida, −1 frammentazione | ? | ? | 9 | 10 | Pieno, 14 s e altri 9 s di video, traccia audio 31 s. Nessuna sincronizzazione perfetta |
+| S06-P04 · 25, 10:11 | Memoria visiva +1 foto di Moretti, −1 condizioni della prima visione | ? | ? | 10 | 10 | Pieno, «…R-27» e forma del simbolo. Nessuna identificazione automatica |
+| S06-P05 · 26, 10:31 | Nicolò, inganno +1 verità circostante | ? | ? | 6 | 7 | Parità, vuole proteggere Martina |
+| S06-P05 · opposizione | Ventresca +1 esperienza nel valutare testimonianze | 3 | 3 | 6 | 7 | Resta il dubbio. Nessuna scoperta di chi sappia cosa |
+
+Le prove P01–03 hanno strumenti e obiettivi operativi distinti. I primi due metodi hanno esaurito la loro utilità nelle condizioni date. P04 non ripete la prova per cercare Rinaldi. Per P05 non applicare la fascia 7–9 delle ordinarie.
+
+### Incontri
+
+- **S06-I01** · 25, dalle 21:46, auto con Giorgio verso il monolocale. Traffico ridotto, asfalto bagnato, 0. **2 + 4 = 6**, quiete. Possibili varianti preparate per il tragitto non avvenute.
+- **S06-I02** · 26, dalle 09:29, mezzi e tratto a piedi verso Porta Nuova, attività urbana ordinaria, 0. **6 + 2 = 8**, dettaglio d'ambiente. Operaio con esoscheletro a Gae Aulenti. Nessuna seconda prova all'uscita dalla metro.
+- Sonno, conversazioni e festa privata senza occasione autonoma pertinente. Nessun incontro generato per singola stanza o messaggio.
+
+### Riservato · prove autonome
+
+Orari locali. I due valori prima del modificatore sono le facce originali. Per le ordinarie 1+1 e 6+6 prevalgono. Le conseguenze e i limiti di divulgazione sono nel [registro autonomo](EVENTI_AUTONOMI.md).
+
+| ID | Intervallo | Obiettivo e condizioni | Dadi, modifica, totale | Esito |
+|---|---|---|---|---|
+| S06-F01 | 24, 18:00–18:06 | Ventresca cerca un perito, +2 rete −1 Vigilia | 2 + 6 + 1 = 9 | Parziale, solo consulenza a distanza entro le 19 |
+| S06-F02 | 24, 18:08–18:24 | Gatti cerca esercenti disponibili, +1 esperienza +1 canali −1 festa −1 diffidenza | 1 + 2 + 0 = 3 | Fallimento, nessuno disponibile |
+| S06-F03 | 24, 18:24–18:30 | Sonda sulle scale, +2 squadra −1 ostacoli −1 rumore e profondità | 5 + 3 + 0 = 8 | Parziale, primo pianerottolo |
+| S06-F04 | 24, 18:43–18:48 | Diffusione pubblica fra interessati, +1 pubblico pertinente +1 ricerca sorelle −1 tempo | 5 + 3 + 1 = 9 | Parziale, mappa alle sorelle in tempo |
+| S06-F05 | 24, 18:51–18:59 | Riscontro scritto senza cedere video, +1 proprietaria e testimone −1 nessuna visione | 3 + 4 + 0 = 7 | Parziale, orario dichiarato |
+| S06-F06 | 24, 19:05–19:25 | Turno delle 20, +1 elenco −1 Vigilia | 3 + 6 + 0 = 9 | Parziale, solo Maffei |
+| S06-F07 | 24, 18:55–19:28 | Ascolto +1 strumenti +1 posizione −1 macerie | 5 + 2 + 1 = 8 | Parziale, direzione est |
+| S06-F08 | 24, 20:05–22:15 | Microcamera +1 specialisti +1 direzione −1 instabilità −1 profondità | 5 + 3 + 0 = 8 | Parziale, voce debole |
+| S06-F09 | 24, 23:52–25, 00:40 | Passaggio +1 sonda +1 squadra −1 stabilità −1 ingombri | 6 + 6 + 0 = 12 | **Eccezionale**, un soccorritore passa |
+| S06-F10 | 25, 07:30–08:05 | Reperibilità +1 programmazione −1 Natale | 5 + 6 + 0 = 11 | Pieno, doppia copertura |
+| S06-F11 | 25, 00:45–04:20 | Estrazione +2 squadra −1 macerie −1 barella | 2 + 2 + 0 = 4 | Fallimento, assistenza sul posto |
+| S06-F12 | 25, 10:21–16:10 | Cataloghi +2 specialista +1 forma e sigla −1 incompletezza −1 festa | 2 + 4 + 1 = 7 | Parziale, analogia discordante |
+| S06-F13 | 25, 10:28–13:40 | Audio +1 personale sul posto −1 frammento mutilo | 4 + 1 + 0 = 5 | Fallimento, nessuna posizione utile |
+| S06-F14 | 25, 10:35–14:50 | Estrazione +2 nuovi sostegni −1 macerie −1 barella | 4 + 3 + 0 = 7 | Parziale, terza persona estratta lentamente |
+| S06-F15 | 25, 16:00–20:35 | Ricerca ulteriore +1 passaggio −1 danni | 5 + 6 + 0 = 11 | Pieno, risposta diretta |
+| S06-F16 | 25, 22:15–26, 04:45 | Accesso +1 voce +1 squadre −1 stabilità −1 spazi | 5 + 2 + 0 = 7 | Parziale, quarta persona raggiunta |
+| S06-F17 | 25 sera, turno del 26 | Reperibilità +1 accordo precedente −1 festa | 5 + 5 + 0 = 10 | Pieno, due fino alle 20 |
+
+**Fine alle 11:24 del 26.** Nessun tiro in sospeso. Recupero progressivo con riposo e cure, +1 HP la mattina del 25 e +1 il 26, senza lancio. Nessuna variazione arbitraria di fiducia.

@@ -52,3 +52,7 @@ Dimesso alle 07:52. **15/20 HP**. Spalla sinistra in fascia, dolorosa e limitata
 ## Sessione 5 conclusa · 24 dicembre 2026, ore 17:49
 
 **15/20 HP.** Medicinali assunti prima dell'uscita pomeridiana. Spalla sinistra in fascia, dolorosa a tratti. Mano destra mobile, dorso lievemente intorpidito, segni pallidi. Nessun potere dimostrato. Ha firmato la testimonianza, parlato in privato con Martina del guanto e rinnovato ad Alessia l'offerta di contribuire alle spese. È nella vecchia camera dai genitori, con la copia danneggiata sul PC. [Stato e ripresa](registri/STATO_ATTUALE.md).
+
+## Sessione 6 conclusa · 26 dicembre 2026, 11:24
+
+**17/20 HP.** Due notti di riposo e cure. Spalla sinistra in fascia, migliorata ma limitata. Mano destra calda e quasi del tutto sensibile, segni molto attenuati. Nessun potere dimostrato. Ha detto di avere svolto piccoli lavori durante gli studi, senza precisare mansioni o competenze. Ha firmato una giornata di prova retribuita per il 28 con Ventresca & Associati. Non è assunto stabilmente. Sul piazzale della Torre Bellavista con il fascicolo riservato. [Stato, oggetti e agenda](registri/STATO_ATTUALE.md).

@@ -154,3 +154,32 @@ Martina ha usato Instagram via Wi-Fi sul Samsung di Nicolò e alle 17:31 ha conf
 - **Alessia.** Apprezza che Nicolò abbia confermato da lucido la disponibilità a contribuire. Preventivo atteso dal 28, nessun debito concordato. [Legami](registri/RELAZIONI.md).
 - **Martina.** Le pesa non ricordare bene i secondi dello scoppio. Conosce la confidenza sul guanto, ignora l'altro caso clinico. Ha inviato il file per tentare di recuperarlo.
 - **Sara.** Ha mantenuto la promessa della foto del buono e inviato il reel. Ignora i due viaggi a Segrate. Domenica 27 resta confermata.
+
+## Sessione 6 · Chiusura del 26 dicembre, ore 11:24
+
+**Resa in scena.** Il giocatore ha richiamato il colore delle battute. Sottolineare solo il nome e colorare anche tutto il parlato e i messaggi, mantenendo la leggibilità. In S06, nella resa su fondo scuro, sono stati usati i seguenti colori. Conservare le palette per fondo seppia già documentate.
+
+| PNG | Nome | Battuta |
+|---|---|---|
+| Giorgio Ventresca | #A99871 | #CEBB91 |
+| Giorgio, papà | #A77D64 | #BC987F |
+| Mamma | #A15046 | #C88479 |
+| Nonna | #C599A5 | #DAB4BE |
+| Martina | #BD859F | #D4A0B7 |
+| Sara | #DC91A6 | #E6A7B7 |
+| Alessia | #79B5AA | #A1CEC4 |
+
+### Giorgio Ventresca
+
+Sulla cinquantina, circa 1,85 m, asciutto, capelli brizzolati pettinati indietro, barba corta curata, occhiali di metallo, occhiaie, rughe sottili sulla fronte, orologio analogico col cinturino in pelle. Il 26 camicia bianca, maglione blu scuro, pantaloni antracite e scarpe di pelle marrone. Voce profonda, lieve inflessione settentrionale. Professionale, scherza sul continuo ritorno di Nicolò al lei, più asciutto quando negozia. Dà del tu a Nicolò dall'incontro. Ha parlato della moglie, della laurea in Economia a 27 anni e delle auto vendute per lo zio a Brescia. Lavora al 14° piano della Torre Bellavista, Porta Nuova. Ha promesso riservatezza sulla mano. Vedi [relazioni](registri/RELAZIONI.md).
+
+### Contatti noti indirettamente
+
+- **Lorenzo Bassi.** Ingegnere strutturista, da sette anni con Ventresca secondo quest'ultimo. Nella foto uomo robusto sulla quarantina, capelli castano scuro cortissimi, barba folta, casco bianco e giubbotto catarifrangente. L'opinione sul carattere è di Ventresca. Nessun dialogo ancora. Responsabile della prova del 28.
+- **Laura Gatti.** Perita industriale, autrice della mappa del 24. Ha parlato con le sorelle. Recapito professionale di Ventresca inoltrato tramite loro.
+- **Dott.ssa Beatrice Valenti.** Contatto per medicina interna ed esposizioni a Milano indicato da Ventresca. Il giudizio su discrezione e tatto è suo. Nessun colloquio finora.
+- **Residente di Lambrate.** Nome non comunicato. Ventiquattro anni, commessa, ricci, felpa grigia nelle fotografie. Le informazioni su di lei arrivano dal fascicolo e da Ventresca. Nessun incontro ancora. Non fissare voce o colpevolezza dalla testimonianza altrui.
+
+### Continuità dei rapporti
+
+Giorgio ha accettato Pizza Napoli e la cena del 26 con pernottamento. Sara chiama scherzosamente Nicolò «angioletto». Lei ha disdetto il ristorante. Martina usa «Rio Mare» per Ventresca e ha chiesto di essere aggiornata. Alessia gestisce la Fiat. [Limiti delle conoscenze e comunicazioni](registri/STATO_ATTUALE.md).
