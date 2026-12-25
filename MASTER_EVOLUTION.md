@@ -6,6 +6,18 @@ Versione 1.0 · Universo Marvel 865 · 25 dicembre 2026
 ## Scopo e gerarchia
 Migliorare nel tempo ritmo, atmosfera, agency, dialoghi, iniziativa dei PNG, gestione delle conseguenze e intreccio fra arco principale e sottotrame. Il dossier del Master e le regole approvate prevalgono su questo registro; i documenti di continuity stabiliscono i fatti. Il SEM indica **come condurre**, non **cosa deve accadere**. In caso di conflitto segnalare e non applicare la proposta finché non viene chiarita.
 
+## Confini di autorità — compatibilità con gli altri dossier
+- **00_MASTER.md** determina la gerarchia di priorità: controllo del giocatore, continuity, causalità/autonomia, psicologia e soltanto dopo ritmo/atmosfera. Le priorità SEM sono obiettivi di qualità subordinati, non una seconda gerarchia.
+- **14_ARCHITETTURA_NARRATIVA.md** determina iniziativa e struttura degli archi; SEM valuta la resa, non può prescrivere un nuovo aggancio, riproporre un rifiuto o imporre l'escalation.
+- **11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md** determina checkpoint, tempo, orologi, cause e tiri d'incontro §7.4. SEM non aggiunge checkpoint, non crea eventi, non trasforma quiete in incontro e non altera i risultati. L'esperimento L-02 riguarda soltanto **come rendere percepibile una conseguenza già maturata causalmente**, non come produrla.
+- **03_REGOLE_DI_GIOCO.md** determina tutte le prove, i tiri e i rischi. SEM non modifica CD, risultati, trasparenza o distribuzione degli incontri.
+- **04_NPG_E_DIALOGHI.md** determina psicologia, conoscenze e autonomia dei PNG. L-04 valuta la resa delle agende già presenti; non crea una seconda scheda dei PNG.
+- **05_CONTINUITA.md** e i registri canonici conservano fatti, cronologia, rapporti e conseguenze. SEM conserva soltanto osservazioni **sul metodo di conduzione**, con rimandi alle sessioni quando servono; non duplica eventi, orologi o stato.
+- **10_SOTTOTRAME_AUTONOME.md** conserva autonomia e accessi non garantiti; il SEM non impone che una sottotrama raggiunga Nicolò.
+- **13_ATMOSFERA_MARVEL_865.md** e **12_INTERFACCE_IMMERSIVE.md** governano tono e resa; la sperimentazione non autorizza indizi forzati, camei gratuiti, immagini o interfacce invadenti.
+- **09_PRIMO_ARCO_ORIGINI_NICOLO.md** e gli altri dossier riservati restano la sede della preparazione e dei segreti. SEM non deve contenere spoiler né anticipare il percorso verso Spider-Man.
+- In caso di dubbio: **prima rispettare le regole e i fatti, poi valutare la tecnica**. Una sessione priva di occasioni adatte non costituisce un fallimento dell'esperimento.
+
 ## Protocollo per ogni sessione
 **Prima:** leggere solo «Scheda operativa attiva» e i principi consolidati; selezionare al massimo tre priorità e **una** sperimentazione. Non preparare esiti obbligati.
 **Durante:** applicare le priorità solo dove appropriate; mantenere tiri visibili e non alterati, scelte libere, causalità, autonomia e memoria psicologica dei PNG. Le sottotrame evolvono anche off-camera secondo il tempo e gli eventi, non per rispettare una quota artificiale.
@@ -61,7 +73,7 @@ Sperimentare **al massimo un L-xx principale per sessione**; non introdurre obbl
 **Priorità 1:** rendere percepibili le iniziative del mondo e le conseguenze della trama principale senza imporre scelte.
 **Priorità 2:** distinguere scene da giocare e passaggi da sintetizzare, preservando dialoghi importanti.
 **Priorità 3:** verificare la coerenza delle iniziative di PNG, istituzioni e trame off-camera.
-**Esperimento principale:** L-02, solo quando una conseguenza esterna risulta causalmente giustificata.
+**Esperimento principale:** L-02, solo nella presentazione di una conseguenza esterna già maturata secondo il dossier 11. Non generare un evento aggiuntivo, non ignorare un tiro di quiete.
 **Vincoli:** nessun retcon; nessuno spoiler al giocatore; non anticipare poteri o risultati per soddisfare il registro; tiri mai manipolati.
 
 ## Modello di consuntivo (da duplicare e compilare)
