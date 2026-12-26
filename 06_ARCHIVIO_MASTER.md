@@ -335,7 +335,7 @@ Annotare qui le decisioni che vincolano gli sviluppi futuri, specificando data e
 
 È stato definito un nucleo iniziale di dieci personaggi Marvel, insieme a tre personaggi originali. Il roster non costituisce una squadra e non implica una trama comune, incontri con Nicolò o legami automatici fra i suoi membri. Nessuna nuova organizzazione è stata istituita in questa fase.
 
-È esclusa ogni incarnazione preesistente di Spider-Man. Il giocatore auspica che Nicolò possa diventare il primo Spider-Man dell'Universo 865, ma l'esito resta aperto e non garantito; nessun potere o origine è stato deciso in anticipo.
+È esclusa ogni incarnazione preesistente di Spider-Man. Nota storica superata: la successiva decisione concordata stabilisce che Nicolò diventerà il primo Spider-Man dell'Universo 865; restano aperte la causa, la tempistica e le modalità dell'origine, non l'acquisizione dei poteri.
 
 ### Decisione 2 — storia pregressa dell'Universo 865 (21 dicembre 2026)
 
@@ -347,7 +347,7 @@ Il riferimento canonico è `08_STORIA_E_CRONOLOGIA_UNIVERSO_865.md`. In caso di 
 
 ### Decisione 3 — archi narrativi e aggiornamento fuori scena (21 dicembre 2026)
 
-La campagna sarà organizzata in archi narrativi compiuti, non in una sceneggiatura a tappe obbligate. Il primo arco sarà quello delle origini di Nicolò e avrà inizio, sviluppo, escalation, climax e conclusione; i suoi dettagli e soprattutto il suo esito resteranno aperti alle scelte del giocatore. Non è garantito che Nicolò acquisisca poteri o diventi Spider-Man.
+La campagna sarà organizzata in archi narrativi compiuti, non in una sceneggiatura a tappe obbligate. Il primo arco sarà quello delle origini di Nicolò e avrà inizio, sviluppo, escalation, climax e conclusione; i suoi dettagli e soprattutto il suo esito resteranno aperti alle scelte del giocatore. Questa era la regola iniziale, ora superata dalla decisione concordata: Nicolò acquisirà i poteri e diventerà Spider-Man; esiti e conflitti dell'arco restano aperti.
 
 Gli eventi esplorabili si distinguono in eventi occasionali, fili narrativi che possono svilupparsi e archi secondari completi. Le vicende autonome del mondo non devono necessariamente appartenere all'arco principale né incrociare Nicolò.
 
@@ -359,7 +359,7 @@ Il primo arco, intitolato internamente **Il costo dell'impossibile**, è stato s
 
 Sono stati definiti attori e motivazioni, fra cui Nadir Biotecnologie, Mara Bellini, Tommaso Rizzi e Andrea Maffei, con possibili ruoli per Giorgio Ventresca e Ilaria Nerli. Nessuno di questi personaggi è stato introdotto nella storia di Nicolò. La preparazione non stabilisce un evento già accaduto, non modifica la mattinata del 21 dicembre e non coinvolge automaticamente Martina, Sara, Luca o Giulia.
 
-La possibile origine di Nicolò resta aperta: nessun potere, esito biologico, identità o contatto con il campione è garantito o predeterminato. La vicenda può cambiare radicalmente in base alle scelte del giocatore o proseguire e concludersi fuori scena se Nicolò non vi prende parte.
+La modalità dell'origine di Nicolò resta aperta: l'acquisizione dei poteri di Spider-Man è concordata, mentre nessun particolare esito biologico, contatto con il campione, scena o nome eroico è garantito o predeterminato. La vicenda può cambiare radicalmente in base alle scelte del giocatore o proseguire e concludersi fuori scena se Nicolò non vi prende parte.
 
 ### Decisione 5 — sottotrame e priorità dell'arco principale (21 dicembre 2026)
 
