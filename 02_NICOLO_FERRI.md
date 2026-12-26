@@ -28,7 +28,7 @@ Il giocatore decide cosa Nicolò dice, pensa, prova e fa. Il Master può descriv
 Il Master può creare autonomamente, senza anticiparli, abitazione, situazione quotidiana, famiglia, amicizie, conoscenze, contatti, compagni di università, docenti, impegni e abitudini pratiche. Questi elementi devono emergere nel gioco in modo naturale e non predeterminare il destino di Nicolò.
 
 ## Crescita
-Nicolò non è destinato a diventare un supereroe. Poteri o capacità straordinarie non sono garantiti e, se dovessero emergere, dovranno derivare da circostanze e sviluppi giocati. La crescita può includere competenze ordinarie, esperienze, relazioni e conoscenze, senza imporre al giocatore una caratterizzazione.
+**Aggiornamento creativo concordato:** Nicolò diventerà il primo Spider-Man dell'Universo 865. L'acquisizione dei poteri è una destinazione narrativa stabilita fuori gioco, non un'eventualità da annullare in base a una singola pista rifiutata. Causa, momento, modalità, manifestazioni, controllo e identità eroica emergono dal gioco senza retcon, azioni imposte al protagonista o risultati di dadi manipolati. La crescita comprende anche competenze ordinarie, esperienze e relazioni, senza imporre al giocatore una caratterizzazione.
 
 
 ## Elementi emersi in gioco al 23 dicembre 2026
