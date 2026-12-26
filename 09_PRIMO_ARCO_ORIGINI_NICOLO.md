@@ -19,9 +19,9 @@ La storia può durare quanto serve. Non fissare un numero di sessioni o una data
 
 ### Promessa narrativa
 
-Dalla Sessione 6 applicare [14 — Architettura narrativa](14_ARCHITETTURA_NARRATIVA.md). Il Master deve portare nella vita di Nicolò una conseguenza concreta di questo conflitto e lasciargli il tempo e i mezzi per incidere. Può non conoscerne ancora l'origine. Accettare, rifiutare, fallire o cambiare direzione avrà effetti coerenti. La partecipazione, l'esposizione al campione e la crescita di eventuali capacità dipendono da quello che succede davvero.
+Dalla Sessione 6 applicare [14 — Architettura narrativa](14_ARCHITETTURA_NARRATIVA.md). Il Master deve portare nella vita di Nicolò una conseguenza concreta di questo conflitto e lasciargli il tempo e i mezzi per incidere. Può non conoscerne ancora l'origine. Accettare, rifiutare, fallire o cambiare direzione avrà effetti coerenti. La partecipazione al conflitto e l'eventuale esposizione al campione dipendono da quello che succede davvero. La destinazione concordata è che Nicolò acquisirà i poteri di Spider-Man; causa, circostanze, tempi, prime manifestazioni e crescita non sono predeterminati.
 
-Il conflitto include un fenomeno palesemente sovrumano. Preparare come i suoi effetti fisici e umani possano raggiungere Nicolò, anche se non conduce indagini. Non imporre la presenza a un evento, l'incontro con un eroe o una trasformazione.
+Il conflitto include un fenomeno palesemente sovrumano. Preparare come i suoi effetti fisici e umani possano raggiungere Nicolò, anche se non conduce indagini. Non imporre la presenza a uno specifico evento, l'incontro con un eroe o una particolare modalità di trasformazione; prepara e fai maturare un'origine credibile senza sostituirti alle scelte di Nicolò.
 
 ---
 
@@ -182,7 +182,7 @@ Non proteggere Giorgio, Nadir, Ilaria o altri attori per preservare un seguito. 
 
 ---
 
-## 6. L'origine di Nicolò: possibilità aperta, non risultato scritto
+## 6. L'origine di Nicolò: destinazione concordata, percorso aperto
 
 L'arco è il percorso delle origini di Nicolò. **La destinazione creativa è stata aggiornata fuori gioco: Nicolò diventerà il primo Spider-Man dell'Universo 865.** Questo non determina retroattivamente la causa, non impone scene obbligate e non stabilisce un esito favorevole per il conflitto principale.
 
@@ -191,10 +191,10 @@ L-9 costituisce una possibile fonte di esposizione a un fenomeno biologico anoma
 Regole vincolanti:
 - Nessun potere viene assegnato prima che esista una causa effettivamente giocata.
 - Non è stabilito che Nicolò debba entrare in contatto con L-9.
-- Un contatto non garantisce un potere: l'esito può essere nullo, transitorio, ritardato, dannoso o duraturo.
+- Un singolo contatto con L-9 non garantisce poteri e può avere esiti nulli, transitori, ritardati o dannosi. Questo non rimette in discussione la destinazione concordata: Nicolò acquisirà i poteri di Spider-Man attraverso una causa credibile, che non è necessariamente L-9.
 - Il profilo di capacità concordato è quello classico di Spider-Man (forza, agilità, riflessi, adesione e senso di ragno), con poteri vibrazionali da contatto come tratto distintivo; niente ragnatele organiche, lanciaragnatele artificiali da ottenere credibilmente. Manifestazioni, limiti, costi, controllo e progressione si stabiliscono attraverso il gioco; non conferire subito la padronanza completa.
 - Non usare l'origine come premio per una buona scelta, una prova superata o una scena eroica.
-- Non forzare ogni decisione verso l'esposizione. Nicolò può evitare il pericolo, non incontrare il campione o non essere interessato alla vicenda.
+- Non forzare ogni decisione verso l'esposizione. Nicolò può evitare il pericolo, non incontrare il campione o non essere interessato a questa vicenda; l'origine concordata non dipende obbligatoriamente da questa singola pista. Non sostituire una pista rifiutata con la stessa scena mascherata.
 - Non utilizzare un morso di ragno o un esperimento come scorciatoia imposta senza preparazione causale; la modalità dell'origine resta da definire in coerenza con i fatti già stabiliti. Nessuna incarnazione preesistente di Spider-Man esiste nell'Universo 865.
 - Se si manifestano cambiamenti, non rivelare subito una spiegazione completa. Le conoscenze mediche, scientifiche e personali devono maturare in modo credibile.
 
@@ -321,7 +321,7 @@ Nicolò non conosce questa trattativa. Nessuna pista consapevolmente abbandonata
 
 **Via indipendente.** La custodia deve funzionare anche senza Ventresca. Al prossimo cambio effettivo di personale, valuta chi può garantire gli interventi richiesti. Se una verifica supera ciò che Maffei può attestare, ha interesse a reperire assistenza e un testimone prima di esporsi. Può muoversi attraverso colleghi o una sede pubblica di tutela. Una richiesta circoscritta può circolare nell'ambiente universitario solo se esiste un destinatario con una ragione concreta per diffonderla. Nessun incarico professionale automatico a uno studente. Il conflitto riguarda chi può intervenire in sicurezza, conservare prove e assumersi un rischio, anche senza alcun video. Non attivarlo per aggirare un rifiuto.
 
-**Dal conflitto allo straordinario.** Se una decisione sulla custodia cambia accessi, persone o tempi, verifica quali conseguenze materiali deriveranno dalle proprietà già stabilite del campione. Chi si trova sul posto può agire. Chi è altrove può subirne o riconoscerne gli effetti attraverso canali credibili. Non usare un guasto arbitrario per procurare azione. Non attribuire a L-9 il cilindro, la luce o la mano di Nicolò. Non impostare un'origine obbligata.
+**Dal conflitto allo straordinario.** Se una decisione sulla custodia cambia accessi, persone o tempi, verifica quali conseguenze materiali deriveranno dalle proprietà già stabilite del campione. Chi si trova sul posto può agire. Chi è altrove può subirne o riconoscerne gli effetti attraverso canali credibili. Non usare un guasto arbitrario per procurare azione. Non attribuire a L-9 il cilindro, la luce o la mano di Nicolò. Non imporre questa specifica origine: la destinazione Spider-Man è concordata, ma non lo sono il nesso con L-9, il luogo, l'evento o la modalità.
 
 **Controllo privato.** Alla ripresa e dopo ogni salto controlla quale iniziativa è effettivamente partita, cosa arriva al protagonista e quale sua decisione può cambiare l'esito. Se nessuna via regge, rivedi la prossima iniziativa alla luce dei fatti, senza scrivere un nuovo passato. Alla prima occasione utile presenta il conflitto con chiarezza e lascia la parola al giocatore. Salva solo i passi compiuti nei registri.
 
