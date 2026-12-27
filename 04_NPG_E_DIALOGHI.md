@@ -191,3 +191,18 @@ Sulla cinquantina, circa 1,85 m, asciutto, capelli brizzolati pettinati indietro
 ### Continuità dei rapporti
 
 Giorgio ha accettato Pizza Napoli e la cena del 26 con pernottamento. Sara chiama scherzosamente Nicolò «angioletto». Lei ha disdetto il ristorante. Martina usa «Rio Mare» per Ventresca e ha chiesto di essere aggiornata. Alessia gestisce la Fiat. [Limiti delle conoscenze e comunicazioni](registri/STATO_ATTUALE.md).
+
+## Sessione 7 · Voci, aspetti e colori del 26–27 dicembre
+
+| PNG | Nome | Battuta | Elementi emersi |
+|---|---|---|---|
+| Dott.ssa Beatrice Valenti | #8FB9AC | #AFD5C7 | Medicina interna ed esposizioni. Voce femminile adulta bassa, lieve inflessione emiliana. Usa il lei, annota i particolari, chiede chiarimenti senza scherno. Solo telefono e messaggi, nessun aspetto fisico stabilito. |
+| Giulia, bambina del mercatino | #D5A76F | #E7C394 | Circa cinque anni, occhi castani, cappottino giallo, libro illustrato. Ha abbracciato la gamba di Nicolò. Distinta dalla Giulia dell'università. |
+| Madre di Giulia | #B89ACD | #D4B9E4 | Sulla trentina, capelli lunghi castani, cappotto cammello. Spaventata, ringrazia Nicolò. Nome non noto. |
+| Renato Barbieri | #AC9B79 | #CFC09E | Commerciante sulla sessantina, Il Segnalibro — Libri usati e d'occasione. Ginocchia dei pantaloni strappate, taglio sul palmo, zoppica. Offre il biglietto da visita. |
+| Operatrice 112 | #8DA9BE | #AFC9DC | Voce calma, domande brevi e scandite. Nessun nome noto. |
+| Barista del Caffè delle Magnolie | #BDA47D | #D8C19D | Sulla trentina, barba corta, grembiule nero. Attende l'ordine di Nicolò. |
+
+**Martina.** Il 26 sciarpa crema, cappotto grigio, maglione bordeaux, jeans e stivaletti. Il 27 piumino avorio, jeans, berretto beige e coda, guida la Golf del padre. Passa dalle battute a obiezioni molto dirette. Ha insistito per accompagnarlo, ha accettato di attendere fuori. Ha già espresso la paura provata e ottenuto la promessa di informare la dottoressa. Non ripeterle a ogni battuta. Conservare amicizia, confidenza ed eventuali limiti secondo [Relazioni](registri/RELAZIONI.md).
+
+**Persone note dal fascicolo, nessun incontro diretto.** La residente è Elena Riva, 24 anni, commessa, terzo piano. Distinta da Elena dei soccorsi. Giovanni Fumagalli, 67, quarto piano. Chiara Monti, 35, residente di fronte, autrice della ripresa. Davide Longhi, 32, passante con passeggino. [Fonti](registri/MISTERI_E_INDIZI.md).

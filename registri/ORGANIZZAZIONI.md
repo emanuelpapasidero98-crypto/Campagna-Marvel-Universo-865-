@@ -38,3 +38,12 @@ Nessuna organizzazione coinvolta alla chiusura della prima sessione. Nella secon
 - **Nadir e appaltatrice.** Negoziazione finanziaria ancora aperta. Due reperibili fino alle 20 del 26. Ventresca ha chiesto accesso per valutazione indipendente. Nessuna risposta di Bellini, autorizzazione, esclusiva o movimentazione accertata. Non risulta che Nicolò conosca il nome Nadir. Vedi E-062–E-070.
 - **Carabinieri e soccorritori.** Ricevuti i file di Martina. Pista audio insufficiente a localizzare. Tre estratti, quarta persona raggiunta, una da localizzare. Distinguere le informazioni dei singoli dai registri di servizio.
 - **Residenze Aurora.** L'amministratore ha chiesto una valutazione indipendente. La costruttrice contesta la responsabilità, la residente fornisce una ricostruzione alternativa. Bassi segue la pratica. Nessun legame provato con Nadir o Segrate.
+
+## Sessione 7 · 27 dicembre, ore 10:12
+
+- **Ventresca & Associati.** Autorizzata la simulazione anonima per Bellini nei limiti di E-075. La prova di Lambrate rimane separata. Il richiamo di Ventresca riguarda i contatti diretti con la costruttrice. Lo studio non è stato informato della visione parziale della pratica da parte di Martina.
+- **Nadir e appaltatrice · solo Master.** Verifica indipendente respinta, nessuna autorizzazione al trasferimento. Due reperibili fino alle 14 del 27 dopo copertura notturna ridotta. Nessuna divulgazione del nome a Nicolò. [Eventi](EVENTI_AUTONOMI.md).
+- **EdilNord Lombarda S.p.A.** Costruttrice delle Residenze Aurora. Il lavoro del 2020 nel comparto industriale di Segrate è un intervento su un altro lotto, non ancora localizzato dal protagonista. Non attribuirle lo stabilimento, la sala o la causa di un incidente. Fonti e limiti in [Indizi](MISTERI_E_INDIZI.md).
+- **Vettori Sistemi Industriali S.p.A.** Marchio storico identificato. Serie CMR, nessuna commessa specifica di Segrate verificata. Acquisizione del 2014 e cessazione del marchio del 2016 non attestano legami con altre organizzazioni.
+- **Soccorsi e 112.** A Segrate quattro estratti, una persona ancora da localizzare. Al mercatino il rifiuto dell'invio dell'ambulanza riguarda Nicolò. Nessun esame del nuovo trauma.
+- **Il Segnalibro — Libri usati e d'occasione.** Banco di Renato Barbieri, assicurazione menzionata da lui. Nessuna pratica aperta accertata.

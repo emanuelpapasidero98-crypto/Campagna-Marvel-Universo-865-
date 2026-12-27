@@ -102,3 +102,48 @@ Orari locali. I due valori prima del modificatore sono le facce originali. Per l
 | S06-F17 | 25 sera, turno del 26 | Reperibilità +1 accordo precedente −1 festa | 5 + 5 + 0 = 10 | Pieno, due fino alle 20 |
 
 **Fine alle 11:24 del 26.** Nessun tiro in sospeso. Recupero progressivo con riposo e cure, +1 HP la mattina del 25 e +1 il 26, senza lancio. Nessuna variazione arbitraria di fiducia.
+
+## Sessione 7 · 26–27 dicembre 2026
+
+### Prove in scena
+
+Il giocatore ha comunicato i totali dei quattro tiri di Nicolò. «?» indica una faccia non comunicata. Per P01 e P04 si conservano i totali **già applicati in scena**, senza sommare di nuovo il modificatore. Nessun rilancio. Integrare le facce solo se riferite.
+
+| ID e ora | Prova e modificatori | D1 | D2 | Totale | Esito |
+|---|---|---|---|---|---|
+| S07-P01 · 26, 13:47–13:53 | Nicolò, omissione +1 verità circostante | ? | ? | 8 | Contrapposta persa di 2, Martina avverte l'omissione. Lieve calo di fiducia |
+| S07-P01 · opposizione | Martina +1 familiarità +1 esitazione e frase sulla visibilità | 2 | 6 | 10 | Vittoria risicata, contenuto ignoto. Accompagnamento deciso separatamente |
+| S07-P02 · 26, 15:04–15:39 | EdilNord +1 nome e riferimenti −1 archivi incompleti | ? | ? | 7 | Parziale, comparto di Segrate, nessun lotto identificato |
+| S07-P03 · 26, 16:01–16:53 | Marchio +1 disegno e ricordo −1 sigla e marchio parziali | ? | ? | 10 | Pieno, archivi storici e fiera. Vettori e serie CMR, numero ipotetico |
+| S07-N01 · 27, 09:34 | Madre di Giulia +1 vicinanza +1 clacson −2 girata e disorientata | 1 | 5 | 6 | Fallimento, si volta verso l'auto e non afferra la figlia in tempo |
+| S07-P04 · 27, 09:34 | Salvataggio +1 pericolo percepito subito −1 abitacolo −1 spalla in fascia | ? | ? | 9 | Parziale, protegge Giulia col corpo e subisce l'urto, −4 HP |
+
+N01 e P04 simultanei, non contrapposti. Il clacson è l'azione già compiuta da Martina. Danno da bordo metallico al fianco, caduta sul ginocchio e contraccolpo alla spalla. Nessun secondo danno per l'appoggio della mano. **17 → 18/20** dopo la notte di riposo, **18 → 14/20** alle 09:34. Nessuna guarigione automatica delle lesioni. Nessun altro tiro in sospeso.
+
+### Incontri del Master
+
+| ID | Intervallo e contesto | D1 | D2 | Mod. | Totale ed effetto |
+|---|---|---|---|---|---|
+| S07-I01 | 26, 11:24–11:52 Torre → monolocale, piazzale e taxi | 3 | 4 | 0 | 7, telefono dimenticato dal cliente precedente |
+| S07-I02 | 26, dalle 19:20 circa, trasferimento dai genitori | 2 | 4 | 0 | 6, quiete |
+| S07-I03 | 27, 09:17–09:34, Golf verso il monolocale | 5 | 6 | 0 | 11, pericolo immediato al mercatino. N01 e P04 separati |
+| S07-I04 | 27, 09:50–10:09, Golf verso Piola | 1 | 2 | 0 | 3, quiete |
+
+Attività urbana ordinaria per i quattro contesti. Nessun nuovo tiro per gli ultimi metri fino al portone dopo il mercatino.
+
+### Riservato · prove autonome
+
+| ID | Intervallo | Obiettivo e condizioni | Dadi, modifica, totale | Esito |
+|---|---|---|---|---|
+| S07-F01 | 26, 11:52–13:25 | Quarta persona +2 squadra −1 barella −1 strettoia | 6 + 3 + 0 = 9 | Parziale, tappa intermedia |
+| S07-F02 | 26, 12:10–13:30 | Quinta persona +1 strumentazione +1 nuovo punto −2 interferenze | 2 + 2 + 0 = 4 | Fallimento, nessuna posizione utile |
+| S07-F03 | 26, 16:40–18:10 | Verifica indipendente +1 garanzie di riservatezza −1 nessun accesso al progetto | 1 + 3 + 0 = 4 | Fallimento, richiesta respinta |
+| S07-F04 | 26, 16–19 | Turno dalle 20 +1 programmazione −1 festa | 2 + 6 + 0 = 8 | Parziale, due fino a mezzanotte |
+| S07-F05 | 26, 13:25–18:30 | Trasporto +2 soccorritori −1 barella −1 strettoia | 5 + 4 + 0 = 9 | Parziale, resta il sollevamento |
+| S07-F06 | 26, 14–19:10 | Nuovo settore +1 specialisti +1 telecamera −2 detriti | 1 + 5 + 0 = 6 | Fallimento, inaccessibile |
+| S07-F07 | 26, 19:10–23 | Sostituzione +1 poche ore −1 festa −1 preavviso | 3 + 5 − 1 = 7 | Parziale, Bellini solo da remoto |
+| S07-F08 | 26, 18:30–21:30 | Sollevamento +2 specialista +1 uscita −1 fragilità in quota | 6 + 5 + 2 = 13 | Pieno, quarta persona estratta viva |
+| S07-F09 | 26, 19:10–27, 03:30 | Scavo laterale +2 squadra −2 instabilità | 5 + 2 + 0 = 7 | Parziale, varco per sonda |
+| S07-F10 | 27, turno dalle 08 | +1 preavviso −1 festivo | 3 + 6 + 0 = 9 | Parziale, due fino alle 14 |
+
+[Conseguenze e limiti di conoscenza](EVENTI_AUTONOMI.md) · [Cronologia](CRONOLOGIA.md)

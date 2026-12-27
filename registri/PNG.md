@@ -37,3 +37,9 @@ Per ogni PNG, annotare il nome e rimandare alla scheda dedicata in caso di rilev
 - **Giorgio Ventresca.** Telefonata il 25, incontro il 26. Conosce ora nome, cognome, numero di Nicolò, dettaglio sulla mano e menzione di un soccorritore con sintomi simili. Ignora l'identità di costui, le confidenze a Martina e il video. Conosce l'esistenza di un'amica presente e della proprietaria Alessia. Non è autorizzato a disporre del materiale delle sorelle. La riservatezza promessa è un impegno da seguire.
 - **Solo contatti o riferimenti.** Laura Gatti è la perita di Ventresca, distinta da Adele Gatti di S-01. Nessuna parentela stabilita. Bassi non è stato identificato come il collaboratore consultato sul logo. Valenti non è stata contattata da Nicolò. Rizzi noto per nome sul display, Bellini per cognome udito. Nessuno dei due ha incontrato Nicolò. Nessun passaggio automatico delle sue informazioni cliniche. Residente di Lambrate solo in foto.
 - **Rete attiva.** Sorelle, Sara e famiglia in [Relazioni](RELAZIONI.md). Maffei, Bellini e Rizzi in [Eventi](EVENTI_AUTONOMI.md).
+
+## Sessione 7 · 27 dicembre, ore 10:12
+
+- **Primo contatto diretto.** Beatrice Valenti al telefono, visita ancora da svolgere. Al mercatino Giulia (bambina), madre senza nome, Renato Barbieri e operatrice 112 al telefono. Al bar un addetto senza nome. [Aspetti, voci e colori](../04_NPG_E_DIALOGHI.md).
+- **In presenza o a distanza.** Martina, Giorgio Ferri e madre, Sara via messaggi e Giorgio Ventresca in chiamata e messaggi. Non confondere i due Giorgio. Promesse, informazioni e cambiamento di fiducia in [Relazioni](RELAZIONI.md).
+- **Solo documenti e riferimenti.** Elena Riva, Giovanni Fumagalli, Chiara Monti e Davide Longhi in [pratica 184/26](MISTERI_E_INDIZI.md). Bassi non ha ancora chiamato. Mara Bellini ora nota a Nicolò per nome, ruolo e resoconto di Ventresca, senza contatto diretto. Per operatività di Rizzi, Bellini e Maffei vedi [Eventi E-072–085](EVENTI_AUTONOMI.md).

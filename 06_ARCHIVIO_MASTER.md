@@ -58,7 +58,15 @@ Un segreto non deve essere rivelato solo perché è stato preparato. Le informaz
 
 ## 3. Stato della campagna
 
-### Ripresa della Sessione 7 · sabato 26 dicembre 2026, 11:24
+### Ripresa della Sessione 8 · domenica 27 dicembre 2026, 10:12
+
+[Stato corrente](registri/STATO_ATTUALE.md) · [Sessione 7](sessioni/SESSIONE_07.md) · [Eventi E-072–E-085](registri/EVENTI_AUTONOMI.md) · [Tiri](registri/TIRI.md) · [Arco, § 11](09_PRIMO_ARCO_ORIGINI_NICOLO.md). Caffè delle Magnolie. Martina ha ordinato solo per sé, «Offre il signore». Non decidere l'ordine del protagonista. 14/20 HP. Valenti alle 10:30, non sa dell'urto. Martina resta fuori secondo l'accordo. Promessa di parlarne ancora da giocare.
+
+- **Arco.** Consenso di Nicolò circoscritto alla simulazione anonima per Bellini. Verifica indipendente respinta. Ventresca ha comunicato solo il mancato accordo. Riconsiderare le decisioni su accesso e custodia alla luce del limite delle 14, senza presupporre incidenti o obblighi di Nicolò.
+- **Conoscenze.** Vettori identificata da Nicolò. CMR-27 ipotesi, nessuna attribuzione del contenuto. Non ha consegnato le stampe. EdilNord ha lavorato su altro lotto del comparto, indicativamente a 600 m dall'ingresso dello stabilimento. Questo dettaglio preparato per P02 non è stato ottenuto dal giocatore. Nessun intervento allo stabilimento accertato. Nessun collegamento automatico con la sala o Nadir.
+- **Conseguenze.** Tenere separati riservatezza della pratica, lieve perdita di fiducia e vicinanza personale. Non attribuire a Martina più pagine di quelle che ha visto. Per il mercatino restano osservabili ferite e possibilità di testimoni, non una conferma di riprese o capacità. Rispettare scadenze di Bassi, Sara e famiglia. [Limiti per ciascun PNG](registri/RELAZIONI.md).
+
+### Ripresa storica della Sessione 7 · sabato 26 dicembre 2026, 11:24
 
 [Stato corrente](registri/STATO_ATTUALE.md) · [Sessione 6](sessioni/SESSIONE_06.md) · [Eventi E-033–E-071](registri/EVENTI_AUTONOMI.md) · [Tiri](registri/TIRI.md) · [Arco, § 11](09_PRIMO_ARCO_ORIGINI_NICOLO.md). Piazza davanti alla Torre Bellavista, 17/20 HP, dossier in mano, messaggi di Martina e Sara ancora senza risposta. Nessuna avanzata automatica.
 
@@ -124,7 +132,7 @@ Questa sezione distingue la storia che Nicolò sta vivendo dalle altre vicende c
 
 ### 4.1 Arco principale della campagna — le origini di Nicolò
 
-**Stato al 26 dicembre, ore 11:24.** Primo coinvolgimento concreto di Nicolò. La verifica indipendente è stata richiesta, non autorizzata. Stato operativo in 09_PRIMO_ARCO_ORIGINI_NICOLO.md, sezione 11.
+**Stato al 27 dicembre, ore 10:12.** Dopo il consenso di Nicolò e il confronto da remoto, la richiesta di verifica indipendente è stata respinta. Stato operativo in 09_PRIMO_ARCO_ORIGINI_NICOLO.md, sezione 11.
 
 Il primo arco narrativo riguarda le origini di Nicolò. Ha una propria situazione iniziale, uno sviluppo, un'escalation, un climax e una conclusione riconoscibile, come una storia completa. La preparazione del Master definisce attori, motivazioni, obiettivi, risorse, limiti, conflitti, posta in gioco, informazioni disponibili e conseguenze plausibili.
 
@@ -151,7 +159,7 @@ Le linee iniziali e il metodo per gli incontri emergenti sono raccolti in 10_SOT
 - S-02 — La frequenza che manca: filo narrativo mutante nel Nord Italia.
 - S-03 — Quello che il mare restituisce: possibile arco soprannaturale lungo la costa ligure.
 
-**Al 26 dicembre, 11:24.** Lambrate emersa a parte. S-01 attiva, S-02 e S-03 preparate. Nessun incontro di Nicolò con questi filoni. Consultare il dossier 10 e il registro E-018.
+**Al 27 dicembre, 10:12.** Lambrate, Segrate e mercatino distinti. S-01 attiva, S-02 e S-03 preparate. Consultare il dossier 10 e i registri aggiornati.
 
 ### 4.4 Vicende autonome del mondo
 

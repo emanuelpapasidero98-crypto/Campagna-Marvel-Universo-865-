@@ -204,3 +204,27 @@ Ultimo controllo alla stessa ora, senza ulteriori azioni. E-025 attende una valu
 - **E-071 · 10:58–11:24.** Prova occasionale distinta dalla testimonianza e dalla trattativa industriale. Firma e consegna cartellina. Ventresca informa Bassi e gli dà il recapito, senza passargli le confidenze. Nessuna risposta di Bassi giocata. Sara conferma disdetta alle 11:13. Martina scrive alle 11:24.
 
 **Verifica finale.** Al 26 dicembre 11:24 nessun ulteriore sviluppo stabilito. S-01 attende chiarimenti da Santi, nessun invito trasformato in obbligo. S-02 e S-03 restano in preparazione. Il crollo di Lambrate del 19 è un fatto pregresso riferito in scena il 26. Non riclassificare come già note cause, responsabilità o connessioni con le altre linee.
+
+## Sessione 7 · Riservato · E-072–E-085
+
+### 26 dicembre · Scelte e attività parallele
+
+- **E-072 · 11:42–12:39.** Rizzi chiede a Bellini il perimetro di una verifica esterna spiegando la trattativa. Alle 12:20 lei propone prima un confronto da remoto, chiede scenario e qualifiche, senza concedere accesso fisico. Rizzi chiede lo scenario anonimizzato a Ventresca.
+- **E-073 · 11:52–13:25.** F01. Il trasferimento della quarta persona raggiunge solo una tappa intermedia fra le macerie.
+- **E-074 · 12:10–13:30.** F02. Dal nuovo punto le interferenze impediscono di localizzare la quinta persona.
+- **E-075 · 14:51–15:50.** Ventresca scrive, precisa alle 15:42 che chiede l'uso parziale della simulazione e viene richiamato. Nicolò autorizza la sola presentazione anonima a Bellini della sospensione degli oggetti e dell'onda. Nessun dato personale, schizzo, video o informazione sulla mano.
+- **E-076 · 13:25–18:30.** F05. Quarta persona all'uscita del percorso, ancora da sollevare.
+- **E-077 · 16:40–18:10.** F03. Nel confronto a distanza viene utilizzata la ricostruzione nei limiti concessi. Respinta la richiesta di verifica tecnica indipendente. Nessun accesso, esclusiva, firma o trasferimento derivante da questo scambio. Alle 22:36 Ventresca comunica a Nicolò solo che l'accordo sperato non si è raggiunto e la ricostruzione ha sollevato questioni. Testo visibile alle 08:32 del 27. Non attribuirgli conoscenza dei termini interni.
+- **E-078 · 16–19.** F04. Reperibilità doppia assicurata dalle 20 fino a mezzanotte soltanto.
+- **E-079 · 14–19:10.** F06. Detriti impediscono l'ispezione del nuovo settore per la quinta persona. Si passa al tentativo laterale.
+- **E-080 · entro le 21:30.** F08. Quarta persona estratta viva. TGR dopo le 22 comunica il recupero e lo scavo per il disperso. Nicolò e i suoi genitori vedono il servizio.
+- **E-081 · 19:10–23.** F07. Per il periodo 00–08 del 27 Maffei reperibile per gli impianti e Bellini solo a distanza. Resta il divieto di ingresso solitario. Nessuna attestazione di intervento o ingresso.
+- **E-082 · sera.** Martina inoltra le foto recenti della mano a Nicolò e propone al gruppo di vedersi il 29. Nessuna conferma collettiva deducibile dal numero delle notifiche.
+
+### 27 dicembre · Fino alle 10:12
+
+- **E-083 · 03:30.** F09. Aperto un varco sufficiente per una sonda. Nessuna localizzazione o ispezione ulteriore già risolta. Nicolò conosce solo il bollettino della sera.
+- **E-084 · dalle 08.** F10. Due reperibili fino alle 14. Nessuna garanzia successiva. Nessun nuovo autorizzato o movimento del campione.
+- **E-085 · 09:34–09:41.** Mercatino. Dopo il clacson e il tentativo della madre, Nicolò protegge Giulia. Martina chiama il 112 e protesta con due passanti. Uno abbassa il telefono, l'altro si allontana. Renato lascia il recapito. Non fissati registrazioni, pubblicazioni, segnalazioni o richieste di indennizzo.
+
+**Al controllo finale.** La richiesta a Bellini ha raggiunto Nicolò tramite Ventresca e ha ricevuto un consenso limitato. La causa del diniego e le prossime scelte restano distinte dal suo consenso. Nessun seguito giocato con Bassi, EdilNord o la famiglia di Giulia. S-01 senza ulteriore risposta documentata, S-02 e S-03 non attivate. [Tiri](TIRI.md) · [Arco](../09_PRIMO_ARCO_ORIGINI_NICOLO.md)

@@ -96,3 +96,28 @@ Nicolò ha visto il nome Tommaso Rizzi e sentito Ventresca chiedergli di parlare
 Materiale riservato mostrato il 26. Secondo il fascicolo e Ventresca il 19 dicembre poco dopo le 08 crollano parte della facciata e due balconi del quinto piano di un edificio di otto. Una commessa di 24 anni residente al terzo è fotografata sospesa tra quarto e quinto piano con macerie su una superficie trasparente iridescente. In un'altra immagine è sul marciapiede con sangue dal naso, coperta e sanitari.
 
 La costruttrice attribuisce il cedimento all'uso dei poteri nell'appartamento. La ragazza riferisce di aver sentito il boato mentre faceva colazione e di essere intervenuta dopo. Le fotografie non stabiliscono l'ordine causale. Nicolò propone testimonianze separate, ricerca di riprese e origine del rumore. Il boato ricordato a Segrate non dimostra un nesso. Nessuna prova sulla responsabilità della ragazza, nessun incontro diretto ancora avvenuto.
+
+## Sessione 7 · Fonti disponibili al 27 dicembre, 10:12
+
+### Pratica riservata 184/26 · Residenze Aurora
+
+- **Fonte.** Cartellina di Ventresca, 27 pagine e allegati. Due scale, 64 unità, ultimazione settembre 2024. Committente amministrazione condominiale, costruttrice **EdilNord Lombarda S.p.A.** Non confondere le forme colloquiali usate da Nicolò con un'altra società.
+- **Testimonianze da verificare.** Elena Riva, terzo piano, scala B interno 12, descrive boato, tazza caduta, calcinacci davanti alla finestra, uomo col passeggino e poi intervento. Giovanni Fumagalli, quarto piano, riferisce colpi da settimane e pavimento tremante prima del boato. Chiara Monti dal palazzo di fronte vede Elena già fuori e una superficie iridescente prima di iniziare a riprendere. Copia originale richiesta, ancora assente. Davide Longhi attribuisce a Elena la salvezza propria e del figlio di undici mesi. Nessuna di queste fonti da sola dimostra l'origine del crollo.
+- **Corrispondenza.** 3 ottobre, rumori metallici notturni. 17 novembre 18:34, la stessa Elena segnala vibrazioni, una crepa sopra lo stipite della cucina e il riscontro del vicino del quarto piano. Foto allegata. Il 19 novembre l'amministratore conferma l'inoltro all'impresa. Non c'è verbale di sopralluogo nel fascicolo. Resta ignoto se qualcuno sia intervenuto. Lettera dell'impresa del 22 dicembre, ipotesi di manifestazioni energetiche anche precedenti al sinistro. Nessuna fonte individua con certezza la provenienza delle vibrazioni.
+- **Bassi.** Annotati ancoraggi dei balconi superstiti, lesioni precedenti, registri di manutenzione e cronologia delle riprese. La lettura non conferisce competenze strutturali a Nicolò.
+
+### EdilNord · S07-P02, riscontro parziale
+
+Sito aziendale, sede Monza, dal 1987, oltre 350 dipendenti e 280 interventi dichiarati. A Segrate una scheda mostra tettoie, piazzale e capannone. *Segrate Oggi*, 14 ottobre 2020, descrive consolidamento, pavimentazione esterna e drenaggio di un polo logistico nella zona servita da via del Consorzio. Civico assente, collegamento agli atti non funzionante. La zona comprende il presidio del telefono. **Nicolò non ha localizzato il cantiere rispetto alla voragine.** Ripetere la stessa ricerca online non supera la lacuna senza una nuova fonte.
+
+Pioltello, lavori scolastici del 2025 successivi al filmato del 2022. Rozzano, intervento in altra zona rispetto alle segnalazioni del 2024. Nessun riscontro utile per il precedente di Lambrate del 2025 o per Verona, Anversa, Lione e Rotterdam. Assenza di riscontri, nessuna conclusione generale. Il caso del 19 dicembre resta distinto.
+
+### Il marchio Vettori · S07-P03, riscontro pieno
+
+- **Fonte storica nuova.** Rivista di impiantistica industriale, marzo 2008, p. 38 di 72. Pubblicità Vettori Sistemi Industriali S.p.A., Divisione Tecnologie Speciali, provincia di Varese. Tre trapezi intorno allo spazio esagonale, senza anello. Identificato il marchio del disegno. Il confronto con anello ricevuto da Ventresca resta discordante. Fondata nel 1963, acquisizione societaria nel 2014, cessazione del marchio originario nel 2016. Acquirente non individuato in gioco.
+- **Presentazione fieristica del 2011.** Serie CMR, camere modulari di ricerca su commissione, lunghezze standard 4,8–8,2 m, numerazione progressiva. CMR-19 molto simile, stencil nella stessa posizione sopra la fascia metallica. Foto anche di CMR-12 e CMR-21. Doppio involucro con intercapedine, chiusure circolari, piattaforma per supporti. Applicazioni pubblicizzate per materiali instabili, energia, condizioni estreme, fenomeni elettromagnetici e materiali extraterrestri. Configurazioni speciali riservate. Nessuna massa luminosa nelle foto.
+- **Limite.** «…R-27» resta l'unica lettura diretta dalla foto vista da Moretti. **CMR-27** è la ricostruzione plausibile proposta da Nicolò. Mancano immagine identificata dell'unità 27, ordine, committente, configurazione, contenuto e causa dell'incidente. La voce sui materiali extraterrestri non determina cosa ci fosse dentro. Stampe e file conservati da Nicolò. Nessun invio delle nuove scoperte a Ventresca.
+
+### Mano e mercatino
+
+Nessuna foto dei segni iniziali accertata. I segmenti di Martina precedono la perdita del guanto. Le foto del 26 sotto la lampada mostrano tre linee molto attenuate. Nicolò presenta a Valenti il contatto come possibile e distingue il freddo precedente. Nessun accertamento nuovo ancora svolto. Al mercatino due telefoni puntati verso la scena, nessuna certezza di registrazione, identità visibile, pubblicazione o collegamento ad altre vicende.

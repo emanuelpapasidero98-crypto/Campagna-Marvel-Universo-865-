@@ -1,5 +1,5 @@
 # MASTER EVOLUTION — Sistema di Evoluzione del Master (SEM)
-Versione 1.0 · Universo Marvel 865 · 25 dicembre 2026
+Versione 1.1 · Universo Marvel 865 · Consuntivo della Sessione 7
 
 > Documento operativo di qualità del mastering. Non è un diario diegetico, non contiene soluzioni della trama, non modifica il canone, le regole dei dadi o i dossier narrativi. Nessuna valutazione giustifica il railroad o il fudge.
 
@@ -58,7 +58,7 @@ Questi sono obiettivi di conservazione, non certificazioni definitive.
 - **SEM-01 — Ritmo/slice of life** · Stato: In verifica · Sintomo: quotidianità talvolta prevalente · Correzione: tagli temporali ragionati, scene con posta emotiva, informativa o causale.
 - **SEM-02 — Trama principale percepibile** · Stato: Aperto · Sintomo: il giocatore può sentire di dover cercare da solo la trama · Correzione: iniziative e conseguenze autonome del mondo; mai eventi obbligati.
 - **SEM-03 — Autonomia e pressione del mondo** · Stato: In verifica · Verificare che PNG, istituzioni e sottotrame agiscano con tempi propri e producano conseguenze anche senza PG.
-- **SEM-05 — Eccessiva accondiscendenza dei PNG** · Stato: Aperto (segnalazione del giocatore, da verificare) · Osservazione: in alcune interazioni i PNG sembrano accettare troppo facilmente le scelte di Nicolò; esempio percepito: Martina rispetto all'incontro con Ventresca. Non è accertato che quella singola reazione fosse incoerente. Verificare che ogni assenso o dissenso nasca da motivazioni, conoscenze, relazione e posta in gioco; evitare sia il consenso di comodo sia il conflitto artificiale. Nessun retcon.
+- **SEM-05 — Eccessiva accondiscendenza dei PNG** · In verifica dalla S07. La segnalazione iniziale riguardava Martina e l'incontro con Ventresca. Il giocatore ha rilevato un miglioramento. Verificare anche assensi, limiti e iniziative di PNG meno vicini. Non trasformare il dissenso in una battuta obbligatoria.
 - **SEM-04 — Atmosfera e presentazione** · Stato: In prova · Consolidare un'identità Marvel moderna con scene cinematografiche, microinterfacce testuali e dialoghi visivamente coerenti, senza eccessi grafici.
 
 ## Laboratorio narrativo — esperimenti candidati
@@ -71,12 +71,24 @@ Ogni esperimento richiede: ipotesi, contesto adatto, segnale osservabile, rischi
 - **L-05 Cinematografia testuale:** descrizioni focalizzate, dettagli sensoriali e tagli di scena misurati; rischio: prosa invadente.
 Sperimentare **al massimo un L-xx principale per sessione**; non introdurre obblighi di combattimento, cliffhanger o rivelazioni.
 
-## Scheda operativa attiva — prossima sessione
-**Priorità 1:** rendere percepibili le iniziative del mondo e le conseguenze della trama principale senza imporre scelte.
-**Priorità 2:** distinguere scene da giocare e passaggi da sintetizzare, preservando dialoghi importanti.
-**Priorità 3:** verificare iniziative e assertività credibile dei PNG, oltre alle azioni di istituzioni e trame off-camera; monitorare SEM-05 senza imporre contrasti.
-**Esperimento principale:** L-02, solo nella presentazione di una conseguenza esterna già maturata secondo il dossier 11. Non generare un evento aggiuntivo, non ignorare un tiro di quiete.
-**Vincoli:** nessun retcon; nessuno spoiler al giocatore; non anticipare poteri o risultati per soddisfare il registro; tiri mai manipolati.
+## Consuntivo della Sessione 7 · Chiunque lo avrebbe fatto
+
+**Feedback.** Al giocatore la sessione è piaciuta. Ha segnalato di aver notato un miglioramento sull'accondiscendenza dei PNG. Non ha espresso una valutazione separata delle altre priorità.
+
+**Evidenze e limiti.**
+
+- **SEM-05, da aperto a in verifica.** Martina ha protestato per l'omissione, interrotto la lettura del materiale riservato e chiamato il 112. Ha accettato di aspettare fuori dalla visita. La varietà delle sue risposte dipendeva dal motivo per cui interveniva. Il rischio è scambiare insistenza ripetuta per autonomia. Il riscontro riguarda soprattutto una relazione stretta.
+- **SEM-02 aperto, SEM-03 in verifica.** Esperimento principale L-02. La richiesta di Ventresca ha dato a Nicolò una decisione sulla circolazione della testimonianza. L'aggiornamento successivo è rimasto generico e non permette ancora di valutare l'effetto sul conflitto. L'incontro del mercatino è nato dal suo tiro separato. Non conta come prova di avanzamento dell'arco.
+- **SEM-01 in verifica, SEM-04 in prova.** Efficaci l'ellissi sullo studio e la notte e il cambio di ritmo al mercatino. Dopo il salvataggio, ripetizioni sul fianco e sull'avvisare la dottoressa. Troppe chiuse interrogative. Conservare la pausa emotiva in auto, comprimere le conferme già ottenute.
+- **Continuità e imparzialità.** Errore sul piano dell'ufficio attribuito a Martina senza fonte, corretto in scena. Confermata invece la telefonata sulla cena. Il salvataggio ha rispettato la seconda intenzione del giocatore e la prova autonoma della madre. Dei quattro tiri di Nicolò sono stati comunicati solo i totali. Rendere più facile riferire le facce senza rallentare o ripetere una prova.
+
+## Scheda operativa attiva · Sessione 8
+
+1. **Autonomia e conoscenze.** Prima di una battuta che dipende da un dettaglio, controllare come il PNG l'ha appreso. Verificare che un accordo già raggiunto cambi il comportamento successivo.
+2. **Arco percepibile.** Quando matura una conseguenza, mostrare cosa è cambiato e su quale aspetto si può ancora incidere. Non sostituire la conseguenza con un altro rinvio.
+3. **Ritmo.** Dopo una risposta chiara, lasciare che il PNG compia il passo coerente o si congedi. Tornare sul tema solo se c'è un motivo nuovo. Preservare i momenti che il giocatore vuole approfondire.
+
+**Unico esperimento principale L-06 · Assertività naturale.** Verificare se, in un'interazione adatta anche fuori dall'amicizia, l'interlocutore manifesta una priorità propria con un gesto, una proposta o un limite. Al consuntivo cercare un esempio e valutare se ha cambiato l'interazione senza sottrarre una scelta a Nicolò. Se non c'è occasione, nessuna forzatura. L-02 resta in verifica.
 
 ## Modello di consuntivo (da duplicare e compilare)
 ### Sessione [N] — [titolo]

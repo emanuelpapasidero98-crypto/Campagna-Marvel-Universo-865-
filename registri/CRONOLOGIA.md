@@ -123,3 +123,36 @@ Aggiornare solo con eventi avvenuti o confermati. Distinguere la data dell'event
 - **11:09–11:24.** Lettura e firma, consegna di copie e cartellina blu, contatto comunicato a Bassi. Sara conferma disdetta alle 11:13, Martina scrive alle 11:24. **Fine sul piazzale della Torre**, prima di rispondere.
 
 [Sessione 6](../sessioni/SESSIONE_06.md) · [Stato](STATO_ATTUALE.md) · [Tiri](TIRI.md)
+
+## Sessione 7 · Chiunque lo avrebbe fatto
+
+### Sabato 26 dicembre 2026
+
+| Ora | Evento |
+|---|---|
+| 11:24–11:52 | Dalla Torre al monolocale in taxi, 21,80 €. Appello di Diritto civile fissato in gioco al 18 gennaio 2027, ore 9. |
+| 12:17–13:46 | Riordino, busta della nonna, 200 €, biglietto. Ripasso di civile, prima lettura del fascicolo. Risposte a Martina sull'offerta e a Sara sulla cena. |
+| 13:47–13:53 | Telefonata con Martina. S07-P01 contro Martina, fiducia in lieve calo. Proposta di vedersi dopo le 16. |
+| 14:42–14:51 | Conclusa lettura dei 27 fogli della pratica 184/26. Prima richiesta di chiamata da Ventresca, rimandata. |
+| 15:04–15:39 | S07-P02, ricerca EdilNord e precedenti. Appunti sulla zona di via del Consorzio. |
+| 15:42–15:50 | Secondo messaggio di Ventresca, richiamato alle 15:46. Consenso per Bellini e accenno all'ipotesi EdilNord. Bassi atteso entro il 27. |
+| 15:52–17:08 | Invito a Martina per le 17:30, richiesta cappuccino. S07-P03, Vettori e serie CMR. Appunti a mano e al PC, stampe e nome Chiara Monti. |
+| 17:27–17:36 | Arriva Martina. Visione parziale della pratica, confronto sul rischio, scelta di chiamare Valenti. |
+| 17:36–17:44 | Valenti in vivavoce. Concordata visita, recapito ricevuto. Martina scatta le prime foto confermate della mano. |
+| 17:44–19:12 | Sara, amicizia e ripasso di Procedura civile. Foto inoltrate a Nicolò, proposta nel gruppo per il 29. |
+| 19:20 circa–notte | Tragitto dai genitori, cena dalle 20:03, carte e film. TGR dopo le 22, quattro estratti. Messaggio di Ventresca alle 22:36 visibile al mattino. Notte nella vecchia camera. |
+
+### Domenica 27 dicembre 2026
+
+| Ora | Evento |
+|---|---|
+| 08:32–08:59 | Risveglio a 18 HP. Messaggi di Martina e Sara, conferma del film e preferenza poke. Nicolò annuncia la colazione fuori. |
+| 08:59–09:15 | Aggiornamento alla famiglia su rientro e prova, accordo sul pranzo del 30. Foto della mano inviata a Valenti alle 09:09, ricevuta e giudicata nitida alle 09:12. Arrivo di Martina. |
+| 09:17–09:18 | Golf, deviazione per recuperare il verbale. Invito a pranzo a Martina. A Sara posizione, indirizzo del monolocale e orario delle 20:30. |
+| 09:34–09:38 | S07-I03, S07-N01 e S07-P04. Salvataggio di Giulia al mercatino, −4 HP. Telefonata di Martina al 112, rifiuto dell'ambulanza espresso da Nicolò. |
+| 09:38–09:44 | Congedo, biglietto di Barbieri, cellulari dei passanti. Confronto in auto. Arrivo al portone. |
+| 09:44–09:50 | Chiavi a Martina. Verbale sotto gli appunti di civile, conferma alle 09:48. Lasagne riposte, chiavi e verbale consegnati. |
+| 09:50–10:09 | Promessa a Martina di riferire l'urto in visita, situazione della Fiat di Alessia. Arrivo e parcheggio a Città Studi. |
+| **10:12** | **Caffè delle Magnolie.** Solo ordine di Martina, «Offre il signore». Nessuna consumazione o transazione ancora avvenuta. |
+
+[Sessione 7](../sessioni/SESSIONE_07.md) · [Stato](STATO_ATTUALE.md) · [Tiri](TIRI.md)

@@ -56,3 +56,9 @@ Dimesso alle 07:52. **15/20 HP**. Spalla sinistra in fascia, dolorosa e limitata
 ## Sessione 6 conclusa · 26 dicembre 2026, 11:24
 
 **17/20 HP.** Due notti di riposo e cure. Spalla sinistra in fascia, migliorata ma limitata. Mano destra calda e quasi del tutto sensibile, segni molto attenuati. Nessun potere dimostrato. Ha detto di avere svolto piccoli lavori durante gli studi, senza precisare mansioni o competenze. Ha firmato una giornata di prova retribuita per il 28 con Ventresca & Associati. Non è assunto stabilmente. Sul piazzale della Torre Bellavista con il fascicolo riservato. [Stato, oggetti e agenda](registri/STATO_ATTUALE.md).
+
+## Sessione 7 conclusa · 27 dicembre 2026, 10:12
+
+**14/20 HP.** Aiutando Giulia al mercatino si è interposto fra lei e un carrello carico. Urto al fianco destro, ginocchio destro abraso, spalla sinistra in fascia nuovamente dolente. Ha rifiutato l'ambulanza e promesso di riferire il trauma a Valenti. Nessuna nuova capacità dimostrata. Prima visita prevista alle 10:30 per la mano. È con Martina al Caffè delle Magnolie, prima del proprio ordine.
+
+Ha studiato la pratica di Lambrate e identificato il marchio Vettori tramite fonti storiche. Queste azioni non attribuiscono qualifiche professionali. Appello di Diritto civile il 18 gennaio 2027, ore 9. [Stato, oggetti e agenda](registri/STATO_ATTUALE.md) · [Esiti](registri/TIRI.md)

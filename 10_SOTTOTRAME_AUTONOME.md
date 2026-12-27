@@ -205,3 +205,10 @@ S-01, S-02 e S-03 restano preparate. Nessun elemento permette di identificarle c
 - **Segrate.** E-066. Tre estratti e quarto raggiunto, manca la localizzazione dell'ultimo. Filmato parzialmente recuperato e consegnato ai carabinieri. Nessun riscontro alla famiglia sul suo uso. Valenti disponibile solo come recapito. Auto di Alessia, stima e assicurazione ancora aperte.
 - **Lambrate · Residenze Aurora.** Vicenda emersa, pratica affidata allo studio dall'amministratore. Il 28 dicembre Bassi guida il sopralluogo previsto. Nicolò ha firmato una prova occasionale, non garantita assunzione. [Fonti e testimonianze discordanti](registri/MISTERI_E_INDIZI.md). Separare la causa del crollo dal successivo intervento visibile nelle fotografie. Restano da verificare disponibilità dei testimoni e accessi. Nessun legame automatico con l'arco principale.
 - **S-01** in attesa di chiarimenti. **S-02/S-03** non attivate. Conservare l'autonomia di Sara, Martina, Alessia e della famiglia. Per scadenze e prossima scena usare lo [stato attuale](registri/STATO_ATTUALE.md).
+
+### Chiusura Sessione 7 · 27 dicembre, 10:12
+
+- **Segrate.** Quattro estratti, uno da localizzare. Varco per sonda riservato. [E-083](registri/EVENTI_AUTONOMI.md). Interesse di Nicolò per Vettori e EdilNord, con limiti diversi di identificazione. Valenti ha una foto del 26, deve ancora visitarlo. Nessuna spiegazione dei segni stabilita.
+- **Lambrate.** Nicolò ha studiato la pratica e rivelato solo che ha un'ipotesi sulla costruttrice. Vedi [indizi](registri/MISTERI_E_INDIZI.md). Al controllo verificare disponibilità dei testimoni e istruzioni di Bassi entro la sera. Nessun contatto diretto già avvenuto.
+- **Mercatino.** Incontro autonomo S07-I03. Conseguenze fisiche e familiari distinte dalle altre linee. Telefonini puntati e biglietto del commerciante non equivalgono a filmato pubblicato o rimborso.
+- **Legami.** [Agenda](registri/STATO_ATTUALE.md) e [accordi](registri/RELAZIONI.md). S-01 senza nuove comunicazioni accertate. S-02 e S-03 ancora in preparazione.

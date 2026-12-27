@@ -5,7 +5,7 @@ Repository di riferimento per una campagna narrativa Play by Chat ambientata in 
 ## Avvio rapido
 Leggere nell'ordine: 00_MASTER.md, 01_AMBIENTAZIONE.md, 02_NICOLO_FERRI.md, 03_REGOLE_DI_GIOCO.md, 04_NPG_E_DIALOGHI.md e 05_CONTINUITA.md.
 
-**Sessione 6 conclusa · Ripresa della Sessione 7.** Sabato 26 dicembre 2026, ore 11:24, Milano, piazzale della Torre Bellavista. Nicolò ha la cartellina blu sotto il braccio destro e due messaggi da Martina e Sara. Attendere la scelta del giocatore. Consultare [stato e impegni](registri/STATO_ATTUALE.md), [cronologia](registri/CRONOLOGIA.md), [Sessione 6 · I secondi mancanti](sessioni/SESSIONE_06.md), [schede dei PNG](04_NPG_E_DIALOGHI.md), registri pertinenti e archivio Master.
+**Sessione 7 conclusa · Ripresa della Sessione 8.** Domenica 27 dicembre 2026, ore 10:12, Caffè delle Magnolie, Città Studi. Martina ha ordinato e ha appena detto «Offre il signore». Tocca a Nicolò, che non ha ancora ordinato né pagato. Visita alle 10:30. Leggere [stato e impegni](registri/STATO_ATTUALE.md), [cronologia](registri/CRONOLOGIA.md), [Sessione 7 · Chiunque lo avrebbe fatto](sessioni/SESSIONE_07.md), [schede dei PNG](04_NPG_E_DIALOGHI.md), registri pertinenti, archivio del Master e [priorità SEM](MASTER_EVOLUTION.md).
 
 **Dalla Sessione 6.** Leggere [14 — Architettura narrativa](14_ARCHITETTURA_NARRATIVA.md) per iniziativa, scelte e conclusioni e [13 — Atmosfera Marvel 865](13_ATMOSFERA_MARVEL_865.md) per le scene. Applicare [iniziativa dei PNG](04_NPG_E_DIALOGHI.md) e [ritmo, salti e incontri](11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md) (§§ 3.4, 5.4 e 7.4). Il Master consulta anche il § 11 del dossier 09, riservato. [ISTRUZIONI_PROGETTO.md](ISTRUZIONI_PROGETTO.md) contiene il testo breve per il progetto, senza retroscena.
 

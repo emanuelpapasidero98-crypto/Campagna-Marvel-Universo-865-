@@ -101,3 +101,26 @@ Martina sa da Nicolò che lui pensa di essere stato sfiorato o toccato da un rag
 - **Bassi e Valenti.** Nessun dialogo diretto. Bassi ha il numero di Nicolò, Nicolò ha quello di Valenti. Non invertire le direzioni.
 
 Nessun avviso di variazione di fiducia, rispetto o affetto è stato giocato in S06. Conservare gesti e promesse senza inventare incrementi o penalità.
+
+## Sessione 7 · 26–27 dicembre
+
+### Martina
+
+- **Telefonata del 26.** Scopre l'offerta, i 100 € per la prova e gli 800 € mensili eventuali. Sa che Nicolò ha parlato della mano a Ventresca, gli ha detto che nessun altro conosce la verità e non gli ha mostrato il video. Correzione in scena recepita. Martina aveva parlato di «ufficio di lusso». Apprende il quattordicesimo piano da Nicolò. Nessuna fonte precedente attribuita.
+- **S07-P01. Fiducia leggermente diminuita**, avviso mostrato. Ha colto l'omissione senza identificarla. Preferisce un limite esplicito alla falsa rassicurazione. Alle 17:27 porta cappuccino e cornetto. Nicolò le rivela l'aspetto mutante del lavoro e le mette in mano il fascicolo. Vede le prime pagine e la foto di Elena, si ferma alla dicitura di riservatezza e lo restituisce. Non le attribuire lettura completa, conoscenza dell'altro soccorritore o delle nuove ricerche. Ventresca non sa della visione. Non presupporre diffusione, sanzioni o una valutazione contrattuale già avvenuta.
+- **Visita.** Rifiuta l'idea che sia stato solo Nicolò a coinvolgerla a Segrate. Propone di accompagnarlo, ottiene l'accordo di aspettare fuori. È presente in vivavoce al colloquio con Valenti. Scatta e inoltra le foto della mano. Le mancano ancora ricordi dello scoppio, ha difficoltà a concentrarsi, ripassa con lui e propone lo studio del 29. Nessun nuovo punteggio di fiducia per la successiva vicinanza.
+- **Confidenze.** Sapeva della cena dal 23 in autobus, apprende solo ora che Sara verrà al monolocale. Promette discrezione su Segrate, conosce la versione delle scale riferita anche a Sara. Ribadita amicizia dalle medie. Martina dice di essersi chiesta da più giovane come sarebbe stato stare con Nicolò, non crede di avere avuto una vera cotta. Anche lui se lo è chiesto senza darci peso. Timore reciproco di perdersi. Nessuna relazione pregressa o nuova dichiarata. Battute sul liceo e appellativi affettuosi non dimostrano altro.
+- **Il 27.** Viene con la Golf del padre. Assiste all'urto, suona, chiama il 112 e si oppone al rifiuto dell'ambulanza. Apprezza il gesto, piange per lo spavento e ricorda il pericolo corso per Rinaldi. Riferisce la propria paura, non un secondo episodio in cui Nico sarebbe caduto nella voragine. Recupera verbale, mette lasagne in frigo, ottiene la promessa di parlare dell'urto a Valenti. Accetta il pranzo e intende uscire prima di Sara. Vuole contribuire con i propri risparmi alla Fiat. Alessia ha respinto l'idea per ora secondo Martina. Resta l'intesa di discuterne in tre se necessario.
+
+### Sara e famiglia
+
+- **Sara.** Battute «angioletto» e «diavoletta», messaggi affettuosi. Il 27 chiede della spalla, Nicolò segnala il miglioramento prima del mercatino. Film confermato, preferenza per il poke e dolce quasi pronto. Riceve indirizzo e posizione con proposta delle 20:30. Nessuna notizia del successivo trauma, dell'incarico o di Segrate. Nessuna aspettativa intima o esclusività dedotta.
+- **Famiglia.** Busta della nonna, invito a passare da lei. Cena e notte dai genitori. La mattina del 27 Nicolò parla di prova, possibile remoto, 800 € se assunto, affiancamento e sopralluoghi. Ai genitori racconta di un annuncio in rete. Il padre aveva sentito la versione «colleghi» per l'incontro del 26. Non inventare sospetti, una verifica o un alibi concordato. Giorgio consulta il sito e conferma il sostegno agli studi. Madre orgogliosa e preoccupata per gli esami. Sanno dell'uscita con Martina, ignorano la vera origine della lesione e l'incidente al mercatino. Pranzo del 30 concordato.
+
+### Contatti professionali e testimoni
+
+- **Ventresca.** Consenso circoscritto alla simulazione anonima per Bellini. Nessun via libera a identificare Nicolò, condividere il disegno, parlare della mano o disporre del video. Conosce l'esistenza di un'ipotesi su EdilNord. Chiede di essere consultato prima di contattare la società, Nicolò accetta. Messaggio delle 22:36, accordo sperato non raggiunto, ulteriori questioni da discutere. Nessuna nuova telefonata giocata.
+- **Valenti.** Primo contatto diretto su iniziativa di Nicolò. Non preavvisata, conosce Giorgio da anni. Promette che non riferirà informazioni a lui senza consenso. Conosce nome, numero, racconto parziale di Segrate, visita al San Raffaele, segni, alterazioni della sensibilità e freddo. Ha una foto recente. Non le sono stati riferiti l'altro caso né l'incidente del 27. Non sa automaticamente del vivavoce o della presenza di Martina.
+- **Mercatino.** Madre e figlia ringraziano Nicolò. Renato offre il recapito per eventuali spese. Nessuno scambio di nominativi del soccorritore con la famiglia giocato. Nessun debito o credito stabilito.
+
+Unico avviso di rapporto in S07, quello di Martina alla telefonata del 26.
