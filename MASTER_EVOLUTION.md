@@ -73,20 +73,20 @@ Sperimentare **al massimo un L-xx principale per sessione**; non introdurre obbl
 
 ## Consuntivo della Sessione 7 · Chiunque lo avrebbe fatto
 
-**Feedback.** Al giocatore la sessione è piaciuta. Ha segnalato di aver notato un miglioramento sull'accondiscendenza dei PNG. Non ha espresso una valutazione separata delle altre priorità.
+**Feedback.** Al giocatore la sessione è piaciuta. Ha segnalato di aver notato un miglioramento sull'accondiscendenza dei PNG. Condivide le autocritiche del Master. Ha notato soprattutto la frequenza delle domande a fine intervento. Le singole domande gli sono sembrate naturali e non gli hanno dato fastidio.
 
 **Evidenze e limiti.**
 
 - **SEM-05, da aperto a in verifica.** Martina ha protestato per l'omissione, interrotto la lettura del materiale riservato e chiamato il 112. Ha accettato di aspettare fuori dalla visita. La varietà delle sue risposte dipendeva dal motivo per cui interveniva. Il rischio è scambiare insistenza ripetuta per autonomia. Il riscontro riguarda soprattutto una relazione stretta.
 - **SEM-02 aperto, SEM-03 in verifica.** Esperimento principale L-02. La richiesta di Ventresca ha dato a Nicolò una decisione sulla circolazione della testimonianza. L'aggiornamento successivo è rimasto generico e non permette ancora di valutare l'effetto sul conflitto. L'incontro del mercatino è nato dal suo tiro separato. Non conta come prova di avanzamento dell'arco.
-- **SEM-01 in verifica, SEM-04 in prova.** Efficaci l'ellissi sullo studio e la notte e il cambio di ritmo al mercatino. Dopo il salvataggio, ripetizioni sul fianco e sull'avvisare la dottoressa. Troppe chiuse interrogative. Conservare la pausa emotiva in auto, comprimere le conferme già ottenute.
+- **SEM-01 in verifica, SEM-04 in prova.** Efficaci l'ellissi sullo studio e la notte e il cambio di ritmo al mercatino. Dopo il salvataggio, ripetizioni sul fianco e sull'avvisare la dottoressa. La successione di domande a fine turno è diventata riconoscibile anche quando ciascuna era plausibile. Conservare la pausa emotiva in auto, comprimere le conferme già ottenute.
 - **Continuità e imparzialità.** Errore sul piano dell'ufficio attribuito a Martina senza fonte, corretto in scena. Confermata invece la telefonata sulla cena. Il salvataggio ha rispettato la seconda intenzione del giocatore e la prova autonoma della madre. Dei quattro tiri di Nicolò sono stati comunicati solo i totali. Rendere più facile riferire le facce senza rallentare o ripetere una prova.
 
 ## Scheda operativa attiva · Sessione 8
 
 1. **Autonomia e conoscenze.** Prima di una battuta che dipende da un dettaglio, controllare come il PNG l'ha appreso. Verificare che un accordo già raggiunto cambi il comportamento successivo.
 2. **Arco percepibile.** Quando matura una conseguenza, mostrare cosa è cambiato e su quale aspetto si può ancora incidere. Non sostituire la conseguenza con un altro rinvio.
-3. **Ritmo.** Dopo una risposta chiara, lasciare che il PNG compia il passo coerente o si congedi. Tornare sul tema solo se c'è un motivo nuovo. Preservare i momenti che il giocatore vuole approfondire.
+3. **Ritmo.** Dopo una risposta chiara, lasciare che il PNG compia il passo coerente o si congedi. Tornare sul tema solo se c'è un motivo nuovo. Preservare i momenti che il giocatore vuole approfondire. Mantenere le domande che il PNG ha motivo di fare. Quando la battuta è già completa, lasciare spazio alla risposta anche con un gesto, un silenzio o un'azione. Verificare a fine sessione se la ripetizione resta percepibile, senza imporre quote.
 
 **Unico esperimento principale L-06 · Assertività naturale.** Verificare se, in un'interazione adatta anche fuori dall'amicizia, l'interlocutore manifesta una priorità propria con un gesto, una proposta o un limite. Al consuntivo cercare un esempio e valutare se ha cambiato l'interazione senza sottrarre una scelta a Nicolò. Se non c'è occasione, nessuna forzatura. L-02 resta in verifica.
 
