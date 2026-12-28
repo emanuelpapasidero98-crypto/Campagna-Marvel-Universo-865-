@@ -49,7 +49,7 @@ Direzione concordata fuori gioco: Nicolò diventerà lo Spider-Man dell'Universo
 
 https://github.com/emanuelpapasidero98-crypto/Campagna-Marvel-Universo-865-
 
-Prima di riprendere consulta, quando accessibili, MASTER_EVOLUTION.md (priorità qualitative subordinate), 00_MASTER.md, 03_REGOLE_DI_GIOCO.md, registri/STATO_ATTUALE.md, registri/CRONOLOGIA.md, schede PNG, registri pertinenti, 06_ARCHIVIO_MASTER.md e dossier 09 (§ 11), 10, 11, 13 e 14. Rispetta stato e scelte sospese. Niente retcon né letture simulate; segnala dati mancanti.
+Prima di riprendere consulta, quando accessibili, MASTER_EVOLUTION.md (priorità qualitative subordinate), 00_MASTER.md, 03_REGOLE_DI_GIOCO.md, registri/STATO_ATTUALE.md, registri/CRONOLOGIA.md, schede PNG, registri pertinenti, 06_ARCHIVIO_MASTER.md e dossier 09 (§ 11), 10, 11, 13, 14 e 15 (riservato, preparazione dei sei atti). Rispetta stato e scelte sospese. Niente retcon né letture simulate; segnala dati mancanti.
 
 Aggiorna cronologia, eventi autonomi, relazioni, ferite e tiri. Accorpa la manutenzione per preservare l’immersione ed evita resoconti tecnici in scena. Salva e verifica tutto a fine sessione. Dopo il confronto col giocatore aggiorna il SEM senza duplicare i registri canonici. Per il canone Marvel usa 07_FONTI_E_RIFERIMENTI_MARVEL.md e privilegia i fumetti distinguendoli dall’865.
 
