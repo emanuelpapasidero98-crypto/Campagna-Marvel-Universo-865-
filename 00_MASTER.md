@@ -100,3 +100,8 @@ La campagna parte dalla vita ordinaria di Nicolò a Milano. Non iniziare finché
 
 ## Autonomia attiva dei PNG
 Applicare `03_REGOLE_DI_GIOCO.md`: alleati e avversari possono prendere iniziativa e compiere prove autonome con 2d6, in combattimento e fuori, senza aspettare istruzioni di Nicolò. Mantenere opportunità e tempi equi per tutti i partecipanti, personalità differenziate, conseguenze reali, nessuna protezione narrativa e nessuna onniscienza. Risolvere gli eventi fuori scena significativi senza tiri inutili né spoiler.
+
+
+## Direzione aggiornata — campagna in atti, sandbox parziale
+
+Prevale la struttura concordata in [14 — Architettura narrativa](14_ARCHITETTURA_NARRATIVA.md): un grande conflitto di campagna articolato in atti con obiettivi e conclusioni concreti, 3–5 sessioni e 3–5 ancoraggi indicativi per atto, senza quote obbligatorie. Il sandbox rimane come autonomia del mondo, relazioni e possibilità laterali, ma l'avventura principale deve progredire in modo giocabile. Annuncia spontaneamente in gioco «Atto N — Concluso» e «Atto N+1 — Inizio» quando avvengono, senza spoiler. La fase umana iniziale di Nicolò è già stata ampiamente giocata: acquisizione dei poteri il prima possibile con causalità e spazio per sperimentarli prima del finale dell'atto delle origini. Il nome eroico può nascere da Nicolò o da altri personaggi, in gioco, senza attribuzione o momento prestabiliti. Il numero totale di atti e la collocazione dei lanciaragnatele e del primo intervento non sono ancora concordati. Non modificare retroattivamente le sessioni.
