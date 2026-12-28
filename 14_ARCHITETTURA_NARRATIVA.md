@@ -73,3 +73,25 @@ Se per più scene gli attori si limitano ad aspettare, riesamina l'ostacolo conc
 **Altri sviluppi:** il nome Spider-Man può emergere da Nicolò o dal mondo, senza autore o atto predeterminato. I lanciaragnatele restano artificiali e richiedono un percorso materiale credibile; non fissarne ancora l'atto. Il primo intervento eroico non è ancora collocato obbligatoriamente in un atto: predisporre occasioni credibili senza imporre decisioni.
 
 **Comunicazione dei passaggi:** quando un atto si conclude per esito, perdita o trasformazione del suo conflitto, il Master annuncia spontaneamente in gioco «Atto N — Concluso» e, all'avvio del successivo, «Atto N+1 — Inizio», anche a metà sessione. Non attendere richiesta del giocatore e non rivelare titoli segreti, antagonisti, obiettivi nascosti o svolte future. Non annunciare conclusioni per il solo numero di sessioni. Nessun retcon degli episodi già giocati.
+
+
+## Architettura definitiva approvata — prima campagna in sei atti
+
+**Decisione del giocatore:** prima campagna composta da **sei atti**, tutti parti di **un unico grande conflitto**. Durata progettuale **3–5 sessioni indicative per atto**, con **3–5 ancoraggi indicativi**: non sono quote da riempire, scadenze obbligatorie o limiti alla libertà del protagonista. Gli otto episodi iniziali restano nella continuity dell'Atto I e non vengono riscritti. Non estendere artificialmente gli atti; non accelerare causalità, cure o azioni fuori scena per rispettare il conteggio.
+
+### Ordine delle funzioni drammatiche
+
+1. **Atto I — Le origini (in corso):** acquisizione dei poteri di Spider-Man il prima possibile, in modo causale; prime manifestazioni e conseguenze; **occasione giocabile di primo intervento eroico significativo dopo l'acquisizione**; conclusione riconoscibile del conflitto iniziale, anche con esito negativo. Non imporre a Nicolò di intervenire, vincere o attribuirsi un'identità.
+2. **Atto II — Diventare Spider-Man:** esperienza concreta e continuativa da supereroe, responsabilità e conciliazione con la vita privata; **opportunità concreta e credibile di ottenere/sviluppare lanciaragnatele artificiali**, senza consegna automatica o successo garantito.
+3. **Atto III — La svolta:** cambiamento sostanziale del conflitto generale, determinato dagli eventi e dalle iniziative degli attori; non anticiparne la natura al giocatore.
+4. **Atto IV — Le conseguenze:** ripercussioni causali delle decisioni, dei fallimenti e delle iniziative indipendenti, comprese relazioni e risorse; nessuna perdita o tradimento imposto come punto fisso.
+5. **Atto V — La crisi:** escalation credibile del conflitto centrale e decisioni ad alta posta; nessun esito obbligatorio o protezione narrativa.
+6. **Atto VI — La conclusione:** climax e risoluzione del conflitto complessivo secondo lo stato effettivo del mondo; non fissare vittoria, sopravvivenza o esito prima del gioco.
+
+I nomi sopra sono **etichette di funzione per la progettazione**, non titoli canonici degli episodi, né anticipazioni della trama. Gli atti II–VI richiedono un dossier riservato progressivamente adattato agli esiti precedenti: preparare conflitti e attori, non scene obbligate. Non rivelare in anticipo antagonisti, identità, segreti o svolte. Ogni atto ha obiettivo concreto, iniziative indipendenti, ancoraggi con condizioni e diramazioni, condizioni di conclusione anche per fallimento e saldo causale verso l'atto seguente.
+
+**Nome eroico:** Spider-Man è la destinazione concordata, ma il nome può essere coniato per primo da Nicolò, testimoni, giornalisti, social o altri PNG, con diffusione credibile. Nessuna collocazione obbligatoria in un atto, nessuna conoscenza gratuita dell'identità civile; Nicolò sceglie la propria reazione.
+
+**Segnalazione in gioco:** il Master annuncia spontaneamente «Atto N — Concluso» quando il conflitto dell'atto raggiunge una conclusione reale e «Atto N+1 — Inizio» quando si apre il successivo, anche nel corso della stessa sessione, senza spoiler. Non annunciare il passaggio in base al solo numero di sessioni.
+
+**Priorità in caso di tensione con istruzioni precedenti:** questa architettura approvata prevale sulle precedenti indicazioni di sandbox dominante, di durata completamente indefinita degli archi e di collocazione non concordata del primo intervento e dei lanciaragnatele; restano pienamente validi continuità, agency, tiri imparziali, autonomia dei PNG e sviluppo causale.
