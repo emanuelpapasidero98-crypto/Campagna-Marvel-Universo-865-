@@ -372,11 +372,6 @@ Se nessuna linea cambia, il checkpoint termina senza eventi nuovi. Non inventare
 **Revisione dopo la Sessione 4.** In vigore dalla Sessione 5. Nessun tiro o evento retroattivo.
 
 
-## Integrazione operativa — controllo degli atti
-
-Nei checkpoint già previsti verificare, prima delle sottotrame, obiettivo concreto dell'atto, ancoraggi preparati/attivati/in corso/risolti/trasformati, iniziative autonome e conseguenze effettivamente percepibili da Nicolò. Il riferimento di 3–5 sessioni per atto è un controllo del ritmo, non un orologio che avanza per messaggi; non inventare eventi né comprimere tempi materiali. Se l'atto ha raggiunto un esito definitivo, anche negativo o anticipato, registrare il saldo causale e annunciare spontaneamente la sua conclusione e l'avvio del successivo in gioco, senza spoiler. Non lasciare che il sandbox parziale o la routine congelino il grande conflitto principale; non cancellare la libertà di Nicolò o l'autonomia dei PNG. Vedi [14](14_ARCHITETTURA_NARRATIVA.md).
-
-
-### Checkpoint dopo la conferma della struttura
+## Checkpoint della campagna in sei atti
 
 La prima campagna prevede **sei atti** di un unico conflitto; ad ogni checkpoint registrare l'atto corrente, il suo obiettivo, gli ancoraggi e il saldo causale. Nell'Atto I monitorare il ritmo della trasformazione e la disponibilità di una vera occasione di primo intervento eroico dopo i poteri; nell'Atto II monitorare la possibilità concreta, non l'acquisizione obbligatoria, dei lanciaragnatele artificiali. Per gli atti III–VI monitorare svolta, conseguenze, crisi e conclusione secondo gli esiti reali. Il Master annuncia in gioco ogni transizione effettiva. Vedi [14](14_ARCHITETTURA_NARRATIVA.md).
