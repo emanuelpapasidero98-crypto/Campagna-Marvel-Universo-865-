@@ -370,3 +370,8 @@ Se nessuna linea cambia, il checkpoint termina senza eventi nuovi. Non inventare
 **Stato al 21 dicembre 2026, ore 12:39:** sistema definito; nessun nuovo evento autonomo viene introdotto con la creazione di questo documento. La prima sessione e lo stato di Nicolò restano invariati.
 
 **Revisione dopo la Sessione 4.** In vigore dalla Sessione 5. Nessun tiro o evento retroattivo.
+
+
+## Integrazione operativa — controllo degli atti
+
+Nei checkpoint già previsti verificare, prima delle sottotrame, obiettivo concreto dell'atto, ancoraggi preparati/attivati/in corso/risolti/trasformati, iniziative autonome e conseguenze effettivamente percepibili da Nicolò. Il riferimento di 3–5 sessioni per atto è un controllo del ritmo, non un orologio che avanza per messaggi; non inventare eventi né comprimere tempi materiali. Se l'atto ha raggiunto un esito definitivo, anche negativo o anticipato, registrare il saldo causale e annunciare spontaneamente la sua conclusione e l'avvio del successivo in gioco, senza spoiler. Non lasciare che il sandbox parziale o la routine congelino il grande conflitto principale; non cancellare la libertà di Nicolò o l'autonomia dei PNG. Vedi [14](14_ARCHITETTURA_NARRATIVA.md).
