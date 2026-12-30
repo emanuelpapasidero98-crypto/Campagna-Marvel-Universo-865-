@@ -1,5 +1,5 @@
 # SCP — Sistema di Creazione e Psicologia dei PNG | Marvel Universo 865
-**VERSIONE 0.4 — TEST 3 DOCUMENTATO — BOZZA NON APPROVATA, NON OPERATIVA**
+**VERSIONE 0.4 — AUDIT DI COMPATIBILITÀ DOCUMENTATO — BOZZA NON APPROVATA, NON OPERATIVA**
 **Ramo di lavoro:** `bozza-scp-png-marvel-865`. Nessuna regola qui descritta è attiva nelle sessioni; nessun fatto di campagna viene modificato.
 
 ## 0. Scopo e confini
@@ -236,5 +236,35 @@ In assenza del protagonista, Lucia attende i soccorsi e segnala l'uscita bloccat
 **Miglioramento normativo proposto:** evitare il «tic morale»: il crudele non deve minacciare a ogni battuta, l'opportunista non deve calcolare sempre perfettamente, l'impulsivo non deve esplodere in ogni scena, l'altruista non deve sacrificarsi. La coerenza consiste in priorità e limiti persistenti, con risposte sensibili al contesto. **Non trasformare questo correttivo in una quota obbligatoria di variazioni.**
 
 **Verdetto:** progresso rispetto ai difetti emersi dal primo test; SCP ancora sperimentale, non approvato. Restano necessari una prova interattiva non guidata e un controllo di compatibilità con dossier canonici, senza modificarli.
+
+
+## 26. Audit di compatibilità con dossier canonici — 30 dicembre 2026 (senza spoiler)
+**Metodo:** lettura dei documenti operativi sul ramo principale, confronto delle responsabilità e dei vincoli con SCP; nessuna modifica o reinterpretazione dei fatti canonici. La prova non implica che SCP sia attivo.
+**Fonti effettivamente controllate:** `README.md`, `00_MASTER.md`, `04_NPG_E_DIALOGHI.md`, `05_CONTINUITA.md`, `06_ARCHIVIO_MASTER.md`, `09_PRIMO_ARCO_ORIGINI_NICOLO.md`, `11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md`, `registri/PNG.md`, `registri/RELAZIONI.md`, `MASTER_EVOLUTION.md`.
+
+| Ambito | Esito | Vincolo per SCP |
+|---|---|---|
+| Psicologia, voci, autonomia, assertività | Compatibile, parzialmente sovrapposto a 04 | SCP definisce preparazione, 04 resta guida operativa ai dialoghi. |
+| Identità e conoscenze | Compatibile con PNG e RELAZIONI | Verificare identità, omonimie, fonti, limiti di conoscenza prima di definire o usare un dettaglio. |
+| Memoria e sviluppo | Compatibile con 05 e registri | Annotare solo fatti e mutamenti persistenti nelle sedi esistenti; nessuna seconda scheda canonica. |
+| Fuori scena e ritmo | Compatibile con 11 | SCP non crea checkpoint, orologi, eventi obbligati o progressi automatici. |
+| Antagonisti, segreti e trame | Compatibile con 06 e 09 | Non cambiare retroscena fissati; distinguere verità, ipotesi e conoscenza; nessun esito forzato. |
+| SEM | Compatibile | La prova dei dialoghi avverrà in sessione, con feedback del giocatore; non proclamare esito sulla base delle simulazioni. |
+| Archivio riservato | Attenzione strutturale | Il dossier 06 avverte esplicitamente che la repository è pubblica: «riservato al Master» indica una distinzione narrativa, non controllo tecnico di accesso. Non presentare i file pubblici come segreti protetti. |
+
+### Campioni di continuità verificati senza modifiche
+- **Omonimie e identità:** il registro PNG contiene distinzioni che impediscono di attribuire a una persona i rapporti o le informazioni di un'altra. SCP non può ricostruire legami per somiglianza di nome.
+- **Relazioni:** il registro distingue sentimenti, racconti, fatti e conoscenze non simmetriche. SCP non può inferire affetto, sospetto o confidenze da un semplice tratto psicologico.
+- **Preparazione dell'arco:** i dossier distinguono situazione preparata, iniziativa degli attori e possibilità non ancora realizzate. SCP non può convertire possibilità in eventi né cambiare le motivazioni stabilite.
+- **Continuità temporale:** nessuna biografia aggiunta successivamente può implicare incontri, viaggi, informazioni o azioni incompatibili con cronologia e stato.
+- **Canone Marvel:** l'eventuale condizione sovrumana deve rispettare il roster e le regole della continuity; nessun potere o identità attribuito retroattivamente a PNG già stabiliti.
+
+### Correzione architetturale consigliata
+La «scheda di lavoro proposta» al § 11 è una **traccia mentale o di preparazione temporanea**, non un documento da compilare e conservare in parallelo per ogni PNG. Una volta stabilito un fatto canonico, scriverlo **una sola volta nella sede già pertinente** e rimandare alla fonte. Prima di ogni nuovo dettaglio controllare se esiste già un vincolo. Se esiste conflitto, non inventare una soluzione silenziosa.
+
+### Decisione sui test dialogici
+Il giocatore ha scelto di **rinviare la validazione dei dialoghi al gioco reale**. Nessun ulteriore test scritto è richiesto come condizione preliminare. Se SCP sarà approvato, verificare nelle sessioni autentiche naturalezza, differenziazione, crudeltà non addolcita, irrazionalità contestuale, limiti e agency tramite SEM, senza forzare scene dimostrative o anticipare sviluppi.
+
+**Verdetto dell'audit:** nessuna incompatibilità strutturale rilevata nei documenti esaminati. Il rischio principale è duplicare informazioni o trasformare la preparazione in obblighi di scena; la correzione sopra lo contiene. Non è una prova empirica di riuscita dei dialoghi. Nessuna modifica al canone o alle istruzioni operative.
 
 **Stato finale:** proposta da discutere. Non richiamare questo documento nei file operativi e non usarlo durante le sessioni finché non sarà approvato.
