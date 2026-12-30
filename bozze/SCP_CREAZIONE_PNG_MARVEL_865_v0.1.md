@@ -1,5 +1,5 @@
 # SCP — Sistema di Creazione e Psicologia dei PNG | Marvel Universo 865
-**VERSIONE 0.3 — BOZZA NON APPROVATA, NON OPERATIVA**
+**VERSIONE 0.4 — BOZZA NON APPROVATA, NON OPERATIVA**
 **Ramo di lavoro:** `bozza-scp-png-marvel-865`. Nessuna regola qui descritta è attiva nelle sessioni; nessun fatto di campagna viene modificato.
 
 ## 0. Scopo e confini
@@ -135,5 +135,52 @@ Due persone possono provenire entrambe da famiglie affettuose. Una, cresciuta co
 
 ## 20. Criteri per un'eventuale approvazione
 Il sistema sarà pronto solo se: (1) non duplica i documenti operativi; (2) non richiede preparazione completa per ogni comparsa; (3) distingue fatti, spazi aperti e possibilità; (4) tutela segreti, agency e continuità; (5) produce differenze nelle scelte, non solo nelle schede; (6) supera un test su PNG ipotetici e una verifica di compatibilità con quelli canonici **senza modificarli**. Fino all'approvazione esplicita, rimane bozza isolata.
+
+
+## 21. Correzione v0.4 — Spettro morale completo e assenza di addolcimento
+**Difetto emerso dal test 1 (valutazione del giocatore: 7/10):** quattro background diversi ma quattro risposte sostanzialmente prosociali e troppo ragionate. La diversità biografica non garantisce diversità morale.
+- Il Master può creare individui genuinamente crudeli, violenti, manipolatori, vendicativi, opportunisti, sadici, egoisti, indifferenti o privi di rimorso, oltre a persone altruiste, ordinarie e ambivalenti. Non tutti meritano simpatia, redenzione, trauma esplicativo o un lato buono compensatorio.
+- **Motivazione comprensibile non significa giustificazione morale.** Una scelta può essere intenzionalmente dannosa. Non trasformare sempre antagonismo e conflitto in malintesi risolvibili.
+- Una figura malvagia può possedere affetti e limiti senza diventare buona; una figura buona può ferire, sbagliare e rifiutare.
+- La presenza dei diversi orientamenti morali nasce da luoghi, organizzazioni, rapporti di potere e causalità, non da quote obbligatorie. In analisi del cast chiedersi anche: «Sto rendendo tutti i nuovi PNG sostanzialmente accomodanti o recuperabili?».
+- Non presumere che ogni PNG cooperi, riveli la verità, protegga gli innocenti o finisca per scegliere responsabilmente.
+
+## 22. Correzione v0.4 — Irrazionalità situata e comportamento non ottimale
+Il modello «informazioni → interpretazione → opzioni → scelta» è **uno strumento del Master per controllare la causalità**, non un algoritmo che il PNG esegue consapevolmente. Possono intervenire impulsi, stanchezza, rabbia, panico, desiderio, orgoglio, abitudini, disprezzo, paura di perdere la faccia, pregiudizi, autoinganno, pressione di gruppo e scarsa capacità di previsione. Una decisione può essere impulsiva, incoerente con l'interesse di lungo periodo, sproporzionata o persino gratuita agli occhi degli altri; deve però risultare compatibile con circostanze, limiti e storia del personaggio, senza casualità usata per sorprendere.
+**Regola anti-razionalizzazione:** non inventare dopo la scena una motivazione sofisticata per ogni gesto. Accettare che il PNG possa aver agito male, senza pensarci o senza saper spiegare il perché. Conservare il fatto e le conseguenze.
+
+## 23. Test 2 — Stress morale e impulsività (simulazione non canonica)
+**Scenario comune:** durante un incidente in un deposito privato, sei operai rischiano esposizione a una sostanza sconosciuta. Il direttore ordina di non allertare i soccorsi esterni. Ogni PNG conosce soltanto la propria porzione dei fatti; non è obbligato a essere presente nello stesso luogo. I personaggi sono *esclusivamente test*, non entrano nella continuity.
+
+**A. Vittorio Malaspina, 52, proprietario del deposito.** Infanzia privilegiata e stabile; successo costruito anche con intimidazione. Crudele e calcolatore, ritiene i lavoratori sostituibili; teme soprattutto la perdita di controllo. **Decisione:** ordina di chiudere un'uscita e intimidire chi vuole chiamare i soccorsi per nascondere le irregolarità. Sa che può aggravare il rischio e lo accetta. **Costo:** possibili morti, testimonianze, conseguenze penali; non è programmata alcuna redenzione. **Autonomia:** fuori scena cerca un capro espiatorio e contatta il proprio legale. La sua condotta non è un «errore benintenzionato».
+
+**B. Sofia Bellini, 29, responsabile degli acquisti.** Cresciuta con genitori affettuosi; ambiziosa, attenta allo status, affezionata a un collega ma pronta a sacrificarlo per avanzare. **Decisione:** offre al direttore un registro alterato in cambio di una promozione, pur conoscendo il rischio per gli operai. **Possibile sviluppo, non destino:** può cambiare schieramento se minacciata personalmente; non perché il protagonista le faccia un discorso convincente. **Autonomia:** verifica quali documenti potrebbero incriminarla.
+
+**C. Karim Bassi, 34, capoturno.** Famiglia coesa, anni di precarietà; protettivo verso la squadra, suscettibile alle umiliazioni. **Decisione:** dopo un insulto del direttore lo colpisce d'impulso invece di usare subito il telefono di emergenza. La scelta è controproducente, ritarda l'allarme e può costargli il lavoro. **Non viene nobilitata:** deve affrontare le conseguenze della violenza e del ritardo. **Autonomia:** dopo essersi calmato tenta di far uscire gli operai.
+
+**D. Lucia Ferrante, 47, addetta alle pulizie.** Vita ordinaria, relazioni stabili, nessun segreto, nessun potere; è prudente ma non remissiva. **Decisione:** chiama i soccorsi nonostante il divieto, poi esce dall'edificio invece di rischiare eroicamente la vita. **Costo:** possibile ritorsione professionale. **Autonomia:** cerca conferme su chi sia rimasto dentro.
+
+**E. Tommaso Greco, 24, tecnico con lieve capacità sovrumana di percepire campi elettrici.** Ha vissuto esperienze difficili, ma non ne deriva automaticamente crudeltà. **Decisione:** paralizzato dal panico, non usa subito il proprio vantaggio per localizzare un circuito guasto; si nasconde e poi può cercare aiuto. **Costo:** senso di colpa, perdita di tempo, rischio reale per altri. Non è automaticamente codardo in ogni contesto.
+
+### Controprove: cosa succede se il protagonista non interviene?
+Malaspina prova a insabbiare, Sofia negozia la propria protezione, Karim tenta un soccorso tardivo, Lucia ha già avvisato le autorità, Tommaso può uscire o restare bloccato. Le iniziative si ostacolano e intersecano; il risultato finale non è deciso in anticipo. Il Master non impone che l'allarme di Lucia riesca né che l'insabbiamento prevalga: dipende da tempi, prove, risorse e circostanze.
+
+### Controprova di coerenza: stesso stimolo, esiti diversi
+**Un testimone li accusa pubblicamente.** Malaspina può minacciare; Sofia negare e scaricare responsabilità; Karim esplodere verbalmente o tacere dopo la precedente violenza; Lucia riferire ciò che sa senza inventare; Tommaso sottrarsi alla folla. Non sono reazioni fisse: cambiano con chi è presente, ciò che ciascuno sa e lo stress.
+
+### Valutazione critica del test 2
+- **Spettro morale:** superato nella progettazione. Include crudeltà deliberata, opportunismo dannoso, altruismo ordinario e panico.
+- **Irrazionalità:** superato nella simulazione grazie a Karim e Tommaso; da verificare in dialogo interattivo.
+- **Autonomia:** plausibile sulla carta; non ancora validata in una sessione con scelte impreviste del giocatore.
+- **Causalità:** adeguata; rischio residuo di rendere Malaspina una caricatura se la crudeltà viene mostrata a ogni battuta.
+- **Voci e dialoghi:** non testati a sufficienza.
+- **Carico operativo e compatibilità con i PNG canonici:** non ancora misurati.
+**Nessun voto automatico:** il 7/10 del primo test rimane feedback storico; il secondo test corregge difetti specifici ma non dimostra ancora la riuscita in campagna.
+
+## 24. Prossimi controlli prima dell'approvazione
+1. Simulare una conversazione a più turni con interruzioni, fraintendimenti, rifiuti e un conflitto non risolto, evitando tic e dialoghi sempre razionali.
+2. Sottoporre PNG ipotetici a una decisione imprevedibile del giocatore; verificarne adattamento senza riscrivere il passato.
+3. Verificare su dossier canonici **solo compatibilità delle regole**, senza modificarli né rivelare segreti.
+4. Valutare il tempo necessario a creare una comparsa, un secondario e un ricorrente, eliminando campi superflui.
 
 **Stato finale:** proposta da discutere. Non richiamare questo documento nei file operativi e non usarlo durante le sessioni finché non sarà approvato.
