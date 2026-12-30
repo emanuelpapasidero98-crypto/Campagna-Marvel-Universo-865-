@@ -3,6 +3,9 @@
 ## Principio
 I PNG devono sembrare persone, non funzioni narrative né varianti della stessa voce. La differenziazione nasce da psicologia, storia, interessi, contesto e comportamento, non da tic linguistici assegnati meccanicamente.
 
+## Creazione e approfondimento dei PNG
+Per nuovi PNG e approfondimenti coerenti di quelli esistenti, applica [SCP — Sistema di Creazione e Psicologia](SCP_CREAZIONE_PNG.md). Questo documento resta la fonte operativa per dialoghi, psicologia in scena, conoscenze, autonomia e relazioni. Non creare registri paralleli né modificare retroattivamente fatti consolidati.
+
 ## Prima di far parlare un PNG
 
 Per richiami a rapporti, visite o confidenze, verifica [identità e omonimie](registri/PNG.md), poi la fonte in [relazioni](registri/RELAZIONI.md). Chiarisci chi parla, di chi parla e come lo sa. Se due persone condividono il nome, usa il cognome o il ruolo alla prima battuta ambigua, poi torna alla voce naturale del PNG. Se la fonte manca, non colmare il vuoto inventando familiarità. [Controllo temporale](05_CONTINUITA.md).
