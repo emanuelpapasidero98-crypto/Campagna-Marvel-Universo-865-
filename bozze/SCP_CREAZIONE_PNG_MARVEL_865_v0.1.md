@@ -1,5 +1,5 @@
 # SCP — Sistema di Creazione e Psicologia dei PNG | Marvel Universo 865
-**VERSIONE 0.2 — BOZZA NON APPROVATA, NON OPERATIVA**
+**VERSIONE 0.3 — BOZZA NON APPROVATA, NON OPERATIVA**
 **Ramo di lavoro:** `bozza-scp-png-marvel-865`. Nessuna regola qui descritta è attiva nelle sessioni; nessun fatto di campagna viene modificato.
 
 ## 0. Scopo e confini
@@ -93,5 +93,47 @@ Confrontare i PNG rilevanti già esistenti per: passato, status socioeconomico, 
 4. Come confrontare la varietà del cast senza burocratizzare la conduzione?
 5. Quali test di compatibilità con i PNG già canonici effettuare senza riscriverli?
 6. Quanto sintetica deve restare l'analisi delle lacune durante la creazione in sessione?
+
+## 13. Psicologia causale e decisioni situate (proposta v0.3)
+La psicologia non è una lista di aggettivi: è il modo in cui un individuo interpreta fatti e sceglie in condizioni concrete. Per i PNG significativi, preparare **priorità attuale, convinzione sul mondo, soglia di rischio, punto sensibile e strategia abituale**. Prima di una decisione rilevante, considerare in modo sintetico: **fatti conosciuti → interpretazione personale → interessi e valori in conflitto → opzioni realmente disponibili → scelta e costo accettato**. Non calcolare meccanicamente ogni dialogo. Temperamento e convinzioni influenzano le probabilità di scelta, non impongono automatismi. I PNG possono sbagliare e agire contro il proprio interesse per ignoranza, emozione, abitudine, pressione o conflitto di valori. Non inventare diagnosi cliniche per giustificare comportamenti.
+
+### Identità pubblica, privata e percepita
+Distinguere, se rilevante, come il PNG **si racconta**, come **agisce in privato**, come **viene percepito** e quali elementi **non comprende di sé**. Le divergenze devono derivare da comportamenti osservabili, non da una contraddizione obbligatoria. Un PNG può essere sincero, coerente e psicologicamente interessante senza segreti o doppiezze.
+
+## 14. Background che produce conseguenze, non etichette (proposta v0.3)
+Ogni elemento significativo del passato deve avere almeno una possibile ricaduta concreta: competenza, legame, convinzione, opportunità, abitudine, limite, risorsa o conflitto. Non serve trasformare ogni ricordo in un indizio di trama. La varietà si valuta su **esperienze e prospettive**, non sulla somma di traumi. Evitare la falsa equivalenza «passato difficile = complessità». Un'infanzia serena può produrre fiducia, aspettative elevate, ingenuità, senso del dovere o nessuno di questi esiti, secondo le esperienze individuali.
+
+**Tre livelli di certezza:** (A) fatto già canonico o preparato e necessario alla causalità; (B) dettaglio aperto, non ancora stabilito; (C) ipotesi futura condizionata. Un elemento B può essere definito in seguito soltanto se compatibile con tutte le evidenze pregresse. Un elemento C non va raccontato come destino.
+
+## 15. Relazioni multidimensionali e memoria selettiva (proposta v0.3)
+Per i rapporti importanti distinguere, quando utile, **fiducia, affetto, rispetto, dipendenza, paura, obbligo e interesse**. Non usare un unico valore numerico che li appiattisca. Annotare soltanto gli eventi che hanno modificato una convinzione, un limite o una condotta; non ogni conversazione. Le persone possono interpretare diversamente lo stesso evento e ricordarlo in modo imperfetto. Un rifiuto non equivale a ostilità, un gesto gentile non equivale a fedeltà. Le relazioni non ruotano tutte intorno a Nicolò.
+
+## 16. Segreti, svolte e tradimenti: prova di causalità (proposta v0.3)
+Prima di un tradimento, una rivelazione o un cambio di schieramento rilevante, il Master deve poter ricostruire **motivazione preesistente o sviluppata in scena; opportunità; conoscenze; costo; decisione; conseguenze**. Se una svolta dipende da un segreto già vero nel passato, il suo nucleo va fissato in anticipo nel dossier riservato. Se dipende da una scelta futura, mantenerla condizionale e non predisporre indizi come se l'esito fosse certo. I segreti non devono essere scoperti obbligatoriamente, né i tradimenti avvenire per necessità di trama. Il Master non modifica retroattivamente motivazioni e fatti per rendere inevitabile un colpo di scena.
+
+## 17. Procedura leggera di creazione e promozione (proposta v0.3)
+**Comparsa (pochi secondi):** funzione sociale plausibile, obiettivo presente, tratto osservabile; nessuna scheda completa.
+
+**Nuovo PNG significativo (breve preparazione):** verificare situazione e lacune del cast senza quote; definire background pertinente, desiderio, limite, prospettiva, due relazioni o contesti esterni se appropriati, conoscenze effettive, voce; fissare i fatti indispensabili prima di usarli.
+
+**Ricorrente o strutturale (approfondimento mirato):** aggiungere conflitti interni, valori, risposta allo stress, agenda fuori scena, risorse, costi, rete sociale, eventuale condizione Marvel e segreti riservati. Approfondire ciò che serve a decisioni concrete; non compilare campi per completezza estetica.
+
+**Dopo eventi rilevanti:** registrare solo mutamenti persistenti, informazioni apprese, decisioni e rapporti cambiati nelle sedi canoniche già esistenti. Non creare registri paralleli. La promozione da comparsa a ricorrente non autorizza retcon.
+
+## 18. Controlli di qualità e rapporto con il SEM (proposta v0.3)
+In revisione post-sessione, **solo quando utile**, verificare:
+- **Differenziazione comportamentale:** PNG diversi avrebbero potuto interpretare lo stesso evento in modo differente? Le loro scelte riflettono valori e conoscenze specifici?
+- **Autonomia:** hanno perseguito interessi propri anche quando non servivano Nicolò o la scena?
+- **Causalità:** le svolte importanti erano motivate prima dell'esito e rispettano informazioni e opportunità?
+- **Voce:** dialoghi e gesti risultano riconoscibili senza tic ripetuti o domande finali automatiche?
+- **Varietà organica:** il cast offre prospettive differenti senza personaggi introdotti artificialmente?
+- **Efficienza:** la preparazione ha migliorato il gioco oppure ha rallentato il ritmo?
+Il SEM identifica **un problema concreto e una modifica verificabile per volta**, senza revisioni retroattive del canone. Non richiedere report o metriche per ogni PNG.
+
+## 19. Mini-test illustrativo non canonico (proposta v0.3)
+Due persone possono provenire entrambe da famiglie affettuose. Una, cresciuta con aspettative di eccellenza, teme di deludere e nasconde un errore professionale; l'altra, abituata a risolvere i conflitti apertamente, ammette l'errore ma rifiuta che un superiore lo usi per umiliarla. Background simili non implicano reazioni identiche; background diversi non garantiscono differenza se le scelte restano stereotipate. Questo esempio **non crea PNG, eventi o fatti nell'Universo 865**.
+
+## 20. Criteri per un'eventuale approvazione
+Il sistema sarà pronto solo se: (1) non duplica i documenti operativi; (2) non richiede preparazione completa per ogni comparsa; (3) distingue fatti, spazi aperti e possibilità; (4) tutela segreti, agency e continuità; (5) produce differenze nelle scelte, non solo nelle schede; (6) supera un test su PNG ipotetici e una verifica di compatibilità con quelli canonici **senza modificarli**. Fino all'approvazione esplicita, rimane bozza isolata.
 
 **Stato finale:** proposta da discutere. Non richiamare questo documento nei file operativi e non usarlo durante le sessioni finché non sarà approvato.
