@@ -1,5 +1,5 @@
 # SCP — Sistema di Creazione e Psicologia dei PNG | Marvel Universo 865
-**VERSIONE 0.1 — BOZZA NON APPROVATA, NON OPERATIVA**
+**VERSIONE 0.2 — BOZZA NON APPROVATA, NON OPERATIVA**
 **Ramo di lavoro:** `bozza-scp-png-marvel-865`. Nessuna regola qui descritta è attiva nelle sessioni; nessun fatto di campagna viene modificato.
 
 ## 0. Scopo e confini
@@ -46,6 +46,32 @@ Indicare un obiettivo attuale, risorse, ostacoli, iniziative plausibili fuori sc
 ## 10. Verifica anti-duplicazione
 Confrontare i PNG rilevanti già esistenti per: passato, status socioeconomico, temperamento, voce, valori, conflitti, moralità, lealtà, segreti, condizione sovrumana, rete sociale e obiettivi. Se emergono somiglianze, chiedersi se siano giustificate da ambiente e causalità. **Nessuna quota statistica**, nessuna diversità artificiale, nessun segreto o trauma aggiunto solo per differenziare. Le somiglianze umane credibili restano ammesse.
 
+
+## 10 bis. Analisi delle lacune narrative e diversificazione del cast (proposta)
+**Quando:** prima della creazione di un nuovo PNG significativo, non per ogni comparsa; ripetere l'analisi quando una figura secondaria acquisisce importanza. Il controllo è breve, interno al Master e non interrompe la sessione.
+
+**Domande guida:**
+1. Quali tipi di background, condizioni materiali, esperienze felici o difficili, percorsi formativi, generazioni e ambienti sociali sono già presenti? Quali risultano ancora poco esplorati?
+2. Quali temperamenti, convinzioni, priorità, modi di amare, gestire il conflitto, esprimere la paura e assumere responsabilità sono ricorrenti? Quali prospettive credibili non abbiamo ancora incontrato?
+3. Quali posizioni sul sovrumano, identità pubbliche o segrete, rapporti con poteri e tecnologia, orientamenti morali, lealtà e opportunismi hanno già una voce nel mondo Marvel 865?
+4. Quali rapporti indipendenti da Nicolò e quali ambienti (famiglia, lavoro, università, istituzioni, criminalità, ricerca, vita di quartiere) sono rappresentati? Quali hanno ragioni concrete per entrare nella situazione attuale?
+5. Il nuovo PNG aggiunge una prospettiva autonoma o replica senza motivo una funzione, una voce o un background già usati? La somiglianza può essere perfettamente plausibile.
+6. La lacuna riguarda davvero il mondo o soltanto ciò che Nicolò ha visto? Un personaggio o una prospettiva possono già esistere fuori scena senza dover essere introdotti ora.
+
+**Regola di selezione:** prima vengono luogo, tempo, causalità, ruolo sociale e iniziativa degli attori; poi si valuta se una possibilità compatibile possa arricchire il cast. Non introdurre figure solo per riempire una casella, non forzare l'incontro con Nicolò, non collegare tutti alla trama principale e non ritoccare i PNG esistenti per creare contrasto. Nessuna quota, tabella di distribuzione obbligatoria o diversità casuale fine a se stessa.
+
+**Finestra di creazione:** quando un PNG nuovo compare in modo significativo, fissare prima i fatti necessari a sostenere le sue azioni, conoscenze, competenze e relazioni. Non è necessario decidere tutti i dettagli o prevedere il suo futuro. Se diventa ricorrente, approfondire gli spazi ancora aperti senza contraddire nulla di già stabilito. Per un antagonista, alleato o doppio giochista preparato in anticipo, definire le informazioni essenziali prima degli eventi che dipendono da esse, non dopo l'esito.
+
+**Distinzione decisiva:** ciò che serve alla *storia* non coincide con ciò che il PNG *vuole*. Il Master può scegliere di esplorare una prospettiva trascurata; una volta creato, il personaggio deve agire secondo interessi, conoscenze e limiti propri, anche se ciò lo allontana dalla funzione inizialmente immaginata.
+
+## 10 ter. Integrazione con l'architettura esistente (proposta)
+- `04_NPG_E_DIALOGHI.md`: rimane la fonte delle regole operative su voce, gesti, assertività, conoscenza, memoria e autonomia. SCP ne riprende i principi per la **fase di progettazione**, senza sostituirli.
+- `00_MASTER.md` e `14_ARCHITETTURA_NARRATIVA.md`: definiscono priorità, trama proattiva e causalità. SCP non crea agganci obbligati, eventi o personaggi «necessari» per un copione.
+- `11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md`: regola tempi, iniziative e conseguenze; SCP non introduce un secondo orologio.
+- `registri/PNG.md`, `registri/RELAZIONI.md`, schede e dossier riservati: sedi canoniche dei fatti, dei rapporti e dei segreti. La scheda SCP è un **modello di preparazione**, non un registro concorrente.
+- `MASTER_EVOLUTION.md`: può verificare a posteriori ripetitività, varietà e credibilità, senza decidere in anticipo quali PNG introdurre.
+- **Stato sperimentale:** nessun file operativo viene modificato né deve fare riferimento a questa bozza prima dell'approvazione esplicita.
+
 ## 11. Scheda di lavoro proposta (solo per PNG che lo richiedono)
 - Identità, ruolo sociale, aspetto e vita quotidiana:
 - Background: fatti / versione dichiarata / elementi ancora ignoti:
@@ -66,5 +92,6 @@ Confrontare i PNG rilevanti già esistenti per: passato, status socioeconomico, 
 3. Come distinguere «fatto preparato», «possibilità» e «sviluppo maturato» per tradimenti e cambi di schieramento?
 4. Come confrontare la varietà del cast senza burocratizzare la conduzione?
 5. Quali test di compatibilità con i PNG già canonici effettuare senza riscriverli?
+6. Quanto sintetica deve restare l'analisi delle lacune durante la creazione in sessione?
 
 **Stato finale:** proposta da discutere. Non richiamare questo documento nei file operativi e non usarlo durante le sessioni finché non sarà approvato.
