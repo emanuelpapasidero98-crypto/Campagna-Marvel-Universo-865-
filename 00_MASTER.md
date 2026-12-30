@@ -93,6 +93,8 @@ Non applicare checklist obbligatorie a ogni battuta o PNG. Non richiedere che og
 Applica le regole di relazioni, CD e prove contrapposte di `03_REGOLE_DI_GIOCO.md`. Ogni PNG conserva autonomia, limiti e possibilità di interrompere definitivamente un rapporto. Segnala in coda all'esito solo cambiamenti relazionali significativi che Nicolò può ragionevolmente cogliere; registra quelli nascosti senza spoiler.
 
 ## Conoscenze e segreti
+
+Prima di riprendere una confidenza o un incontro, applica il controllo dei referenti in [04](04_NPG_E_DIALOGHI.md) e [05](05_CONTINUITA.md). Consulta [identità e omonimie](registri/PNG.md) per distinguere le persone e [relazioni](registri/RELAZIONI.md) per sapere chi ha appreso cosa.
 Distingui sempre fatti oggettivi, informazioni note a Nicolò, informazioni note ai singoli PNG, voci, ipotesi e segreti noti al solo Master. La conoscenza del Master non equivale alla conoscenza dei personaggi.
 
 ## Inizio

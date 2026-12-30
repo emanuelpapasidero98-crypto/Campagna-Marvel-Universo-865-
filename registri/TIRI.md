@@ -147,3 +147,22 @@ Attività urbana ordinaria per i quattro contesti. Nessun nuovo tiro per gli ult
 | S07-F10 | 27, turno dalle 08 | +1 preavviso −1 festivo | 3 + 6 + 0 = 9 | Parziale, due fino alle 14 |
 
 [Conseguenze e limiti di conoscenza](EVENTI_AUTONOMI.md) · [Cronologia](CRONOLOGIA.md)
+
+## Sessione 8 · Domenica 27 dicembre 2026
+
+Nessuna prova di Nicolò o contrapposta pendente. Nessun tiro di abilità per le manifestazioni osservate. Nessun tiro ricostruito a posteriori. HP 14/20 in apertura e in chiusura, nessun recupero automatico dopo le cure.
+
+### Incontro contestuale
+
+| ID | Intervallo e contesto | D1 | D2 | Mod. | Totale ed esito |
+|---|---|---|---|---|---|
+| S08-I01 | 13:40–14:10, rientro in Golf al monolocale, traffico ordinario | 4 | 1 | 0 | 5, quiete |
+
+### Fuori scena · riservato al Master
+
+| ID | Orario | Posta e modificatori | D1 + D2 | Totale | Esito |
+|---|---|---|---|---|---|
+| S08-F01 | 11:15–12:55 | Rizzi cerca seconda reperibilità pomeridiana, +1 turnazione −1 festivo −1 pochi disponibili | 3 + 6 = 9 | 8 | Parziale, copertura doppia fino alle 18 |
+| S08-F02 | 11:35–12:45 | Segrate, sonda dal varco laterale, +2 squadra e attrezzatura −2 detriti e angoli ciechi | 3 + 3 = 6 | 6 | Fallimento, gomito ostruito, disperso non localizzato |
+
+[Esiti e limiti di conoscenza](EVENTI_AUTONOMI.md).

@@ -121,3 +121,31 @@ Pioltello, lavori scolastici del 2025 successivi al filmato del 2022. Rozzano, i
 ### Mano e mercatino
 
 Nessuna foto dei segni iniziali accertata. I segmenti di Martina precedono la perdita del guanto. Le foto del 26 sotto la lampada mostrano tre linee molto attenuate. Nicolò presenta a Valenti il contatto come possibile e distingue il freddo precedente. Nessun accertamento nuovo ancora svolto. Al mercatino due telefoni puntati verso la scena, nessuna certezza di registrazione, identità visibile, pubblicazione o collegamento ad altre vicende.
+
+## Sessione 8 · 27 dicembre, ore 14:47 circa
+
+### Mano di Nicolò · sequenza osservata
+
+| Circostanza | Riscontro | Limite |
+|---|---|---|
+| Catena di Segrate | Vibrazione attraverso il guanto destro prima dell'esplosione, già attestata. Il freddo precede la perdita del guanto. | Contatto diretto fra pelle e filamento non provato. |
+| Diapason, 10:46 circa | Dopo il normale stimolo, seconda vibrazione lenta e profonda dalla base dell'indice al palmo, ancora presente a rebbi fermi. Aumenta chiudendo la mano, diminuisce riaprendola. Polso ruotato senza variazioni apprezzabili. Valenti sente l'ultima pulsazione. | Aprire e chiudere di nuovo senza diapason non la riproduce. |
+| Ecografia, 10:50 | Traccia chiara sottocutanea con breve diramazione. Pizzicore, calore sui segni e tremolio dell'immagine. Cessano dopo la rimozione della sonda. Sul braccio di Valenti immagine stabile. | Natura della traccia, origine del disturbo e relazione con la luce azzurra ignote. |
+| Telefono, 13:34 | Brevissimo formicolio nel palmo alla fine della vibrazione del telefono. | Nessun altro riscontro. |
+| Blister, circa 14:47 | Aderenza all'indice destro, poi al pollice. Plastica incurvata, alluminio deformato con impronta al distacco. Dita asciutte. | Martina voltata verso il lavandino. Nessun dolore, calore o vibrazione percepiti. |
+| Bicchiere, subito dopo | Prova intenzionale. Mignolo e anulare si separano, indice e medio destri trattengono lateralmente il bicchiere con acqua senza pollice. Martina osserva. | Nessun rilascio ancora tentato sul vetro dopo questa presa. Nessuna prova del carico massimo, di altre superfici, parti del corpo o controllo volontario. |
+
+Valenti considera un'alterazione nervosa o una presenza nei tessuti sensibile alle sollecitazioni. Entrambe ipotesi. Suoi tre **precedenti distinti** (due alterazioni permanenti, una luminescenza regredita) estranei al conteggio di Segrate. Primi esami ematici del 27 senza variazioni rilevanti riferite. Esiti residui attesi.
+
+### Tre segnalazioni di Segrate, compreso Nicolò
+
+- **Paolo Bernasconi**, vigile del fuoco di E-009, cinque ramificazioni sull'avambraccio sinistro. Parapetto avvertito vibrare attraverso l'equipaggiamento. Nessuno degli altri gli riferisce lo stesso. Vide la luce dal piazzale, scese quando era buio. A 4–5 m osservò doppia parete lacerata, base e bracci piegati o spezzati. Due colleghi più vicini. Non identifica contenuto o sigla.
+- **Foto mostrata** del 26 alle 11:37, tracce quasi scomparse. Il 27 sono visibilmente azzurre e lunghe circa 15 cm. **Racconto** di Paolo, fitte dalle 04:00 circa ogni mezz'ora fino alle 07 circa, tavolo con oggetti sollevato di una spanna verso le 07:35 col braccio appoggiato, moglie presente secondo lui, dolore poi sparito. Messaggio di assenza alle 07:42, arrivo verso le 08:20, nessuna uscita. Paolo esclude una vibrazione domestica. Nicolò l'ha inclusa raccontando a Martina l'episodio e crede che sia stato Paolo. Martina dubita della causa. Nessuna conferma indipendente.
+- **Terza persona** senza identità nota, secondo Sala tramite Valenti vista il 23 alle 16:40, prima della seconda esplosione, freddo e ipoestesia alle dita senza striature documentate. Non identificarla con Rinaldi, Martina o il disperso. Nessuna eziologia comune stabilita.
+
+### Ricerche e comunicazioni
+
+- **Vettori.** Le osservazioni di Paolo sono compatibili con alcuni elementi della serie CMR. Restano aperti modello, acquirente del 2014, committente, configurazione e contenuto. Le applicazioni di catalogo e la battuta sulla radioattività non identificano il contenuto. Ricerche inviate, Ventresca chiede dell'acquirente alle 14:41.
+- **EdilNord.** Ventresca riferisce gli estremi reperiti della pratica del 2020, lotto diverso, circa 600 m dall'ingresso. Informazione ottenuta da lui in S08. Resta valido l'esito della ricerca personale S07.
+- **Preavviso.** Bellini contesta l'attendibilità dei tempi indicativi secondo Ventresca. Ricevuto su WhatsApp Ricostruzione_Segrate_rev02.mp4, 31 s, non visionato. Ricordo, ripresa originale, 14 s leggibili del video recuperato e simulazione restano fonti distinte. Nessuna misura fornita o consenso a cedere il video.
+- **Mercatino.** Video pubblico di 23 s, Martina riferisce l'oscuramento di Giulia. Autore e spettatori specifici ignoti. Non confonderlo con i video di Segrate.

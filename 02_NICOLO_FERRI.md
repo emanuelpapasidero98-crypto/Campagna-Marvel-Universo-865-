@@ -62,3 +62,11 @@ Dimesso alle 07:52. **15/20 HP**. Spalla sinistra in fascia, dolorosa e limitata
 **14/20 HP.** Aiutando Giulia al mercatino si è interposto fra lei e un carrello carico. Urto al fianco destro, ginocchio destro abraso, spalla sinistra in fascia nuovamente dolente. Ha rifiutato l'ambulanza e promesso di riferire il trauma a Valenti. Nessuna nuova capacità dimostrata. Prima visita prevista alle 10:30 per la mano. È con Martina al Caffè delle Magnolie, prima del proprio ordine.
 
 Ha studiato la pratica di Lambrate e identificato il marchio Vettori tramite fonti storiche. Queste azioni non attribuiscono qualifiche professionali. Appello di Diritto civile il 18 gennaio 2027, ore 9. [Stato, oggetti e agenda](registri/STATO_ATTUALE.md) · [Esiti](registri/TIRI.md)
+
+## Sessione 8 conclusa · 27 dicembre 2026, ore 14:47 circa
+
+**14/20 HP.** Contusione al fianco destro, ginocchio medicato, spalla sinistra in fascia. Dimesso dopo avere rifiutato l'osservazione notturna. Nuovi esami in attesa. [Condizioni, terapie e impegni](registri/STATO_ATTUALE.md).
+
+**Prime manifestazioni osservate.** Vibrazione percepibile anche da Valenti, pizzicore e calore durante l'ecografia. Aderenza involontaria sul blister e poi sul bicchiere durante la prova scelta da Nicolò. Il vetro è ancora sostenuto dall'indice e dal medio destri. Controllo, limiti e cause da accertare. Nessuna dimostrazione di altre capacità o di guarigione accelerata.
+
+**Dichiarazioni del giocatore.** Teme soprattutto di fare male agli altri. Vuole coprire le spese senza gravare sui genitori. Sta valutando se informarli. Il pernottamento rimane aperto. [Sessione 8](sessioni/SESSIONE_08.md).

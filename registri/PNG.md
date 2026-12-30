@@ -4,6 +4,19 @@ Elencare soltanto PNG effettivamente introdotti nel mondo o già incontrati. Non
 
 Per ogni PNG, annotare il nome e rimandare alla scheda dedicata in caso di rilevanza. Distinguere sempre ciò che Nicolò sa da ciò che il PNG sa e da ciò che è noto soltanto al Master.
 
+## Identità da distinguere prima di scrivere un dialogo
+
+| Persona | Rapporto o informazione certa | Limite da rispettare |
+|---|---|---|
+| Giorgio **Ferri** | Padre di Nicolò. Famiglia, studi, sostegno economico. | Nessun rapporto personale con Valenti stabilito. Conosce la versione delle scale per la spalla e dell'annuncio per il lavoro. |
+| Giorgio **Ventresca** | «Rio Mare» tra gli amici. Ha fornito il recapito di Beatrice Valenti. Lei lo conosce professionalmente da circa vent'anni. | Il nome Giorgio nella confidenza di Valenti indica Ventresca. Non ha preavvisato lei. Non presumere accesso al rapporto clinico oltre a quanto inviato da Nicolò. |
+| Beatrice **Valenti** | Internista. Telefonata del 26, visita privata del 27. Sala è il suo collega al San Raffaele. | Scopre l'omonimia del padre durante la visita. Non conosce la scena del bicchiere. |
+| Enrico **Sala** | Medico al San Raffaele che mette in contatto i due pazienti. | Distinto da Mariani, che riferì il primo confronto a Nicolò la notte dell'incidente. |
+| Paolo **Bernasconi** | Vigile del fuoco sulla passerella. Rientra al San Raffaele per i propri sintomi verso le 08:20, poi resta lì. Solo più tardi accetta la proposta di Sala. | Non è il carabiniere Rinaldi, né la persona visitata il 23 alle 16:40. Non torna apposta per Nicolò. Sala gli presenta Nicolò Ferri per nome e cognome. |
+| Giulia | Bambina del mercatino oppure compagna del gruppo di Procedura civile. | Il messaggio delle 10:38 sul ripasso è della studentessa. |
+
+[Relazioni e informazioni trasmesse](RELAZIONI.md) · [Cronologia](CRONOLOGIA.md) · [Voci e colori](../04_NPG_E_DIALOGHI.md). Le voci successive sono storiche e datate.
+
 ## Sessione 2 conclusa · 23 dicembre 2026, 11:49
 
 - **In presenza:** Sara, studentessa di Economia. Incontri e limiti delle conoscenze nelle [schede](../04_NPG_E_DIALOGHI.md) e nel [registro relazioni](RELAZIONI.md).
@@ -43,3 +56,9 @@ Per ogni PNG, annotare il nome e rimandare alla scheda dedicata in caso di rilev
 - **Primo contatto diretto.** Beatrice Valenti al telefono, visita ancora da svolgere. Al mercatino Giulia (bambina), madre senza nome, Renato Barbieri e operatrice 112 al telefono. Al bar un addetto senza nome. [Aspetti, voci e colori](../04_NPG_E_DIALOGHI.md).
 - **In presenza o a distanza.** Martina, Giorgio Ferri e madre, Sara via messaggi e Giorgio Ventresca in chiamata e messaggi. Non confondere i due Giorgio. Promesse, informazioni e cambiamento di fiducia in [Relazioni](RELAZIONI.md).
 - **Solo documenti e riferimenti.** Elena Riva, Giovanni Fumagalli, Chiara Monti e Davide Longhi in [pratica 184/26](MISTERI_E_INDIZI.md). Bassi non ha ancora chiamato. Mara Bellini ora nota a Nicolò per nome, ruolo e resoconto di Ventresca, senza contatto diretto. Per operatività di Rizzi, Bellini e Maffei vedi [Eventi E-072–085](EVENTI_AUTONOMI.md).
+
+## Sessione 8 · 27 dicembre, ore 14:47 circa
+
+- Primo incontro di persona con Valenti, Sala e Paolo Bernasconi. Martina è l'unica testimone diretta del bicchiere oltre a Nicolò. Barista delle Magnolie già introdotto.
+- Roberto («Roby»), caposquadra di Paolo. Nicolò sente solo le battute di Paolo al telefono. Moglie e figli di Paolo solo menzionati o in foto. Moglie di Ventresca udita in sottofondo.
+- Ventresca in chiamata e via messaggi, Sara e gruppo per notifiche, Alessia tramite Martina. Nessun incontro con Bellini, Bassi o la terza persona segnalata.

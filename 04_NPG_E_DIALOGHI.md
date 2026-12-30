@@ -3,6 +3,10 @@
 ## Principio
 I PNG devono sembrare persone, non funzioni narrative né varianti della stessa voce. La differenziazione nasce da psicologia, storia, interessi, contesto e comportamento, non da tic linguistici assegnati meccanicamente.
 
+## Prima di far parlare un PNG
+
+Per richiami a rapporti, visite o confidenze, verifica [identità e omonimie](registri/PNG.md), poi la fonte in [relazioni](registri/RELAZIONI.md). Chiarisci chi parla, di chi parla e come lo sa. Se due persone condividono il nome, usa il cognome o il ruolo alla prima battuta ambigua, poi torna alla voce naturale del PNG. Se la fonte manca, non colmare il vuoto inventando familiarità. [Controllo temporale](05_CONTINUITA.md).
+
 ## Psicologia
 Per i PNG ricorrenti, costruisci gradualmente desideri, priorità, paure, limiti, contraddizioni, convinzioni, punti ciechi, storia personale, rapporti significativi, abitudini, competenze, risorse e obiettivi. Non è necessario compilare ogni voce prima che il PNG entri in scena.
 
@@ -206,3 +210,13 @@ Giorgio ha accettato Pizza Napoli e la cena del 26 con pernottamento. Sara chiam
 **Martina.** Il 26 sciarpa crema, cappotto grigio, maglione bordeaux, jeans e stivaletti. Il 27 piumino avorio, jeans, berretto beige e coda, guida la Golf del padre. Passa dalle battute a obiezioni molto dirette. Ha insistito per accompagnarlo, ha accettato di attendere fuori. Ha già espresso la paura provata e ottenuto la promessa di informare la dottoressa. Non ripeterle a ogni battuta. Conservare amicizia, confidenza ed eventuali limiti secondo [Relazioni](registri/RELAZIONI.md).
 
 **Persone note dal fascicolo, nessun incontro diretto.** La residente è Elena Riva, 24 anni, commessa, terzo piano. Distinta da Elena dei soccorsi. Giovanni Fumagalli, 67, quarto piano. Chiara Monti, 35, residente di fronte, autrice della ripresa. Davide Longhi, 32, passante con passeggino. [Fonti](registri/MISTERI_E_INDIZI.md).
+
+## Sessione 8 · Incontri del 27 dicembre
+
+| PNG | Nome | Battuta | Aspetto e voce |
+|---|---|---|---|
+| Beatrice Valenti | #8FB9AC | #AFD5C7 | Sulla cinquantina, poco più bassa di Nicolò, capelli scuri raccolti con ciocche argentate, occhi nocciola, occhiali color rame. Maglione verde petrolio, camice, fuori cappotto cammello. Voce bassa, lieve inflessione emiliana, dà del lei. Sa ammettere i limiti di ciò che osserva. Conosce Ventresca per lavoro. |
+| Enrico Sala | #92ACC9 | #B0C7E0 | Sulla cinquantina abbondante, alto, rasato, barba grigia, occhiali rettangolari, divisa blu scuro e camice. Diretto e concreto, chiama Valenti «Bea», usa il lei con Nicolò, il tu con Paolo. |
+| Paolo Bernasconi | #C29469 | #DDB28C | Sulla quarantina, robusto, capelli castani cortissimi, barba di qualche giorno, cicatrice al sopracciglio sinistro, occhiaie, maglietta blu dei Vigili del Fuoco. Voce roca, accento lombardo. Dà del tu. Diciannove anni di servizio, con la moglie da diciassette anni, due figli, il piccolo ha quattro anni. Preoccupato per la squadra e per il contatto con la famiglia. |
+
+Martina conserva la palette da fondo scuro della S06. L'ultima battuta e il suo campo visivo sono nello [stato](registri/STATO_ATTUALE.md).

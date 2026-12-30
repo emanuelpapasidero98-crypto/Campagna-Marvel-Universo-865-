@@ -228,3 +228,21 @@ Ultimo controllo alla stessa ora, senza ulteriori azioni. E-025 attende una valu
 - **E-085 · 09:34–09:41.** Mercatino. Dopo il clacson e il tentativo della madre, Nicolò protegge Giulia. Martina chiama il 112 e protesta con due passanti. Uno abbassa il telefono, l'altro si allontana. Renato lascia il recapito. Non fissati registrazioni, pubblicazioni, segnalazioni o richieste di indennizzo.
 
 **Al controllo finale.** La richiesta a Bellini ha raggiunto Nicolò tramite Ventresca e ha ricevuto un consenso limitato. La causa del diniego e le prossime scelte restano distinte dal suo consenso. Nessun seguito giocato con Bassi, EdilNord o la famiglia di Giulia. S-01 senza ulteriore risposta documentata, S-02 e S-03 non attivate. [Tiri](TIRI.md) · [Arco](../09_PRIMO_ARCO_ORIGINI_NICOLO.md)
+
+## Sessione 8 · Riservato · E-086–E-096
+
+### 27 dicembre · Fatti emersi in S08
+
+- **E-086 · 04:00–08:20 circa.** Dalla testimonianza di Bernasconi, fitte e segni accentuati, fenomeno al tavolo verso le 07:35, messaggio delle 07:42 e ritorno spontaneo per sé al San Raffaele. Nessuna verifica indipendente della dinamica a casa.
+- **E-087 · 09:56–10:38.** Sara conferma per la sera e anticipa il tiramisù. Luca e Giulia rispondono per martedì. Ventresca scrive alle 10:16 per un confronto.
+- **E-088 · verso le 10:06–10:47.** Milano in Diretta pubblica 23 s del mercatino. Martina interviene sulla privacy della bambina e riferisce l'oscuramento. Nessun autore, diffusione a specifici PNG o riconoscimento automatico stabilito.
+- **E-089 · 10:58–11:38.** Valenti coinvolge Sala con assenso, lo raggiunge separatamente. Sala propone il confronto a Paolo, già in ospedale. Martina chiede controlli propri.
+- **E-090 · 12:45.** S08-F02. Dal varco E-083 la sonda non supera un gomito di detriti. Servono sgombero o un'altra via. Nessuna localizzazione o conclusione sulla quinta persona. Esito tecnico riservato.
+- **E-091 · 12:55.** S08-F01. Rizzi ottiene seconda reperibilità fino alle 18. Divieto di accesso solitario invariato. Nessun ingresso, spostamento del campione o accordo attestato. Finestra da rivalutare prima delle 18 secondo disponibilità reali.
+- **E-092 · circa 13:02–13:15.** Paolo avvisa Roberto del caso anonimo, della catena e del proprio episodio domestico. Il caposquadra intende avvertire il responsabile sicurezza secondo Paolo. Nessuna sospensione dei lavori o conclusione tecnica accertata. Scambio dei numeri. Martina riporta primo esito, analisi pendenti.
+- **E-093 · 13:19–13:38.** Sala rispetta il rifiuto. Valenti propone di consultare un collega. Alessia concorda con Martina la restituzione della Golf entro le 17. Martina offre presenza serale dopo Sara senza impegno definitivo.
+- **E-094 · 13:34–13:38.** Ventresca richiama, espone limiti della simulazione presentata a Bellini, manda la revisione 02 e chiede riscontri sui tempi. Comunica il lotto EdilNord distinto. Prova confermata da Nicolò. Ventresca intende sentire Bassi dopo pranzo, contatto con Nicolò ancora da verificare.
+- **E-095 · 14:32–14:41.** Invii secondo [relazioni](RELAZIONI.md). Ventresca apre il primo fascicolo e chiede dell'acquisizione del 2014. Lettura degli altri invii, inoltri e mandati ulteriori non confermati.
+- **E-096 · circa 14:47.** Martina testimone diretta del bicchiere soltanto, nessuna comunicazione a terzi. Scena sospesa. Nessuna attivazione automatica delle altre linee.
+
+[Registro dei tiri](TIRI.md) · [Arco, § 11](../09_PRIMO_ARCO_ORIGINI_NICOLO.md).

@@ -343,6 +343,12 @@ La scelta del giocatore è definitiva sul **diventare Spider-Man**, non sulla mo
 Al prossimo controllo distinguere il tempo della copertura (due reperibili fino alle 14) dalla trattativa. Valutare che alternativa sia sostenibile per Rizzi e per chi deve garantire la custodia. Se Ventresca torna sulla simulazione, mostrargli l'uso concreto e gli eventuali limiti contestati, con margine per rettifica o dissenso. Nessuna scena o risposta obbligata. Mantenere separati Vettori, Lambrate, il salvataggio e la visita finché i fatti non giustificano altro.
 
 
+### 27 dicembre, 14:47 circa · Chiusura della Sessione 8
+
+[Eventi E-086–E-096](registri/EVENTI_AUTONOMI.md) · [Stato](registri/STATO_ATTUALE.md). Ventresca ha esplicitato il diniego e l'obiezione di Bellini. Ha ricevuto le ricerche, chiesto dell'acquisizione di Vettori e lasciato aperta la verifica dei tempi. Il materiale sanitario separato non è autorizzato per altri destinatari. La testimonianza anonima ha raggiunto il caposquadra per una via indipendente. Nessun rapporto provato fra L-9, sala o fenomeni dei due esposti.
+
+Manifestazioni vissute, vibrazione e aderenza, prova del bicchiere sospesa. Causa esatta aperta. Al controllo successivo valutare la posizione di Rizzi e Bellini prima della scadenza delle 18 (S08-F01). Ventresca ha già elementi per rivedere la propria valutazione anche senza ulteriori ricerche di Nicolò. Non inventare l'acquirente per collegare piste. Conservare la possibilità di rettifica o dissenso.
+
 ## Direttiva definitiva per l'Atto I (decisione del giocatore)
 
 La prima campagna è composta da **sei atti**; l'Atto I è quello delle origini e conserva senza retcon tutta la continuity già giocata. Acquisizione dei poteri **il prima possibile**, con causalità coerente e senza forzare la prossima scena; successivamente predisporre **nell'Atto I** un'occasione reale per il primo intervento eroico significativo, senza prescrivere scelta, esito o successo del PG. Concedere spazio alle prime manifestazioni e conseguenze prima di chiudere l'atto. **Nell'Atto II**, non in questo atto come obbligo, predisporre una possibilità credibile per i lanciaragnatele artificiali. Il nome eroico può emergere da chiunque lo conii per primo in gioco. La durata di 3–5 sessioni è indicativa per gli atti futuri, non una scadenza retroattiva per questo atto. Comunicare il passaggio di atto spontaneamente, senza spoiler. Per il quadro completo vedi [14](14_ARCHITETTURA_NARRATIVA.md).

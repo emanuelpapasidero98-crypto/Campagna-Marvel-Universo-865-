@@ -57,6 +57,10 @@ Aggiorna i file pertinenti senza duplicare l'intera storia in ogni documento. Se
 ## Separazione delle conoscenze
 Per ogni informazione importante, specifica quando serve verità oggettiva nota al Master, informazione nota a Nicolò, informazione nota a uno o più PNG, voce o testimonianza non verificata, ipotesi o interpretazione. Non presentare mai un'ipotesi come fatto accertato.
 
+## Verifica dei riferimenti nei dialoghi
+
+Quando una battuta dipende da un'identità o da una sequenza passata, risolvi in silenzio il referente tramite [registro PNG](registri/PNG.md), fonte diretta, [cronologia](registri/CRONOLOGIA.md) e [rapporti](registri/RELAZIONI.md). Nei registri usa il nome completo se l'abbreviazione è ambigua. Per un ritorno separa momento e motivo dell'arrivo dalla proposta o dall'incontro successivi. Non ricavare uno spostamento da una frase come «è ancora qui». Se una testimonianza diverge, conserva sia il racconto originale sia la versione udita dal singolo PNG. Quando un errore è del Master, correggi il riferimento alla fonte e preserva le scelte già fatte.
+
 ## Gerarchia delle fonti
 In caso di contraddizione: eventi giocati e confermati; stato attuale aggiornato; registri specifici; cronache precedenti; note provvisorie. Se una contraddizione non è risolvibile, non inventare una soluzione silenziosa: segnala il punto e scegli l'interpretazione più prudente finché non viene chiarito.
 

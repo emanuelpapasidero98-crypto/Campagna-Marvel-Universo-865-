@@ -47,3 +47,12 @@ Nessuna organizzazione coinvolta alla chiusura della prima sessione. Nella secon
 - **Vettori Sistemi Industriali S.p.A.** Marchio storico identificato. Serie CMR, nessuna commessa specifica di Segrate verificata. Acquisizione del 2014 e cessazione del marchio del 2016 non attestano legami con altre organizzazioni.
 - **Soccorsi e 112.** A Segrate quattro estratti, una persona ancora da localizzare. Al mercatino il rifiuto dell'invio dell'ambulanza riguarda Nicolò. Nessun esame del nuovo trauma.
 - **Il Segnalibro — Libri usati e d'occasione.** Banco di Renato Barbieri, assicurazione menzionata da lui. Nessuna pratica aperta accertata.
+
+## Sessione 8 · 27 dicembre, ore 14:47 circa
+
+- **Ventresca & Associati.** Giorgio ha aperto il fascicolo di ricerca. Dati medici inviati separatamente a Giorgio, da tenere fuori dall'archivio dello studio. Nessuna estensione del consenso per Bellini. [E-094 ed E-095](EVENTI_AUTONOMI.md).
+- **Nadir e appaltatrice · riservato.** E-091 sostituisce la scadenza delle 14, due reperibili fino alle 18. Resta il diniego di verifica indipendente. Nessun accesso o trasferimento confermato.
+- **EdilNord e Vettori.** Il lotto distinto è ora noto a Nicolò da Ventresca. Acquirente del 2014 ignoto. Nessun legame fra le imprese dimostrato.
+- **San Raffaele.** Confronto di Sala con Valenti autorizzato, visita per il trauma e accertamenti. Tre segnalazioni con sintomi parzialmente confrontabili. Rispettare le informazioni individuali.
+- **Vigili del fuoco.** Avviso al caposquadra E-092 separato dall'esito della sonda E-090. Quattro estratti e un disperso. Nessuna prova che il metallo trasmetta il fenomeno.
+- **Milano in Diretta.** Video del mercatino e intervento di Martina. Nessuna richiesta a Il Segnalibro o liquidazione dei danni giocata.

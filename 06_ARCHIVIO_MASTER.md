@@ -58,7 +58,16 @@ Un segreto non deve essere rivelato solo perché è stato preparato. Le informaz
 
 ## 3. Stato della campagna
 
-### Ripresa della Sessione 8 · domenica 27 dicembre 2026, 10:12
+### Ripresa della Sessione 9 · domenica 27 dicembre 2026, 14:47 circa
+
+[Stato](registri/STATO_ATTUALE.md) · [Sessione 8](sessioni/SESSIONE_08.md) · [E-086–E-096](registri/EVENTI_AUTONOMI.md) · [Tiri](registri/TIRI.md) · [Identità](registri/PNG.md) · [Dossier 15](15_DOSSIER_SEI_ATTI_MASTER.md)
+
+- **Scena sospesa.** Monolocale, 14/20 HP. Bicchiere ancora sospeso per indice e medio destri. Martina ha chiesto come lo tenga. Il giocatore decide il seguito senza salto. Non ripetere l'acquisizione o anticipare la padronanza.
+- **Arco.** Giorgio Ventresca ha ricevuto due invii distinti, ha aperto il primo e chiede dell'acquirente Vettori. Preavviso non verificato. Nessuna estensione del consenso per Bellini. Copertura doppia fino alle 18 secondo S08-F01, verifica indipendente negata. Nessun legame stabilito con L-9.
+- **Conoscenze.** Valenti conosce Ventresca professionalmente. L'equivoco con Giorgio Ferri è risolto. Paolo era al San Raffaele per sé. Testimonianza e conoscenze di Martina divergono sulla vibrazione a casa di Paolo. Per i testimoni delle manifestazioni usare [indizi](registri/MISTERI_E_INDIZI.md).
+- **Altri fili.** S08-F02 non ha localizzato il disperso. Distinguere l'avviso al caposquadra da decisioni già prese dai tecnici. Verificare in tempo utile permanenza di Martina, contatto Bassi, cena e notte. Nessuna decisione futura al salvataggio.
+
+### Ripresa storica della Sessione 8 · domenica 27 dicembre 2026, 10:12
 
 [Stato corrente](registri/STATO_ATTUALE.md) · [Sessione 7](sessioni/SESSIONE_07.md) · [Eventi E-072–E-085](registri/EVENTI_AUTONOMI.md) · [Tiri](registri/TIRI.md) · [Arco, § 11](09_PRIMO_ARCO_ORIGINI_NICOLO.md). Caffè delle Magnolie. Martina ha ordinato solo per sé, «Offre il signore». Non decidere l'ordine del protagonista. 14/20 HP. Valenti alle 10:30, non sa dell'urto. Martina resta fuori secondo l'accordo. Promessa di parlarne ancora da giocare.
 

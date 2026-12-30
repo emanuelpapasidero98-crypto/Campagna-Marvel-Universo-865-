@@ -156,3 +156,24 @@ Aggiornare solo con eventi avvenuti o confermati. Distinguere la data dell'event
 | **10:12** | **Caffè delle Magnolie.** Solo ordine di Martina, «Offre il signore». Nessuna consumazione o transazione ancora avvenuta. |
 
 [Sessione 7](../sessioni/SESSIONE_07.md) · [Stato](STATO_ATTUALE.md) · [Tiri](TIRI.md)
+
+## Sessione 8 · Come cazzo lo stai tenendo?
+
+**Domenica 27 dicembre 2026 · Atto I.** Orari indicativi dove la scena non ha fissato il minuto. [Cronaca](../sessioni/SESSIONE_08.md)
+
+| Ora | Evento |
+|---|---|
+| 10:12–10:23 | Colazione pagata, 11,90 €. Post di Milano in Diretta, 23 secondi, pubblicato verso le 10:06. Martina chiede di oscurare Giulia. Notifiche di Sara (09:56), Luca (10:04) e Ventresca (10:16). |
+| 10:26–10:37 | Via dei Gelsi 14, citofono e ingresso nello studio. Chiarita l'identità di Giorgio Ventresca. Riferito il trauma, prima ecografia del fianco. |
+| 10:46–10:50 | Diapason, pulsazione percepita da entrambi, prova a mano libera negativa. Ecografia della mano, tracce, calore e disturbo dell'immagine. |
+| 10:50–11:04 | Ricostruzione dell'esposizione, ricerca su Vettori e altro caso. Con il consenso di Nicolò, Valenti chiama Sala alle 10:58. Tre segnalazioni, proposta ospedale accettata. Alle 10:59 visti anche messaggi di Giulia del gruppo (10:38) e Martina (10:47). |
+| 11:04–11:15 | Copia del verbale, originale restituito, visita pagata 120 €. Alle 11:10 ritorno al bar, Martina compra due focacce. Partenza in Golf, Valenti separatamente. |
+| 11:15–11:30 | Conversazione su spese, genitori e sintomi. Martina decide di farsi controllare. Parcheggio 11:28. Ingresso, Sala propone l'incontro, Nicolò accetta. |
+| 11:38–12:54 | Triage e visite separate. Contusione al fianco, medicazione ginocchio e sistemazione fascia. Prelievi. |
+| 13:02–13:15 | Confronto con Bernasconi, foto del 26, sintomi e passerella. Telefonata di Paolo al caposquadra con consenso all'uso anonimo del racconto di Nicolò. Scambio di numeri, appunti. Primi risultati disponibili. Martina ritrova Nicolò. |
+| 13:19–13:32 | Colloquio privato con Sala. Rifiuto dell'osservazione, indicazioni per la notte, dimissioni e richiesta neurologica. Valenti lascia l'e-mail e si congeda. |
+| 13:34–13:38 | Martina conclude la chiamata con Alessia. Breve formicolio alla destra rispondendo a Ventresca. Rev02, 31 s, ricevuta. Richiesta sui tempi, lotto EdilNord, conferma di lunedì. |
+| 13:38–14:10 | Acqua, offerta di Martina per stanotte. Decisione rinviata. S08-I01, rientro tranquillo al monolocale. |
+| 14:10–14:32 | Martina riscalda le lasagne. Nicolò integra gli appunti con la testimonianza, crea due fascicoli ed effettua gli invii. |
+| 14:32–14:47 circa | Pranzo e confidenze. 14:41 e-mail di Ventresca sull'acquisizione Vettori. Brindisi, terapia spalla, blister, prova sul bicchiere. |
+| **Stop** | Martina vede il vetro aderente ai polpastrelli e domanda come lo tenga. [Ripresa S09](STATO_ATTUALE.md). |

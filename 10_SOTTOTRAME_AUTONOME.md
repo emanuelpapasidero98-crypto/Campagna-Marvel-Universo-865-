@@ -212,3 +212,9 @@ S-01, S-02 e S-03 restano preparate. Nessun elemento permette di identificarle c
 - **Lambrate.** Nicolò ha studiato la pratica e rivelato solo che ha un'ipotesi sulla costruttrice. Vedi [indizi](registri/MISTERI_E_INDIZI.md). Al controllo verificare disponibilità dei testimoni e istruzioni di Bassi entro la sera. Nessun contatto diretto già avvenuto.
 - **Mercatino.** Incontro autonomo S07-I03. Conseguenze fisiche e familiari distinte dalle altre linee. Telefonini puntati e biglietto del commerciante non equivalgono a filmato pubblicato o rimborso.
 - **Legami.** [Agenda](registri/STATO_ATTUALE.md) e [accordi](registri/RELAZIONI.md). S-01 senza nuove comunicazioni accertate. S-02 e S-03 ancora in preparazione.
+
+### Chiusura Sessione 8 · 27 dicembre, 14:47 circa
+
+- **Segrate.** S08-F02 non localizza il disperso. Paolo avvisa Roberto. Esito dell'avviso e diffusione non stabiliti. [Eventi](registri/EVENTI_AUTONOMI.md).
+- **Salute e vita privata.** Esami pendenti, promessa reciproca a Paolo, Martina presente alla seconda prova di aderenza. Il suo limite di orario, Sara e la notte restano distinti. [Agenda](registri/STATO_ATTUALE.md).
+- **Mercatino e Lambrate.** Volto di Giulia oscurato secondo Martina. Nessuna pratica di rimborso aperta. Nicolò riconferma la prova a Ventresca, Bassi atteso. Nessuna evoluzione ulteriore delle linee S-01–03 accertata.

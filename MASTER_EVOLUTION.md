@@ -1,5 +1,5 @@
 # MASTER EVOLUTION — Sistema di Evoluzione del Master (SEM)
-Versione 1.1 · Universo Marvel 865 · Consuntivo della Sessione 7
+Versione 1.2 · Universo Marvel 865 · Consuntivo della Sessione 8
 
 > Documento operativo di qualità del mastering. Non è un diario diegetico, non contiene soluzioni della trama, non modifica il canone, le regole dei dadi o i dossier narrativi. Nessuna valutazione giustifica il railroad o il fudge.
 
@@ -56,10 +56,11 @@ Questi sono obiettivi di conservazione, non certificazioni definitive.
 
 ## Criticità aperte
 - **SEM-01 — Ritmo/slice of life** · Stato: In verifica · Sintomo: quotidianità talvolta prevalente · Correzione: tagli temporali ragionati, scene con posta emotiva, informativa o causale.
-- **SEM-02 — Trama principale percepibile** · Stato: Aperto · Sintomo: il giocatore può sentire di dover cercare da solo la trama · Correzione: iniziative e conseguenze autonome del mondo; mai eventi obbligati.
+- **SEM-02 — Trama principale percepibile** · Stato: In verifica dalla S08 · Sintomo: il giocatore può sentire di dover cercare da solo la trama · Correzione: iniziative e conseguenze autonome del mondo; mai eventi obbligati.
 - **SEM-03 — Autonomia e pressione del mondo** · Stato: In verifica · Verificare che PNG, istituzioni e sottotrame agiscano con tempi propri e producano conseguenze anche senza PG.
 - **SEM-05 — Eccessiva accondiscendenza dei PNG** · In verifica dalla S07. La segnalazione iniziale riguardava Martina e l'incontro con Ventresca. Il giocatore ha rilevato un miglioramento. Verificare anche assensi, limiti e iniziative di PNG meno vicini. Non trasformare il dissenso in una battuta obbligatoria.
-- **SEM-04 — Atmosfera e presentazione** · Stato: In prova · Consolidare un'identità Marvel moderna con scene cinematografiche, microinterfacce testuali e dialoghi visivamente coerenti, senza eccessi grafici.
+- **SEM-04 — Atmosfera e presentazione** · Stato: In verifica dalla S08 · Consolidare un'identità Marvel moderna con scene cinematografiche, microinterfacce testuali e dialoghi visivamente coerenti, senza eccessi grafici.
+- **SEM-06 — Identità e fonti nei dialoghi** · In prova dopo un nuovo errore di attribuzione. La S07 aveva già evidenziato un problema di conoscenze. Controllare interlocutore, referente e sequenza prima di usare un ricordo condiviso.
 
 ## Laboratorio narrativo — esperimenti candidati
 Ogni esperimento richiede: ipotesi, contesto adatto, segnale osservabile, rischio, esito e feedback.
@@ -82,13 +83,31 @@ Sperimentare **al massimo un L-xx principale per sessione**; non introdurre obbl
 - **SEM-01 in verifica, SEM-04 in prova.** Efficaci l'ellissi sullo studio e la notte e il cambio di ritmo al mercatino. Dopo il salvataggio, ripetizioni sul fianco e sull'avvisare la dottoressa. La successione di domande a fine turno è diventata riconoscibile anche quando ciascuna era plausibile. Conservare la pausa emotiva in auto, comprimere le conferme già ottenute.
 - **Continuità e imparzialità.** Errore sul piano dell'ufficio attribuito a Martina senza fonte, corretto in scena. Confermata invece la telefonata sulla cena. Il salvataggio ha rispettato la seconda intenzione del giocatore e la prova autonoma della madre. Dei quattro tiri di Nicolò sono stati comunicati solo i totali. Rendere più facile riferire le facce senza rallentare o ripetere una prova.
 
-## Scheda operativa attiva · Sessione 8
+## Scheda archiviata · Sessione 8
 
 1. **Autonomia e conoscenze.** Prima di una battuta che dipende da un dettaglio, controllare come il PNG l'ha appreso. Verificare che un accordo già raggiunto cambi il comportamento successivo.
 2. **Arco percepibile.** Quando matura una conseguenza, mostrare cosa è cambiato e su quale aspetto si può ancora incidere. Non sostituire la conseguenza con un altro rinvio.
 3. **Ritmo.** Dopo una risposta chiara, lasciare che il PNG compia il passo coerente o si congedi. Tornare sul tema solo se c'è un motivo nuovo. Preservare i momenti che il giocatore vuole approfondire. Mantenere le domande che il PNG ha motivo di fare. Quando la battuta è già completa, lasciare spazio alla risposta anche con un gesto, un silenzio o un'azione. Verificare a fine sessione se la ripetizione resta percepibile, senza imporre quote.
 
 **Unico esperimento principale L-06 · Assertività naturale.** Verificare se, in un'interazione adatta anche fuori dall'amicizia, l'interlocutore manifesta una priorità propria con un gesto, una proposta o un limite. Al consuntivo cercare un esempio e valutare se ha cambiato l'interazione senza sottrarre una scelta a Nicolò. Se non c'è occasione, nessuna forzatura. L-02 resta in verifica.
+
+## Consuntivo della Sessione 8 · Come cazzo lo stai tenendo?
+
+**Feedback.** Il giocatore ha apprezzato molto la sessione e ha indicato come unico piccolo difetto una confusione nel dialogo. Nessun voto numerico dato. Valutazione del Master **8,5/10**.
+
+**Evidenze.** Il racconto di Paolo sul figlio ha dato peso alla successiva confidenza di Nicolò a tavola. Il passaggio dal blister alla prova ideata dal giocatore ha lasciato a lui l'iniziativa. La quotidianità ha funzionato quando i rapporti hanno cambiato il significato della scoperta. Il finale riuscito non cancella le ripetizioni nelle visite, dove ho spesso usato una domanda per chiudere ogni turno.
+
+**Priorità ed esperimento.** L-06 applicato anche fuori dall'amicizia. Paolo vuole avvisare i colleghi e concorda il limite dell'anonimato. Sala esprime una preferenza precisa e accetta il rifiuto. Scelte reali con effetti sulle condizioni del seguito. SEM-05 e SEM-03 restano in verifica. L-02 e SEM-02 in verifica, la risposta alla simulazione è arrivata con un'obiezione specifica, il peso sul conflitto è ancora da misurare. SEM-04 passa in verifica, SEM-01 resta in verifica. Nessun tiro del PG richiesto, nessun esito da ritoccare.
+
+**Errore e correzione.** Ho attribuito al padre di Nicolò una conoscenza professionale di Ventresca. Il registro relazioni usava il solo nome, ma altre fonti distinguevano le persone. L'errore è mio. Ho inoltre reso ambiguo il ritorno di Paolo rispetto all'incontro successivo. Corretto il referente nella voce S07 e introdotto un riferimento unico in [PNG](registri/PNG.md), richiamato da [04](04_NPG_E_DIALOGHI.md) e [05](05_CONTINUITA.md). La correzione non è ancora consolidata.
+
+## Scheda operativa attiva · Sessione 9
+
+1. **SEM-06.** Verificare chi parla, di chi, come lo sa e in quale momento prima di riprendere confidenze, telefonate o visite. Distinguere testimonianza diretta, racconto ricevuto e supposizione.
+2. **Ritmo e voce.** Una domanda serve se il PNG ha bisogno della risposta. Dopo una scelta chiara farne vivere gli effetti, anche attraverso gesti e iniziative autonome. Evitare nuove richieste di conferma dello stesso fatto.
+3. **Agency e arco.** Ripartire dall'azione sospesa. Rispettare il tempo della scoperta e far emergere gli effetti delle scelte quando maturano, senza imporre reazioni o prove dimostrative.
+
+**Unico esperimento L-07 · Verifica del referente.** Nei passaggi ambigui risolvere internamente identità, fonte e ordine degli eventi prima di scrivere. Usare cognome, ruolo o riferimento temporale nel dialogo solo se necessario. Al consuntivo cercare esempi, errori rimasti e richieste di chiarimento causate dal Master. Valutare anche il rischio di dialoghi innaturali per eccesso di spiegazioni. Se mancano casi pertinenti, mantenere in verifica.
 
 ## Modello di consuntivo (da duplicare e compilare)
 ### Sessione [N] — [titolo]
