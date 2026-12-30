@@ -1,5 +1,5 @@
 # SCP — Sistema di Creazione e Psicologia dei PNG | Marvel Universo 865
-**VERSIONE 0.4 — BOZZA NON APPROVATA, NON OPERATIVA**
+**VERSIONE 0.4 — TEST 3 DOCUMENTATO — BOZZA NON APPROVATA, NON OPERATIVA**
 **Ramo di lavoro:** `bozza-scp-png-marvel-865`. Nessuna regola qui descritta è attiva nelle sessioni; nessun fatto di campagna viene modificato.
 
 ## 0. Scopo e confini
@@ -182,5 +182,59 @@ Malaspina prova a insabbiare, Sofia negozia la propria protezione, Karim tenta u
 2. Sottoporre PNG ipotetici a una decisione imprevedibile del giocatore; verificarne adattamento senza riscrivere il passato.
 3. Verificare su dossier canonici **solo compatibilità delle regole**, senza modificarli né rivelare segreti.
 4. Valutare il tempo necessario a creare una comparsa, un secondario e un ricorrente, eliminando campi superflui.
+
+
+## 25. Test 3 — Dialoghi e stress test di scelta imprevista (simulazione v0.4, non canonica)
+**Limite metodologico:** prova scritta dal Master, non sessione interattiva con un giocatore esterno. Verifica coerenza interna e diversificazione, ma non dimostra robustezza a ogni input futuro. Nessun PNG, fatto o segreto della campagna Marvel viene modificato.
+
+### Prova A — Dialogo a più turni senza riconciliazione obbligatoria
+**Contesto fissato:** deposito contaminato; Lucia ha chiamato i soccorsi, Karim ha già colpito il direttore, Sofia tenta di salvare la propria posizione, Vittorio vuole impedire che emergano irregolarità.
+
+Vittorio: «Chi ha chiamato i vigili del fuoco?»
+Lucia: «Io.»
+Vittorio: «Non era una domanda rivolta a te.»
+Lucia: «La risposta non cambia.»
+Sofia: «La chiamata ormai è partita. Possiamo ancora spiegare che stavamo verificando la situazione.»
+Karim: «Verificando? Ci sono sei persone là dentro!»
+Sofia: «Abbassa la voce.»
+Karim: «Non dirmi di abbassare la voce.»
+Vittorio, a Sofia: «Prepara un elenco di chi era autorizzato a entrare nel settore.»
+Lucia: «Non è il momento di cercare un colpevole.»
+Vittorio: «Non ti ho chiesto un'opinione.»
+Sofia: «L'elenco lo preparo. Ma non metterò la mia firma su un documento falso.»
+Vittorio: «Allora trovami qualcuno che sia disposto a firmarlo.»
+
+**Esito:** parlano in modi diversi; interruzioni, priorità incompatibili, un rifiuto concreto e conflitto irrisolto. **Criticità:** Vittorio tende al registro autoritario uniforme; Sofia è ancora molto controllata. Per evitare caricature, la variazione deve emergere da interlocutore, urgenza, potere e obiettivo, non da improvvisi gesti gentili imposti.
+
+### Prova B — Tre input imprevisti ipotetici, non predeterminati
+**B1. Il protagonista anonimo offre a Vittorio di cancellare le registrazioni in cambio di denaro.** Vittorio non accetta automaticamente: vuole sapere chi possiede le copie, se la proposta è una trappola e se può ottenere i file senza pagare. Potrebbe minacciare, fingere accordo o negoziare; non deve necessariamente essere «furbo» in ogni momento. **Vincolo:** non conosce identità o prove che non ha visto.
+
+**B2. Il protagonista anonimo mostra a Sofia una prova autentica del suo coinvolgimento e le propone di testimoniare.** Sofia può negare, tentare di comprare tempo, chiedere protezione o accusare altri. Non passa alla parte dei buoni per una singola frase persuasiva; tuttavia una minaccia credibile alla propria libertà può modificarne le priorità. **Vincolo:** il documento deve esistere e la sua autenticità essere accertabile; niente prove inventate retroattivamente.
+
+**B3. Il protagonista anonimo chiede a Karim di abbandonare i colleghi e aiutarlo a inseguire Vittorio.** Karim può rifiutare bruscamente perché i colleghi sono ancora in pericolo, non perché debba sempre essere eroico. Se la minaccia immediata cambia, può riconsiderare la richiesta. **Vincolo:** non imporre emozioni o azioni al protagonista.
+
+**Esito:** adattabilità plausibile su tre diramazioni. **Limite:** gli input sono stati ideati dal Master stesso; non equivalgono a una prova cieca o a un confronto reale con decisioni imprevedibili di un giocatore.
+
+### Prova C — Autonomia e conflitto fuori scena
+In assenza del protagonista, Lucia attende i soccorsi e segnala l'uscita bloccata; Vittorio tenta di limitare le prove e valuta se abbandonare il luogo; Sofia cerca di capire quali documenti la espongono; Karim torna verso il reparto e può essere fermato dalla sicurezza. Nessun risultato è garantito: gli esiti dipendono da tempi, accessi, personale, testimonianze e capacità. **Esito:** le agende sono distinte e possono ostacolarsi senza gravitare intorno al protagonista.
+
+### Prova D — Preparazione proporzionata (stima strutturale, non cronometro)
+- **Comparsa:** tre elementi sufficienti: collocazione, bisogno immediato, comportamento osservabile.
+- **Secondario significativo:** aggiungere motivazione, conoscenze, vincolo e almeno un legame o contesto indipendente.
+- **Ricorrente:** approfondire soltanto gli elementi che sostengono scelte, segreti e sviluppi concreti.
+**Esito:** il metodo consente schede progressive, ma il costo temporale effettivo non è misurato; vietato presentarlo come benchmark di velocità.
+
+### Risultati e correzioni proposte
+- **Dialoghi distinti:** superato con riserva (campione breve; registro di Vittorio da variare).
+- **Conflitto non addolcito:** superato nel campione.
+- **Reazioni a input non preparati:** plausibili in tre controprove, **non validate dal vivo**.
+- **Conoscenze e continuità:** rispettate negli esempi.
+- **Autonomia fuori scena:** coerente sulla carta, non verificata nel tempo di gioco.
+- **Efficienza:** progettazione snella, nessuna misurazione reale.
+- **Compatibilità con dossier canonici:** non ancora verificata.
+
+**Miglioramento normativo proposto:** evitare il «tic morale»: il crudele non deve minacciare a ogni battuta, l'opportunista non deve calcolare sempre perfettamente, l'impulsivo non deve esplodere in ogni scena, l'altruista non deve sacrificarsi. La coerenza consiste in priorità e limiti persistenti, con risposte sensibili al contesto. **Non trasformare questo correttivo in una quota obbligatoria di variazioni.**
+
+**Verdetto:** progresso rispetto ai difetti emersi dal primo test; SCP ancora sperimentale, non approvato. Restano necessari una prova interattiva non guidata e un controllo di compatibilità con dossier canonici, senza modificarli.
 
 **Stato finale:** proposta da discutere. Non richiamare questo documento nei file operativi e non usarlo durante le sessioni finché non sarà approvato.
