@@ -9,7 +9,7 @@
 
 Le sottotrame danno profondità al mondo e offrono possibilità di esplorazione senza sostituire l'arco principale. Alcune possono essere storie compiute; altre possono restare fili brevi, vicende locali o fatti che Nicolò non scoprirà mai.
 
-L'arco principale delle origini, preparato nel dossier 09_PRIMO_ARCO_ORIGINI_NICOLO.md, resta la linea narrativa di riferimento della campagna. Le sottotrame:
+L'intera prima campagna racconta le origini in sei Atti. Vedi [15](15_DOSSIER_SEI_ATTI_MASTER.md) per il percorso e [09](09_PRIMO_ARCO_ORIGINI_NICOLO.md) per il primo Atto. Una sottotrama può generare una svolta principale solo se cambia attraverso il gioco le possibilità di Nicolò nel conflitto dell'Atto. Le sottotrame:
 - non lo rimpiazzano e non ne cancellano lo stato;
 - non devono interromperlo con urgenze artificiali;
 - non vanno collegate a Nadir, a L-9 o ai personaggi del primo arco senza una causa concreta;
@@ -150,7 +150,7 @@ La situazione continua secondo le decisioni degli attori e le condizioni del mon
 
 ## 6. Regole di convivenza con l'arco principale
 
-- Le sottotrame possono offrire pause, contrasto di tono, conoscenze e conseguenze, ma non devono svuotare il primo arco della sua progressione.
+- Le sottotrame possono offrire pause, contrasto di tono, conoscenze e conseguenze, ma devono lasciare spazio alla progressione dell’Atto corrente.
 - Non attivare tutte e tre le linee in rapida successione. Lascia che l'esplorazione e il tempo in gioco determinino quali emergono.
 - Non far convergere tutte le linee nello stesso antagonista, laboratorio, organizzazione o segreto.
 - Un collegamento fra due vicende è ammesso solo se entrambe hanno una causa indipendente che lo sostiene; se il collegamento è superfluo, mantenerle separate.

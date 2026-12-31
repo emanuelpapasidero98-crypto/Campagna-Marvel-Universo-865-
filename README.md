@@ -7,7 +7,7 @@ Leggere nell'ordine: 00_MASTER.md, 01_AMBIENTAZIONE.md, 02_NICOLO_FERRI.md, 03_R
 
 **Sessione 8 conclusa · Ripresa della Sessione 9 · Atto I.** Domenica 27 dicembre 2026, ore 14:47 circa, cucina del monolocale di Nicolò. Il bicchiere è ancora aderente a due dita della destra. Martina lo vede e ha appena chiesto «Come cazzo lo stai tenendo?». Tocca a Nicolò. Leggere [stato e impegni](registri/STATO_ATTUALE.md), [Sessione 8](sessioni/SESSIONE_08.md), [cronologia](registri/CRONOLOGIA.md), [identità dei PNG](registri/PNG.md), [schede e voci](04_NPG_E_DIALOGHI.md), registri pertinenti, archivio e [priorità SEM](MASTER_EVOLUTION.md).
 
-**Dalla Sessione 6.** Leggere [14 — Architettura narrativa](14_ARCHITETTURA_NARRATIVA.md) per iniziativa, scelte e conclusioni e [13 — Atmosfera Marvel 865](13_ATMOSFERA_MARVEL_865.md) per le scene. Applicare [iniziativa dei PNG](04_NPG_E_DIALOGHI.md) e [ritmo, salti e incontri](11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md) (§§ 3.4, 5.4 e 7.4). Il Master consulta anche il § 11 del dossier 09, riservato. [ISTRUZIONI_PROGETTO.md](ISTRUZIONI_PROGETTO.md) contiene il testo breve per il progetto, senza retroscena.
+**Dalla Sessione 6.** Leggere [14 — Architettura narrativa](14_ARCHITETTURA_NARRATIVA.md) per iniziativa, scelte e conclusioni e [13 — Atmosfera Marvel 865](13_ATMOSFERA_MARVEL_865.md) per le scene. Applicare [iniziativa dei PNG](04_NPG_E_DIALOGHI.md) e [ritmo, salti e incontri](11_SISTEMA_AVANZAMENTO_FUORI_SCENA.md) (§§ 3.4, 5.4 e 7.4). Il Master consulta anche il § 11 del dossier 09 e la parte attiva del 15, entrambi riservati. [ISTRUZIONI_PROGETTO.md](ISTRUZIONI_PROGETTO.md) contiene il testo breve per il progetto, senza retroscena.
 
 ## Struttura
 - 00_MASTER.md — istruzioni e priorità del Master.
@@ -25,6 +25,7 @@ Leggere nell'ordine: 00_MASTER.md, 01_AMBIENTAZIONE.md, 02_NICOLO_FERRI.md, 03_R
 - 12_INTERFACCE_IMMERSIVE.md — stile grafico ibrido MCU + fumetto moderno e interfacce diegetiche interattive.
 - 13_ATMOSFERA_MARVEL_865.md — Milano, cultura, voci, meraviglia e conseguenze del sovrumano.
 - 14_ARCHITETTURA_NARRATIVA.md — archi proattivi centrati su Nicolò, coralità e libertà di risposta.
+- 15_DOSSIER_SEI_ATTI_MASTER.md — preparazione riservata dei sei Atti delle origini. Ogni svolta riguarda il percorso giocato di Nicolò.
 - MASTER_EVOLUTION.md — sistema di valutazione e sperimentazione del Master, subordinato alle regole e ai dossier canonici.
 - registri/ — stato vivo della campagna e [registro dei tiri](registri/TIRI.md).
 - sessioni/ — resoconti delle sessioni concluse.

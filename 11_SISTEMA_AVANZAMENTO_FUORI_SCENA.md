@@ -25,7 +25,7 @@ La gerarchia serve a stabilire che cosa il Master deve tenere sotto controllo, n
 
 ### 2.1 Arco principale
 
-Il primo arco delle origini di Nicolò, definito nel dossier 09_PRIMO_ARCO_ORIGINI_NICOLO.md, è la linea narrativa di riferimento della campagna.
+La linea principale segue le origini di Nicolò lungo tutti i sei Atti del [dossier 15](15_DOSSIER_SEI_ATTI_MASTER.md). Il dossier 09 prepara il conflitto iniziale.
 
 Deve essere monitorato a ogni risposta e ricontrollato per primo durante i checkpoint. Il Master deve conoscere:
 - stato del conflitto principale;
@@ -374,4 +374,6 @@ Se nessuna linea cambia, il checkpoint termina senza eventi nuovi. Non inventare
 
 ## Checkpoint della campagna in sei atti
 
-La prima campagna prevede **sei atti** di un unico conflitto; ad ogni checkpoint registrare l'atto corrente, il suo obiettivo, gli ancoraggi e il saldo causale. Nell'Atto I monitorare il ritmo della trasformazione e la disponibilità di una vera occasione di primo intervento eroico dopo i poteri; nell'Atto II monitorare la possibilità concreta, non l'acquisizione obbligatoria, dei lanciaragnatele artificiali. Per gli atti III–VI monitorare svolta, conseguenze, crisi e conclusione secondo gli esiti reali. Il Master annuncia in gioco ogni transizione effettiva. Vedi [14](14_ARCHITETTURA_NARRATIVA.md).
+Al controllo già previsto separa l'iniziativa autonoma dal punto fisso di Nicolò. Un'operazione può finire senza raggiungerlo. In quel caso salva l'esito del mondo, senza attribuirgli un rifiuto o chiudere l'Atto. Se una sua scelta precedente incide a distanza, individuane l'effetto sul suo percorso. Nessun avanzamento per sola visibilità.
+
+Applica [14, §§ 7–8](14_ARCHITETTURA_NARRATIVA.md). Aggiorna nel [15](15_DOSSIER_SEI_ATTI_MASTER.md) solo le variazioni di posta, accessibilità, esito e possibilità di Nicolò. Mantieni i fatti nei registri esistenti. Nessun controllo supplementare per battuta. Verifica le opportunità concordate negli Atti I e II e annuncia solo le transizioni effettive.

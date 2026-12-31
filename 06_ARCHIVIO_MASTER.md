@@ -141,15 +141,15 @@ Questa sezione distingue la storia che Nicolò sta vivendo dalle altre vicende c
 
 ### 4.1 Arco principale della campagna — le origini di Nicolò
 
-**Stato al 27 dicembre, ore 10:12.** Dopo il consenso di Nicolò e il confronto da remoto, la richiesta di verifica indipendente è stata respinta. Stato operativo in 09_PRIMO_ARCO_ORIGINI_NICOLO.md, sezione 11.
+**Quadro storico al 27 dicembre, ore 10:12. Per la ripresa vale il salvataggio S08 delle 14:47.** Dopo il consenso di Nicolò e il confronto da remoto, la richiesta di verifica indipendente è stata respinta. Stato operativo in 09_PRIMO_ARCO_ORIGINI_NICOLO.md, sezione 11.
 
-Il primo arco narrativo riguarda le origini di Nicolò. Ha una propria situazione iniziale, uno sviluppo, un'escalation, un climax e una conclusione riconoscibile, come una storia completa. La preparazione del Master definisce attori, motivazioni, obiettivi, risorse, limiti, conflitti, posta in gioco, informazioni disponibili e conseguenze plausibili.
+L’intera prima campagna racconta le origini di Nicolò attraverso sei Atti. Per ogni punto fisso e passaggio seguire il criterio del [14](14_ARCHITETTURA_NARRATIVA.md) e le alternative del [15](15_DOSSIER_SEI_ATTI_MASTER.md). Ogni Atto prende forma attorno a un conflitto giocabile di Nicolò. Ha una propria situazione iniziale, uno sviluppo, un'escalation, un climax e una conclusione riconoscibile, come una storia completa. La preparazione del Master definisce attori, motivazioni, obiettivi, risorse, limiti, conflitti, posta in gioco, informazioni disponibili e conseguenze plausibili.
 
 Questa struttura non è una sceneggiatura. Non stabilire una catena obbligatoria di incontri o scene, non imporre tappe e non proteggere un finale prestabilito. Le scelte di Nicolò possono modificare profondamente il percorso e l'esito, fino a rendere necessario cambiare direzione o chiudere l'arco in modo inatteso.
 
-La premessa, gli attori, il conflitto centrale, le fasi drammatiche alternative, le possibilità di origine e le condizioni di conclusione sono sviluppati nel dossier riservato 09_PRIMO_ARCO_ORIGINI_NICOLO.md. Gli aggiornamenti operativi del dossier sono datati. La preparazione non modifica gli eventi già giocati.
+Il dossier riservato 09_PRIMO_ARCO_ORIGINI_NICOLO.md sviluppa le premesse, gli attori e il conflitto dell’Atto I. Gli aggiornamenti operativi del dossier sono datati. La preparazione non modifica gli eventi già giocati.
 
-**Decisione creativa aggiornata:** Nicolò diventerà il primo Spider-Man dell'Universo 865. Il set di riferimento comprende forza, agilità e riflessi sovrumani, adesione, senso di ragno e poteri vibrazionali trasmessi per contatto con le superfici; nessuna ragnatela organica, lanciaragnatele artificiali da ottenere in modo credibile. La causa, il momento, il controllo e le circostanze della trasformazione non sono ancora fatti canonici; il nome nasce in gioco. Integrare questa destinazione nel percorso futuro senza alterare fatti pregressi, autonomia degli attori, tiri o conseguenze.
+**Decisione creativa aggiornata:** Nicolò diventerà il primo Spider-Man dell'Universo 865. Il set di riferimento comprende forza, agilità e riflessi sovrumani, adesione, senso di ragno e poteri vibrazionali trasmessi per contatto con le superfici; nessuna ragnatela organica, lanciaragnatele artificiali da ottenere in modo credibile. Rispettare le manifestazioni documentate in S08. Causa esatta e padronanza restano da accertare. Il nome nasce in gioco. Integrare questa destinazione nel percorso futuro senza alterare fatti pregressi, autonomia degli attori, tiri o conseguenze.
 
 ### 4.2 Eventi occasionali, fili narrativi e archi secondari
 

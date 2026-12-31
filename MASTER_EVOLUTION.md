@@ -107,6 +107,8 @@ Sperimentare **al massimo un L-xx principale per sessione**; non introdurre obbl
 2. **Ritmo e voce.** Una domanda serve se il PNG ha bisogno della risposta. Dopo una scelta chiara farne vivere gli effetti, anche attraverso gesti e iniziative autonome. Evitare nuove richieste di conferma dello stesso fatto.
 3. **Agency e arco.** Ripartire dall'azione sospesa. Rispettare il tempo della scoperta e far emergere gli effetti delle scelte quando maturano, senza imporre reazioni o prove dimostrative.
 
+**SEM-02 · Verifica dalla S09 entro la priorità 3.** A consuntivo e prima di dichiarare chiuso un Atto, per ciascun punto fisso affrontato individua la scena, cosa il giocatore poteva cambiare, quale esito deriva dal suo contributo e cosa ora può o non può più fare nel conflitto delle origini. Se resta solo un'azione altrui, conservala nel mondo autonomo e correggi la preparazione. Se manca un caso valutabile, lascia aperta la verifica. Nessun nuovo esperimento, voto automatico o resoconto riservato in chat.
+
 **Unico esperimento L-07 · Verifica del referente.** Nei passaggi ambigui risolvere internamente identità, fonte e ordine degli eventi prima di scrivere. Usare cognome, ruolo o riferimento temporale nel dialogo solo se necessario. Al consuntivo cercare esempi, errori rimasti e richieste di chiarimento causate dal Master. Valutare anche il rischio di dialoghi innaturali per eccesso di spiegazioni. Se mancano casi pertinenti, mantenere in verifica.
 
 ## Modello di consuntivo (da duplicare e compilare)

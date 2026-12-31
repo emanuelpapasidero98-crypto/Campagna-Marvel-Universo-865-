@@ -7,8 +7,8 @@
 
 ## 1. Stato e funzione dell'arco
 
-**Tipo:** primo arco principale della campagna; storia delle origini di Nicolò.  
-**Stato alla fine della Sessione 6, 26 dicembre 2026, 11:24.** Nicolò ha inciso sulla valutazione di Ventresca. Trattativa aperta, accesso indipendente richiesto. Vedi § 11.
+**Ambito.** Atto I delle origini di Nicolò. La storia completa si sviluppa nei sei Atti del [dossier 15](15_DOSSIER_SEI_ATTI_MASTER.md).
+**Quadro storico a fine Sessione 6, 26 dicembre 2026, 11:24. Per la ripresa prevale l'ultimo checkpoint del § 11.** Nicolò ha inciso sulla valutazione di Ventresca. Trattativa aperta, accesso indipendente richiesto. Vedi § 11.
 **Area di riferimento:** Milano e hinterland lombardo, con possibili ricadute altrove soltanto se causate dagli sviluppi.  
 **Tono:** thriller urbano e umano che si apre progressivamente al sovrumano; alternanza di quotidianità, indagine, tensione, pericolo e meraviglia.  
 **Tema centrale:** responsabilità in una situazione in cui la verità è incompleta, il rischio è reale e le persone hanno interessi incompatibili.
@@ -19,7 +19,7 @@ La storia può durare quanto serve. Non fissare un numero di sessioni o una data
 
 ### Promessa narrativa
 
-Dalla Sessione 6 applicare [14 — Architettura narrativa](14_ARCHITETTURA_NARRATIVA.md). Il Master deve portare nella vita di Nicolò una conseguenza concreta di questo conflitto e lasciargli il tempo e i mezzi per incidere. Può non conoscerne ancora l'origine. Accettare, rifiutare, fallire o cambiare direzione avrà effetti coerenti. La partecipazione al conflitto e l'eventuale esposizione al campione dipendono da quello che succede davvero. La destinazione concordata è che Nicolò acquisirà i poteri di Spider-Man; causa, circostanze, tempi, prime manifestazioni e crescita non sono predeterminati.
+Dalla Sessione 6 applicare [14 — Architettura narrativa](14_ARCHITETTURA_NARRATIVA.md). Il Master deve portare nella vita di Nicolò una conseguenza concreta di questo conflitto e lasciargli il tempo e i mezzi per incidere. Può non conoscerne ancora l'origine. Accettare, rifiutare, fallire o cambiare direzione avrà effetti coerenti. La partecipazione al conflitto e l'eventuale esposizione al campione dipendono da quello che succede davvero. Le manifestazioni già vissute restano acquisite. Sviluppa le capacità concordate alla prima occasione coerente, rispettando la distinzione fra fenomeno osservato, spiegazione e padronanza.
 
 Il conflitto include un fenomeno palesemente sovrumano. Preparare come i suoi effetti fisici e umani possano raggiungere Nicolò, anche se non conduce indagini. Non imporre la presenza a uno specifico evento, l'incontro con un eroe o una particolare modalità di trasformazione; prepara e fai maturare un'origine credibile senza sostituirti alle scelte di Nicolò.
 
@@ -161,7 +161,7 @@ Nessuna opzione deve essere automaticamente corretta o priva di costi. Il giocat
 
 ### Fase V — Risoluzione e conseguenze
 
-L'arco si conclude quando il conflitto centrale ha raggiunto uno stato stabile o quando le opportunità di intervenire sono esaurite. La conclusione può essere netta, parziale, amara o inattesa.
+La singola vicenda aziendale può finire quando si stabilizza o si esauriscono le possibilità di intervenire. Per chiudere l'Atto applica il § 9. La conclusione può essere netta, parziale, amara o inattesa.
 
 Il finale deve lasciare conseguenze verificabili: persone, responsabilità, rapporti, attività economiche, prove, conoscenze pubbliche e stato del materiale. Non deve aprire forzatamente un seguito immediato.
 
@@ -184,7 +184,7 @@ Non proteggere Giorgio, Nadir, Ilaria o altri attori per preservare un seguito. 
 
 ## 6. L'origine di Nicolò: destinazione concordata, percorso aperto
 
-L'arco è il percorso delle origini di Nicolò. **La destinazione creativa è stata aggiornata fuori gioco: Nicolò diventerà il primo Spider-Man dell'Universo 865.** Questo non determina retroattivamente la causa, non impone scene obbligate e non stabilisce un esito favorevole per il conflitto principale.
+Questo Atto apre il percorso delle origini. **La destinazione creativa è stata aggiornata fuori gioco: Nicolò diventerà il primo Spider-Man dell'Universo 865.** Questo non determina retroattivamente la causa, non impone scene obbligate e non stabilisce un esito favorevole per il conflitto principale.
 
 L-9 costituisce una possibile fonte di esposizione a un fenomeno biologico anomalo, non una spiegazione universale dei poteri. Il campione non produce necessariamente lo stesso effetto in persone diverse e la ricerca non è in grado di prevedere tutte le conseguenze.
 
@@ -241,20 +241,15 @@ Non far agire tutti a ogni checkpoint. Aggiornare soltanto chi ha tempo, informa
 
 Quando un fatto avviene davvero, annotare data, causa, soggetti, decisione, esito e chi ne è a conoscenza nel registro degli eventi autonomi e aggiornare questo dossier. Non registrare come già accaduti gli sviluppi soltanto possibili descritti in questa preparazione.
 
-Se gli attori risolvono una crisi prima che Nicolò possa saperne qualcosa, registrala come evoluzione del mondo. Non attribuirgli un rifiuto. Valuta subito cosa cambia per chi ha ancora interessi aperti. Se invece ha potuto scegliere e si è tirato indietro, rispetta anche una vera conclusione fuori scena.
+Se gli attori risolvono una crisi prima che Nicolò possa saperne qualcosa, registrala come evoluzione del mondo. Non attribuirgli un rifiuto. Valuta subito cosa cambia per chi ha ancora interessi aperti. Se invece ha potuto scegliere e si è tirato indietro, rispetta anche una vera conclusione fuori scena della vicenda esterna. Valuta separatamente l'esito giocato della sua rinuncia.
 
 ---
 
-## 9. Condizioni di conclusione dell'arco
+## 9. Condizioni di conclusione dell'Atto I
 
-L'arco può considerarsi concluso quando:
-- la crisi immediata legata a L-9 è stata contenuta, risolta, ceduta ad altri o è divenuta impossibile da affrontare;
-- i principali attori hanno raggiunto una nuova situazione stabile, anche se non tutti hanno ottenuto ciò che volevano;
-- il giocatore ha avuto una possibilità riconoscibile di incidere e le conseguenze dell'azione, del fallimento o della rinuncia sono chiare;
-- il percorso personale di Nicolò e le manifestazioni delle sue capacità hanno ricevuto spazio e conseguenze riconoscibili in gioco, senza imporre il nome eroico né una padronanza completa;
-- resta una chiusura emotiva e causale sufficiente, anche se il mondo continua a contenere altri misteri.
+Conserva distinti l'esito della trattativa, l'esperienza dei poteri e ciò che Nicolò ha potuto fare per qualcuno. Il § 5 elenca esiti locali. Anche una soluzione ottenuta da altri resta valida. Non aspettare che si stabilizzino tutti gli attori e non riaprire un problema risolto.
 
-Un seguito non è automatico. Se resta un filo aperto, potrà diventare una vicenda successiva soltanto quando nuove cause lo renderanno attivo.
+Chiudi quando Nicolò ha avuto una reale occasione di intervento significativo dopo l'acquisizione, ha potuto prendere posizione e in gioco si vede cosa cambia per lui e per chi era coinvolto. Collega l'esito alle sue possibilità di fronte al conflitto iniziale, anche se agisce diversamente, si ritira, delega o fallisce. Applica [14, § 7](14_ARCHITETTURA_NARRATIVA.md) e [15, Atto I](15_DOSSIER_SEI_ATTI_MASTER.md). La sola comparsa di una capacità, un accordo fra terzi o il pericolo mai arrivato a Nicolò non soddisfano la soglia.
 
 ---
 
@@ -351,4 +346,4 @@ Manifestazioni vissute, vibrazione e aderenza, prova del bicchiere sospesa. Caus
 
 ## Direttiva definitiva per l'Atto I (decisione del giocatore)
 
-La prima campagna è composta da **sei atti**; l'Atto I è quello delle origini e conserva senza retcon tutta la continuity già giocata. Acquisizione dei poteri **il prima possibile**, con causalità coerente e senza forzare la prossima scena; successivamente predisporre **nell'Atto I** un'occasione reale per il primo intervento eroico significativo, senza prescrivere scelta, esito o successo del PG. Concedere spazio alle prime manifestazioni e conseguenze prima di chiudere l'atto. **Nell'Atto II**, non in questo atto come obbligo, predisporre una possibilità credibile per i lanciaragnatele artificiali. Il nome eroico può emergere da chiunque lo conii per primo in gioco. La durata di 3–5 sessioni è indicativa per gli atti futuri, non una scadenza retroattiva per questo atto. Comunicare il passaggio di atto spontaneamente, senza spoiler. Per il quadro completo vedi [14](14_ARCHITETTURA_NARRATIVA.md).
+La prima campagna è composta da **sei atti**; l'Atto I apre le origini, che abbracciano l'intera campagna. Conservare senza retcon tutta la continuità già giocata. Acquisizione dei poteri **il prima possibile**, con causalità coerente e senza forzare la prossima scena; successivamente predisporre **nell'Atto I** un'occasione reale per il primo intervento eroico significativo, senza prescrivere scelta, esito o successo del PG. Concedere spazio alle prime manifestazioni e conseguenze prima di chiudere l'atto. **Nell'Atto II**, non in questo atto come obbligo, predisporre una possibilità credibile per i lanciaragnatele artificiali. Il nome eroico può emergere da chiunque lo conii per primo in gioco. La durata di 3–5 sessioni è indicativa per gli atti futuri, non una scadenza retroattiva per questo atto. Comunicare il passaggio di atto spontaneamente, senza spoiler. Per il quadro completo vedi [14](14_ARCHITETTURA_NARRATIVA.md).
