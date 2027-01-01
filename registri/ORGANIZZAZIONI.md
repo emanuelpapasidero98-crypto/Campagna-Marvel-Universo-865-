@@ -56,3 +56,10 @@ Nessuna organizzazione coinvolta alla chiusura della prima sessione. Nella secon
 - **San Raffaele.** Confronto di Sala con Valenti autorizzato, visita per il trauma e accertamenti. Tre segnalazioni con sintomi parzialmente confrontabili. Rispettare le informazioni individuali.
 - **Vigili del fuoco.** Avviso al caposquadra E-092 separato dall'esito della sonda E-090. Quattro estratti e un disperso. Nessuna prova che il metallo trasmetta il fenomeno.
 - **Milano in Diretta.** Video del mercatino e intervento di Martina. Nessuna richiesta a Il Segnalibro o liquidazione dei danni giocata.
+
+## Sessione 9 · 28 dicembre, 00:17
+
+- **Ventresca & Associati.** Giorgio esclude il preavviso dal calcolo, dichiara che la trattativa si complica. Non attesta adozione altrui né autorizza accessi. Bassi coordina la prova di Lambrate, ha ricevuto da Giorgio la richiesta di approfondire gli interrati. Nessun contatto diretto fra Nicolò ed EdilNord.
+- **Nadir e appaltatrice · riservato.** E-091 è scaduta, vedere [E-103](EVENTI_AUTONOMI.md). Invariati divieto di accesso solitario e diniego della verifica indipendente. Nessun accordo attestato.
+- **San Raffaele.** Bernasconi riferisce di essere trattenuto per la notte. Nessun referto nuovo noto a Nicolò, nessun invio medico da parte di quest'ultimo in S09. Numero professionale di Valenti comunicato a Paolo.
+- **Milano in Diretta.** Oscuramento del volto della bambina verificato sulla copia pubblica inviata a Sara. Nessuna pratica di rimborso nuova.

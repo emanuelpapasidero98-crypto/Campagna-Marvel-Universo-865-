@@ -222,4 +222,11 @@ Giorgio ha accettato Pizza Napoli e la cena del 26 con pernottamento. Sara chiam
 | Enrico Sala | #92ACC9 | #B0C7E0 | Sulla cinquantina abbondante, alto, rasato, barba grigia, occhiali rettangolari, divisa blu scuro e camice. Diretto e concreto, chiama Valenti «Bea», usa il lei con Nicolò, il tu con Paolo. |
 | Paolo Bernasconi | #C29469 | #DDB28C | Sulla quarantina, robusto, capelli castani cortissimi, barba di qualche giorno, cicatrice al sopracciglio sinistro, occhiaie, maglietta blu dei Vigili del Fuoco. Voce roca, accento lombardo. Dà del tu. Diciannove anni di servizio, con la moglie da diciassette anni, due figli, il piccolo ha quattro anni. Preoccupato per la squadra e per il contatto con la famiglia. |
 
-Martina conserva la palette da fondo scuro della S06. L'ultima battuta e il suo campo visivo sono nello [stato](registri/STATO_ATTUALE.md).
+Martina conserva la palette da fondo scuro della S06. La scena del bicchiere è conservata nella [Sessione 8](sessioni/SESSIONE_08.md).
+
+## Sessione 9 · Memoria e voci
+
+- **Martina.** Le pesa che Nicolò sminuisca il timore per la propria salute. Non ridurla a un ruolo di assistenza. Può essere curiosa di Sara e restare ferita. Sa del pernottamento, non dei baci. [Rapporti](registri/RELAZIONI.md).
+- **Sara.** Cappotto cammello, sciarpa chiara, maglioncino panna, jeans scuri, stivaletti, calzini con renne. Allo stacco struccata, capelli sciolti e pigiama azzurro con pinguini. Ha confessato l'intenzione di baciarlo a Palestro, iniziato il primo bacio e proposto il letto. Alterna franchezza, impaccio e iniziativa. Non trasformare «Pingu» o i rossori in un automatismo. Per il letto ha già scelto il lato al muro. Palette stabile S06 #DC91A6 / #E6A7B7.
+- **Paolo.** Racconta spontaneamente lo spavento e la distanza dal figlio, il litigio con la moglie e una sigaretta dopo otto mesi. Considera il confronto con un altro presente prezioso. Conservare #C29469 / #DDB28C della S08. La tinta azzurra usata nella telefonata è una difformità di resa.
+- **Bassi.** Nei primi messaggi passa dal saluto professionale alla battuta sul sentirsi vecchio col lei. Nessuna nuova scheda. Usare [PNG](registri/PNG.md) e [agenda](registri/STATO_ATTUALE.md).

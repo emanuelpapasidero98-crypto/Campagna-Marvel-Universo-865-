@@ -1,31 +1,35 @@
-# Stato attuale · Sessione 8 conclusa
+# Stato attuale · Sessione 9 conclusa
 
-**Atto I in corso · Domenica 27 dicembre 2026, ore 14:47 circa · Milano, cucina del monolocale di Nicolò.**
+**Atto I in corso · Lunedì 28 dicembre 2026, ore 00:17 · Milano, bagno del monolocale di Nicolò.**
 
-## Ripresa della Sessione 9
+## Ripresa della Sessione 10
 
-**Martina ha appena detto «Come cazzo lo stai tenendo?»** Tocca al giocatore. Il bicchiere del pranzo, umido sul bordo e con un dito d'acqua, è ancora sospeso lateralmente dai polpastrelli dell'indice e del medio **destri**. Il pollice non fa opposizione. Mignolo e anulare si sono staccati. Nessun dolore o vibrazione. Spalla sinistra in fascia. Martina si è avvicinata con lo strofinaccio in mano, ha visto la posizione delle dita e ora guarda Nicolò. Non ha visto l'episodio del blister.
+Sara, in pigiama azzurro con pinguini, è sul letto matrimoniale. Ha appena chiamato dal letto verso il bagno.
 
-Nessuna battuta, emozione, spiegazione, manovra per liberarsi, caduta, tiro pendente o salto temporale da attribuire a Nicolò. **Prima prova già effettuata**, controllo dell'aderenza ignoto. Blister sul davanzale accanto alle medicine, plastica incurvata e alluminio deformato con impronta. [Scena](../sessioni/SESSIONE_08.md) · [Testimoni e indizi](MISTERI_E_INDIZI.md) · [Identità e fonti dei dialoghi](PNG.md)
+> «Nicoooo! Ma da che parte dormi di solito?!»
+>
+> «Perché io mi sono già appropriata di quella vicino al muro!»
+
+**Tocca a Nicolò.** È davanti allo specchio, ha tolto maglietta e fascia per esaminarsi. Ha parlato di pantaloncini e maglietta per la notte, Sara gli ha detto di stare come preferisce. Fermarsi prima di completare il cambio o rimettere la fascia. Nessuna risposta, uscita dal bagno, sveglia impostata, sonno o guarigione impliciti. Nessun tiro pendente. Sara ha chiesto anche a che ora si alzerà, senza risposta. Hanno accettato di dormire insieme, senza ulteriori impegni o definizione del rapporto. Un cuscino è stato lanciato verso le gambe, l'altro era caduto a terra.
+
+[Scena](../sessioni/SESSIONE_09.md) · [Testimoni e indizi](MISTERI_E_INDIZI.md) · [Identità](PNG.md)
 
 ## Stato fisico · 14/20 HP
 
-- 17/20 all'uscita dalla Torre, 18/20 dopo la notte dai genitori, −4 alle 09:34 circa del 27. Invariato dopo visite e medicazione. [Tiri](TIRI.md).
-- **Fianco destro.** Contusione da carrello sopra l'anca, piccolo ematoma superficiale. Dolore a movimento, torsione, flessione o inspirazione profonda. Nessuna lesione interna rilevata nei controlli svolti. Ginocchio destro abraso, pulito e medicato. Spalla sinistra risollecitata senza peggioramento significativo rilevato, fascia sistemata, qualche sollievo. Nessun trauma cranico o perdita di conoscenza riferiti.
-- **Mano destra.** Calda e mobile, sensibilità tornata quasi normale, tre ramificazioni molto pallide verso la base dell'indice. A Segrate il freddo precedette la perdita del guanto. Contatto cutaneo col filamento incerto. Il 27 vibrazione residua sotto il diapason, ultima pulsazione sentita da Valenti, calore e pizzicore all'ecografia, breve formicolio col telefono e aderenza in cucina. Nessuna diagnosi o causa comune accertata.
-- **Terapia.** Dimissioni del 24 alle 07:52 e del 27 verso le 13:32 distinte. Farmaci spalla il 24 prima delle 15:26, mattina e sera del 25, mattina del 26 e dopo pranzo il 27 verso le 14:47. Nessun nome, dosaggio o altro orario fissato.
+- 17/20 all'uscita dalla Torre, 18/20 dopo la notte dai genitori, −4 alle 09:34 circa del 27. Invariato dopo visite, medicine e prove in casa. [Tiri](TIRI.md).
+- **Fianco destro.** Contusione da carrello sopra l'anca, ematoma violaceo e dolente. Fitte piegandosi e sollevando Sara, sopportabili secondo Nicolò. Ginocchio destro abraso, medicazione pulita. Mobilità della spalla sinistra limitata e dolorosa. Nessun nuovo trauma o recupero accertato.
+- **Mani e forza.** Tre ramificazioni quasi invisibili sulla destra, nessuna sulla sinistra. Aderenza intermittente su entrambe, rilascio graduale più facile. A destra anche palmo, tessuto, piastrella bagnata e sostegno del proprio peso per alcuni secondi. Il rivestimento può cedere. Forza insolita, poca fatica, precisione incerta. Aspetto appena più definito, nessuna misura. Nessun controllo volontario delle vibrazioni dimostrato. [Capacità e limiti](../02_NICOLO_FERRI.md).
+- **Cure.** Dimissioni del 24 alle 07:52 e del 27 verso le 13:32 distinte. Farmaci spalla il 24 prima delle 15:26, mattina e sera del 25, mattina del 26, dopo pranzo il 27 verso le 14:47. Acquisto per il fianco in serata. Farmaci previsti per fianco e spalla dopo cena, prima del film delle 21:56. Nessun nome, dosaggio o minuto esatto fissato.
 
 ## Agenda e decisioni aperte
 
 | Quando | Impegni |
 |---|---|
-| Ora | E-mail di Giorgio Ventresca delle 14:41 su chi abbia acquisito Vettori nel 2014. Notifica apparsa, nessuna risposta né nuova ricerca. Revisione 02 ricevuta su WhatsApp, ancora da visionare. Richiesti se disponibili entro oggi riscontri sui tempi di preavviso. Nessun intervallo accertato. |
-| Oggi entro le 16:30 circa | Martina può restare fino ad allora. Deve restituire la Golf del padre entro le 17, come concordato con Alessia. Ha proposto di tornare dopo Sara, attende un avviso in tempo per organizzarsi. |
-| Entro stasera | Atteso contatto di Lorenzo Bassi per lunedì. In assenza di notizie chiamare Ventresca secondo l'accordo. Nicolò ha riconfermato la prova e promesso di avvisare se indisposto. |
-| Oggi 20:30 | Sara al monolocale. Posizione e indirizzo inviati, conferma delle 09:56 e messaggio sul tiramisù. Poke preferito ma non ordinato. Primo film de *La mummia* con Brendan Fraser. Nessun accordo per la notte. |
-| Stanotte | Sala ha proposto osservazione fino al mattino. Nicolò ha rifiutato, promesso di tornare se peggiora e assicurato che non resterà solo. **Nessuna sistemazione confermata.** Sala gli ha chiesto di evitare esperimenti sulle vibrazioni. Genitori non avvisati. |
-| Dal 28 | Esami residui previsti in parte entro lunedì, approfondimenti stimati in 3–4 giorni. Valenti richiamerà a quadro completo. Richiesta di visita neurologica ambulatoriale, data aperta. Esiti del prelievo di Martina pendenti. |
-| Lunedì 28 | Prova firmata, circa 09:00–16:00, 100 € lordi. Sopralluogo Residenze Aurora a Lambrate con Bassi e relazione preliminare, niente lavoro manuale. Letto il fascicolo. Prima di contattare direttamente EdilNord parlarne con Ventresca. Eventuale collaborazione futura di circa 15 ore settimanali, in parte da remoto, 800 € lordi mensili. Nessuna assunzione garantita. |
+| Stanotte | Sara presente, arrivata in metro col tiramisù e lo zaino. Nicolò non le ha ancora parlato del sopralluogo. Nicolò ha rifiutato l'osservazione, garantito a Sala compagnia e promesso di tornare se peggiora. Sala ha chiesto di evitare prove sulle vibrazioni. Sara ha chiesto di essere svegliata in caso di malessere. Genitori non avvisati. |
+| Oggi 09:00 | Incontro con **Lorenzo Bassi** alla stazione di Lambrate, lato piazza Bottini, Volvo grigia. Orario di partenza e sveglia non decisi. Bassi conosce il numero e ha confermato a Ventresca. Nicolò ha promesso di avvisare se indisposto. |
+| Oggi fino alle 16 circa | Prova firmata, 100 € lordi, sopralluogo Residenze Aurora e relazione preliminare, niente lavoro manuale. Letto il fascicolo. Ventresca ha chiesto a Bassi di richiedere accesso agli interrati e documenti degli impianti degli ultimi sei mesi. Permessi ed esiti aperti. Parlare con Ventresca prima di contattare EdilNord. Possibilità futura di 15 ore settimanali, in parte da remoto, 800 € lordi mensili. Nessuna assunzione garantita. |
+| Oggi, compatibilmente con la prova | Ventresca accetta il rinvio della verifica sull'acquisizione Vettori nel 2014. Preavviso già discusso e risposta data. Nessun tempo sicuro. |
+| Dal 28 | Paolo ha scritto che gli faranno passare la notte in ospedale e che aggiornerà Nicolò. Martina aspetta il gossip. Esami residui previsti in parte entro lunedì, approfondimenti stimati in 3–4 giorni. Valenti richiamerà a quadro completo. Visita neurologica ambulatoriale richiesta, data aperta. Esiti di Martina pendenti. |
 | Dal 28 | Alessia intende sentire carrozziere e Ventresca. Preventivo Fiat 500, copertura e possibile ripartizione delle spese aperti. |
 | 29–31 dicembre | Ripasso di Procedura civile del 29, Luca disponibile nel pomeriggio e Giulia propone le 15. Conferma di Nicolò aperta. Mercoledì 30 pranzo dai genitori. Capodanno con Martina solo ipotizzato. |
 | Lunedì 18 gennaio 2027, 09:00 | Appello di Diritto civile, distinto dal gruppo di Procedura civile. |
@@ -34,10 +38,10 @@ Restano lo scambio di aggiornamenti con Paolo, l'eventuale richiesta a Barbieri,
 
 ## Oggetti, denaro e informazioni
 
-- Chiavi, portafogli, telefono con pellicola crepata, contatto di Paolo, biglietti di Renato Barbieri e Valenti, verbali, fattura e documenti clinici. Samsung di riserva in prestito a Martina. Lei ha comprato le focacce e l'acqua. Quella al prosciutto riposta nella sua borsa non risulta mangiata.
-- Al monolocale, disegno originale, cartellina blu e documenti dell'incarico, ricerche, stampe Vettori e foto CMR-19. Due fascicoli digitali preparati e invii delle 14:32 effettuati. Nessuna consegna fisica delle stampe. Guanto destro perso. Originale del filmato sul telefono recuperato di Martina, copie di lavoro al PC dai genitori, file recuperati già inviati ai carabinieri in S06. Nessun invio del video a Ventresca.
-- **−131,90 € nella sessione** (11,90 € al bar e 120 € da Valenti, ecografie incluse). In precedenza +200 € nonna, −21,80 € taxi, −10,80 € colazioni e −17,40 € farmacia. Saldo complessivo ignoto. Nessun nuovo acquisto di medicinali, ticket, rimborso o compenso accertato.
-- **Martina** ha visto alcune pagine riservate in S07. Lieve calo di fiducia del 26 non cancellato. Conosce una parte dei sintomi e il racconto sul tavolo, assiste al bicchiere. **Famiglia e Sara** conservano la versione delle scale per la spalla. Genitori informati della prova tramite la versione dell'annuncio online. Il video pubblico del mercatino non dimostra che l'abbiano visto.
-- **Giorgio Ventresca** conferma di aver aperto il fascicolo d'indagine. Lettura del fascicolo medico separato e lettura delle e-mail da parte di Valenti non accertate. Consenso per Bellini circoscritto alla simulazione anonima. Nessuna rivelazione dell'aderenza ai medici, a Paolo o a Ventresca. **Segrate** ultimo bollettino noto di quattro estratti vivi e un disperso, Rinaldi distinto dai cinque.
+- Chiavi, portafogli, telefono con pellicola crepata, contatti di Paolo e Bassi, biglietti di Barbieri e Valenti, verbali, fattura, medicine e documenti clinici. Samsung di riserva in prestito a Martina. Blister deformato visto sul davanzale. Rimane l'impronta nel rivestimento del soffitto del disimpegno. Nessun riscontro che Sara l'abbia notata.
+- Al monolocale, disegno originale, cartellina blu e documenti dell'incarico, ricerche, stampe Vettori e foto CMR-19. Due fascicoli digitali preparati e invii delle 14:32 effettuati. Nessuna consegna fisica delle stampe. Guanto destro perso. Originale del filmato sul telefono recuperato di Martina, copie di lavoro al PC dai genitori, file recuperati già inviati ai carabinieri in S06. Nessun invio del video a Ventresca. Il primo spezzone è accessibile anche dalla chat con Martina.
+- **S09 −43,79 €** (9,80 € farmacia, unico ordine cinese da 33,99 € offerto da Nicolò). S08 −131,90 €. In precedenza +200 € nonna, −21,80 € taxi, −10,80 € colazioni e −17,40 € farmacia. Saldo complessivo ignoto. Nessun compenso o rimborso incassato.
+- **Martina** ha visto il bicchiere e avuto solo spiegazioni evasive. Nuovo calo di fiducia. Sa che Sara rimane, ignora i particolari. **Sara** ha visto il video pubblico del mercatino, la richiesta neurologica del 27 e il gesto a un braccio. Affetto aumentato. Come i genitori conosce la versione delle scale per la spalla. Nessuna confidenza a Sara su Segrate o sui poteri. Genitori informati della prova tramite la versione dell'annuncio online.
+- **Giorgio Ventresca** ha escluso i sei secondi dal calcolo di evacuazione. Ha aperto il fascicolo d'indagine. Lettura del fascicolo medico separato e lettura delle e-mail da parte di Valenti non accertate. Consenso per Bellini circoscritto alla simulazione anonima. Nessuna rivelazione dell'aderenza ai medici, a Paolo o a Ventresca. Ultimo bollettino noto di Segrate, quattro estratti vivi e un disperso, Rinaldi distinto dai cinque.
 
 [Cronologia](CRONOLOGIA.md) · [Rapporti e promesse](RELAZIONI.md) · [Schede e colori](../04_NPG_E_DIALOGHI.md)

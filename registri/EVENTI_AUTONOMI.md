@@ -246,3 +246,19 @@ Ultimo controllo alla stessa ora, senza ulteriori azioni. E-025 attende una valu
 - **E-096 · circa 14:47.** Martina testimone diretta del bicchiere soltanto, nessuna comunicazione a terzi. Scena sospesa. Nessuna attivazione automatica delle altre linee.
 
 [Registro dei tiri](TIRI.md) · [Arco, § 11](../09_PRIMO_ARCO_ORIGINI_NICOLO.md).
+
+## Sessione 9 · Riservato · E-097–E-107
+
+- **E-097 · 27, 14:48–15:17.** Martina riferisce di aver provato il bicchiere durante l'assenza di Nicolò. Lascia casa prima dell'orario massimo. Offerta di aiuto mantenuta. Nessuna conferma sul rientro della Golf.
+- **E-098 · 15:08–15:38.** Bassi prende contatto, si accorda per piazza Bottini, conferma a Ventresca entro le 17:31. Vettori rinviata alle 15:51.
+- **E-099 · episodio domestico, segnalazione dalle 15:19.** Paolo e vicini hanno già rimosso il portone al momento della telefonata delle 16:16. Disponibilità a farsi carico dei costi. Nessun soccorso sul posto ancora possibile in quella chiamata. [Testimonianza](MISTERI_E_INDIZI.md).
+- **E-100 · 16:16–16:20 circa.** Paolo modifica il piano di accompagnamento dopo il consiglio. Riceve il recapito. Nessuna conferma di chiamata allo studio o di accordi col cognato.
+- **E-101 · 17:06–17:21.** Ventresca spiega l'uso concreto del preavviso, rivede la dashcam indicata e toglie il margine dal proprio calcolo. Trattativa più difficile per sua dichiarazione. Nessuna prova che altri abbiano già adottato la modifica.
+- **E-102 · 17:26–17:31.** Dopo la domanda sugli scavi Ventresca ricontrolla i documenti e scrive a Bassi. Nessuna autorizzazione di accesso negli interrati acquisita.
+- **E-103 · ore 18.** Scade la seconda reperibilità ottenuta in E-091. Resta il divieto di ingresso solitario. La copertura successiva non è documentata. Non assumere né proroga né abbandono. Nessun esito retroattivo per accessi, interventi o trattative. Al controllo di mezzanotte manca una coppia confermata su cui contare. Verificare la disponibilità attuale prima di qualunque manovra.
+- **E-104 · 18:45–19:32.** Martina chiede conferma per la notte. Sara accetta, vede il video col volto di Giulia oscurato. Tragitto farmacia S09-I01 tranquillo.
+- **E-105 · 20:26–21:56.** Sara arriva, riferisce di avere parlato in parte alla madre, prende iniziativa nei baci e propone di offrire la prossima cena. Martina chiede notizie alle 21:47.
+- **E-106 · 22:36–23:59.** Paolo comunica il pernottamento in ospedale con la moglie presente e promette aggiornamenti. Nicolò risponde e conferma a Martina la presenza di Sara. Reazione affettuosa, conflitto non risolto.
+- **E-107 · 28, 00:01–00:17.** Sara chiede della visita neurologica, nota il sollevamento, propone il matrimoniale. Nessuna conoscenza automatica dei poteri. [Stacco](STATO_ATTUALE.md).
+
+**Controllo finale.** E-090 rimane l'ultimo esito tecnico registrato per la ricerca a Segrate. Nessun nuovo esito noto del contatto E-092, delle analisi, della custodia o delle linee S-01–03. Non dedurre inerzia dal silenzio. Distinguere le successive verifiche da fatti avvenuti prima della chiusura.

@@ -62,3 +62,9 @@ Per ogni PNG, annotare il nome e rimandare alla scheda dedicata in caso di rilev
 - Primo incontro di persona con Valenti, Sala e Paolo Bernasconi. Martina è l'unica testimone diretta del bicchiere oltre a Nicolò. Barista delle Magnolie già introdotto.
 - Roberto («Roby»), caposquadra di Paolo. Nicolò sente solo le battute di Paolo al telefono. Moglie e figli di Paolo solo menzionati o in foto. Moglie di Ventresca udita in sottofondo.
 - Ventresca in chiamata e via messaggi, Sara e gruppo per notifiche, Alessia tramite Martina. Nessun incontro con Bellini, Bassi o la terza persona segnalata.
+
+## Sessione 9 · 28 dicembre, 00:17
+
+- **In presenza.** Martina fino alle 15:17, Sara dalle 20:26 del 27. Visite e conoscenze distinte in [Relazioni](RELAZIONI.md). Farmacista di turno non identificato, nessuna certezza sia quello del 24.
+- **A distanza.** Primo contatto diretto via WhatsApp con Lorenzo Bassi, lo stesso ingegnere dell'incarico Aurora. Volvo grigia. Nella foto profilo, occhiali da sole e bambina sulle spalle, parentela ignota. Giorgio Ventresca via e-mail e WhatsApp. Giorgio Ferri compare soltanto nella chat già esistente col filmato del 23.
+- **Paolo Bernasconi** per telefono e messaggi. Moglie, figlio piccolo, cognato e vicino riferiti, senza nuovi nomi. Nicolò passa a Paolo il numero professionale di Valenti. Nessuna telefonata di Valenti giocata.

@@ -70,3 +70,11 @@ Ha studiato la pratica di Lambrate e identificato il marchio Vettori tramite fon
 **Prime manifestazioni osservate.** Vibrazione percepibile anche da Valenti, pizzicore e calore durante l'ecografia. Aderenza involontaria sul blister e poi sul bicchiere durante la prova scelta da Nicolò. Il vetro è ancora sostenuto dall'indice e dal medio destri. Controllo, limiti e cause da accertare. Nessuna dimostrazione di altre capacità o di guarigione accelerata.
 
 **Dichiarazioni del giocatore.** Teme soprattutto di fare male agli altri. Vuole coprire le spese senza gravare sui genitori. Sta valutando se informarli. Il pernottamento rimane aperto. [Sessione 8](sessioni/SESSIONE_08.md).
+
+## Sessione 9 conclusa · 28 dicembre 2026, 00:17
+
+**14/20 HP.** Fascia temporaneamente rimossa per cambiarsi in bagno. Dolore e ferite persistono. [Stato](registri/STATO_ATTUALE.md) · [S09](sessioni/SESSIONE_09.md).
+
+- **Aderenza.** Dita delle due mani e palmo destro. Rilascio progressivo più efficace dello strappo. Sensibilità alle texture durante la presa. Anche su piastrella bagnata. Nessun automatismo continuo, i contatti con Sara sono ordinari. S09-P01 dimostra che una mano può sostenere il corpo per alcuni secondi, finché tiene il supporto. Movimenti su parete, altre parti del corpo e distacco sotto carico non collaudati.
+- **Forza.** Poca fatica in sospensione, pirofila leggera per lui, solleva Sara con il solo braccio destro e la adagia con uno slancio superiore al previsto. Curiosità dichiarata. Non dedurre un massimale o una tecnica acquisita. Muscolatura bilateralmente più compatta all'esame personale. Non riscontrata guarigione accelerata. Nessuna nuova dimostrazione di senso di ragno, agilità o emissione volontaria di vibrazioni.
+- **Scelte.** Si attribuisce la colpa di Segrate e vuole evitare che Martina lo segua nei pericoli. Le nasconde l'aderenza per paura che lo tema. Minimizza con Paolo. Con Sara primi baci sulle labbra, interesse reciproco, accordo di dormire insieme. Versioni e confidenze in [Relazioni](registri/RELAZIONI.md).

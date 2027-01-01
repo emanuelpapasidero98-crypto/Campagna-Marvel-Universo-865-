@@ -149,3 +149,22 @@ Valenti considera un'alterazione nervosa o una presenza nei tessuti sensibile al
 - **EdilNord.** Ventresca riferisce gli estremi reperiti della pratica del 2020, lotto diverso, circa 600 m dall'ingresso. Informazione ottenuta da lui in S08. Resta valido l'esito della ricerca personale S07.
 - **Preavviso.** Bellini contesta l'attendibilità dei tempi indicativi secondo Ventresca. Ricevuto su WhatsApp Ricostruzione_Segrate_rev02.mp4, 31 s, non visionato. Ricordo, ripresa originale, 14 s leggibili del video recuperato e simulazione restano fonti distinte. Nessuna misura fornita o consenso a cedere il video.
 - **Mercatino.** Video pubblico di 23 s, Martina riferisce l'oscuramento di Giulia. Autore e spettatori specifici ignoti. Non confonderlo con i video di Segrate.
+
+## Sessione 9 · Riscontri e limiti al 28 dicembre, 00:17
+
+### Preavviso, tre fonti non equivalenti
+
+| Fonte visionata | Riferimenti nel filmato | Limite |
+|---|---|---|
+| Ricostruzione_Segrate_rev02.mp4, 31 s | 00:04 oscillazione della catena, 07 sollevamento, 13 onda, 16 danni, 21 voragine. | Sei secondi impostati nel modello. Non misurati sul campo. |
+| Recovered_Video_01.mp4, 14 s, sera del 23 | Circa 00:08 oggetti leggeri che salgono, 09 avviso di Martina, 11 piedi sollevati nel riflesso, 13 distorsione. Accessibile nella conversazione con Martina. | Circa tre secondi di riproduzione, non durata fisica certificata. Lacune possibili. Vetri già sospesi prima. |
+| Dashcam pubblica diurna, 37 s, inizio impresso 11:06:32 | 00:15 foglie in movimento, 17 salita verticale, 19 arco della catena, 21 l'uomo rallenta, abbassa il telefono e si gira, 23 boato. | Circa 6, 4 e 2 s rispettivamente fino al suono. La reazione è visibile, la comprensione non misurabile. Boato e sollevamento dei corpi sono riferimenti diversi. |
+
+Nicolò ha segnalato a Ventresca la difficoltà di notare il segnale e invitato a rivedere il filmato pubblico. Non ha comunicato i tre secondi della sera. Il consulente ha escluso i sei secondi dal calcolo. Nessuna garanzia di un margine per altri eventi. Nessuna copia privata inviata.
+
+### Altri riscontri
+
+- **Nicolò.** [Scheda](../02_NICOLO_FERRI.md). Impronta di palmo e tre dita nella pittura del disimpegno. Frammenti puliti, danno ancora visibile, nessun cedimento strutturale accertato. Martina ha visto il bicchiere, Sara il sollevamento a un braccio. Nessuna diagnosi o prova del meccanismo.
+- **Paolo.** Riferisce da casa una fitta e vibrazione dell'avambraccio sinistro mentre reggeva il portone, due cardini su tre strappati e moglie quasi colpita. A colazione aveva escluso la vibrazione. Portone già rimosso quando ne parla. Nessuna osservazione diretta di Nicolò o prova di identità dei fenomeni.
+- **Aurora.** Secondo Ventresca nei documenti dell'amministratore non risultano lavori condominiali negli interrati alla data del cedimento. Interventi esterni e provenienza dei colpi ignoti. Chiesti a Bassi approfondimenti su accesso e impianti. Nulla prova un legame con Segrate. Acquisizione Vettori ancora da verificare.
+- **Mercatino.** La copia di Milano in Diretta condivisa con Sara mostra Giulia oscurata. Sara riconosce Nicolò. Nessun altro riconoscimento specifico attestato.

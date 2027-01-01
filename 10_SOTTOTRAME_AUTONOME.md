@@ -218,3 +218,9 @@ S-01, S-02 e S-03 restano preparate. Nessun elemento permette di identificarle c
 - **Segrate.** S08-F02 non localizza il disperso. Paolo avvisa Roberto. Esito dell'avviso e diffusione non stabiliti. [Eventi](registri/EVENTI_AUTONOMI.md).
 - **Salute e vita privata.** Esami pendenti, promessa reciproca a Paolo, Martina presente alla seconda prova di aderenza. Il suo limite di orario, Sara e la notte restano distinti. [Agenda](registri/STATO_ATTUALE.md).
 - **Mercatino e Lambrate.** Volto di Giulia oscurato secondo Martina. Nessuna pratica di rimborso aperta. Nicolò riconferma la prova a Ventresca, Bassi atteso. Nessuna evoluzione ulteriore delle linee S-01–03 accertata.
+
+### Chiusura Sessione 9 · 28 dicembre, 00:17
+
+- **Segrate e salute.** Paolo ha dato notizie dal ricovero notturno. L'episodio del portone è concluso. Il disperso non ha un nuovo esito accertato. Nessun legame causale dimostrato fra i fenomeni. [Eventi](registri/EVENTI_AUTONOMI.md).
+- **Lambrate.** Appuntamento confermato, istruzioni sugli interrati arrivate a Bassi per iniziativa di Nicolò. Non anticipare autorizzazioni, esito di colloqui o identità della causa. Voce Vettori distinta.
+- **Mercatino e affetti.** Sara ora ha visto la ripresa oscurata, è presente e ha scelto di rimanere. Martina ha ricevuto conferma, il dissenso ha lasciato una conseguenza. [Rapporti](registri/RELAZIONI.md). Nessuna nuova attivazione documentata delle linee S-01–03.

@@ -136,3 +136,25 @@ Unico avviso di rapporto in S07, quello di Martina alla telefonata del 26.
 - **Giorgio Ventresca.** Ultima telefonata 13:34–13:38. Sa della visita e della conferma per domani. Permette la condivisione delle ricerche personali. Materiale dello studio da tenere separato. Per Bellini vale ancora il consenso limitato alla simulazione anonima. Non risulta che Ventresca conosca il filmato recuperato o la lettura parziale di Martina.
 - **Invii di Nicolò, 14:32.** Due e-mail distinte a Giorgio Ventresca, indagine con testimonianza priva di generalità e recapiti, poi fascicolo medico personale fuori archivio. Beatrice Valenti destinataria delle ricerche personali e della documentazione medica. Solo apertura del primo fascicolo da parte di Ventresca confermata. Nessuna condivisione della pratica Aurora, di foto o simulazioni dello studio con Valenti. Nessuna informazione sull'aderenza poteva essere inclusa. Richiesta Vettori alle 14:41 ancora aperta.
 - **Sara e genitori.** Cena confermata da Sara, nessun pernottamento concordato. Nessuna nuova confidenza a loro circa Segrate, mercatino o visite. Nicolò valuta se parlarne ai genitori. **Alessia** aspetta la Golf alle 17. **Barbieri** non ancora contattato.
+
+## Sessione 9 · al 28 dicembre, 00:17
+
+### Martina
+
+**Fiducia diminuita ↓**, avviso dato. Si aggiunge al calo del 26. Ha visto il bicchiere. Dice di aver provato a imitare Nicolò in cucina mentre lui era in bagno. Il bicchiere le è caduto due volte nel lavandino. La spaventa ciò che potrebbe capitare anche a lei, a partire dai ricordi mancanti e dai timori quando le fa male la testa. Lui adduce mani appiccicose e presa sbagliata, minimizza la sua paura. Lei teme di non potersi fidare delle rassicurazioni. Quando lui la trattiene ammette che gli correrebbe ancora dietro. Ha scelto lei di partire per Segrate con lui. Le parole «lì sotto» non attestano una discesa nella sala. Conosce il senso di colpa di Nicolò, non il suo timore inespresso di essere temuto. Si congeda prima del previsto, disponibile per la notte.
+
+Alle 18:45 Nicolò la avvisa che chiederà a Sara di fermarsi. Lei chiede conferma e alle 21:47 riscrive. Alle 23:59 lui conferma e annuncia un gossip. Martina vuole i dettagli il 28, saluta affettuosamente e ribadisce di essere ancora arrabbiata. Non conosce baci, letto condiviso o prove private. Nessun recupero automatico di fiducia. Resta l'accordo di parlarle prima di cedere il loro video a privati.
+
+### Sara
+
+**Affetto aumentato ↑**, avviso dato dopo i baci. Nessuna modifica automatica di fiducia o rispetto. Reel di Giurisprudenza, cena spostata dal poke al cinese. Accetta di fermarsi su richiesta di Nicolò perché è meglio che non sia solo. Dal video pubblico riconosce lui con la fascia e vede l'intervento. Sa del fianco e dei precedenti racconti sulle scale. Dice di aver parlato in parte di lui alla madre, che le ha chiesto nome, studi ed età. Contenuto preciso ignoto.
+
+Arriva in metro con il tiramisù, prima volta in casa. Ha valutato di chiedere consiglio a Martina per l'abito, poi ha deciso da sola. Mercoledì per Palestro le aveva mandato tre abbinamenti. Interesse reciproco dichiarato. Il complimento sulle renne apre la confidenza sul bacio mancato a Palestro. Sara lo bacia, Nicolò ricambia e prende iniziativa. Ha proposto di offrire la prossima volta. Ha chiesto di essere svegliata in caso di malessere, dice di avere il sonno pesante. Ha letto con consenso il foglio del 27 e notato la richiesta neurologica. Lui la presenta come routine, senza trauma cranico. Nessuna certezza su cosa ne deduca. Non attribuirle accesso al verbale del 24 o conoscenza di Segrate vissuta da Nicolò.
+
+Nota il sollevamento a un braccio e scherza sulla spiegazione delle gambe. Non conosce l'aderenza. Nicolò la chiama «Pingu». Dal disaccordo sul divano nasce la proposta di Sara di dormire insieme nel matrimoniale, accettata. Nessuna etichetta, esclusività o ulteriore intimità implicita. [Stacco](STATO_ATTUALE.md).
+
+### Paolo, lavoro e famiglia
+
+- **Paolo Bernasconi.** Lo cerca e gli confida il timore per moglie e figlio. Crede alla risposta rassicurante di Nicolò, ignora i nuovi fenomeni. Aveva già deciso di tornare da Sala, non voleva guidare. Dopo il consiglio vuole parlare con la moglie, chiedere scusa e proporre al cognato di tenere il piccolo. Recapito dello studio ricevuto. Disponibilità a chiamarsi anche di notte. Paolo alle 22:36 si dice trattenuto per la notte con la moglie presente, promette notizie. Nicolò alle 23:59 chiede aggiornamenti.
+- **Giorgio Ventresca.** Riceve il rilievo sulla riconoscibilità del segnale pubblico, rivede la dashcam ed esclude il margine. Non gli è stato rivelato il video recuperato. Incarica Bassi di approfondire gli interrati dopo la domanda di Nicolò, che preferisce indagare prima di formulare ipotesi. Verifica Vettori rinviata al 28. Nessuna estensione del consenso.
+- **Lorenzo Bassi.** Primo scambio WhatsApp, propone di darsi del tu. Appuntamento definito e riferito a Ventresca. Nessun incontro ancora. **Genitori** non aggiornati, nessuna prova abbiano visto il video.

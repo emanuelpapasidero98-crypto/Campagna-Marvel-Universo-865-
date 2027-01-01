@@ -1,5 +1,5 @@
 # MASTER EVOLUTION — Sistema di Evoluzione del Master (SEM)
-Versione 1.2 · Universo Marvel 865 · Consuntivo della Sessione 8
+Versione 1.3 · Universo Marvel 865 · Consuntivo della Sessione 9
 
 > Documento operativo di qualità del mastering. Non è un diario diegetico, non contiene soluzioni della trama, non modifica il canone, le regole dei dadi o i dossier narrativi. Nessuna valutazione giustifica il railroad o il fudge.
 
@@ -60,7 +60,7 @@ Questi sono obiettivi di conservazione, non certificazioni definitive.
 - **SEM-03 — Autonomia e pressione del mondo** · Stato: In verifica · Verificare che PNG, istituzioni e sottotrame agiscano con tempi propri e producano conseguenze anche senza PG.
 - **SEM-05 — Eccessiva accondiscendenza dei PNG** · In verifica dalla S07. La segnalazione iniziale riguardava Martina e l'incontro con Ventresca. Il giocatore ha rilevato un miglioramento. Verificare anche assensi, limiti e iniziative di PNG meno vicini. Non trasformare il dissenso in una battuta obbligatoria.
 - **SEM-04 — Atmosfera e presentazione** · Stato: In verifica dalla S08 · Consolidare un'identità Marvel moderna con scene cinematografiche, microinterfacce testuali e dialoghi visivamente coerenti, senza eccessi grafici.
-- **SEM-06 — Identità e fonti nei dialoghi** · In prova dopo un nuovo errore di attribuzione. La S07 aveva già evidenziato un problema di conoscenze. Controllare interlocutore, referente e sequenza prima di usare un ricordo condiviso.
+- **SEM-06 — Identità e fonti nei dialoghi** · In verifica dalla S09 dopo la prova L-07. La S07 aveva già evidenziato un problema di conoscenze. Controllare interlocutore, referente e sequenza prima di usare un ricordo condiviso.
 
 ## Laboratorio narrativo — esperimenti candidati
 Ogni esperimento richiede: ipotesi, contesto adatto, segnale osservabile, rischio, esito e feedback.
@@ -101,7 +101,7 @@ Sperimentare **al massimo un L-xx principale per sessione**; non introdurre obbl
 
 **Errore e correzione.** Ho attribuito al padre di Nicolò una conoscenza professionale di Ventresca. Il registro relazioni usava il solo nome, ma altre fonti distinguevano le persone. L'errore è mio. Ho inoltre reso ambiguo il ritorno di Paolo rispetto all'incontro successivo. Corretto il referente nella voce S07 e introdotto un riferimento unico in [PNG](registri/PNG.md), richiamato da [04](04_NPG_E_DIALOGHI.md) e [05](05_CONTINUITA.md). La correzione non è ancora consolidata.
 
-## Scheda operativa attiva · Sessione 9
+## Scheda archiviata · Sessione 9
 
 1. **SEM-06.** Verificare chi parla, di chi, come lo sa e in quale momento prima di riprendere confidenze, telefonate o visite. Distinguere testimonianza diretta, racconto ricevuto e supposizione.
 2. **Ritmo e voce.** Una domanda serve se il PNG ha bisogno della risposta. Dopo una scelta chiara farne vivere gli effetti, anche attraverso gesti e iniziative autonome. Evitare nuove richieste di conferma dello stesso fatto.
@@ -110,6 +110,28 @@ Sperimentare **al massimo un L-xx principale per sessione**; non introdurre obbl
 **SEM-02 · Verifica dalla S09 entro la priorità 3.** A consuntivo e prima di dichiarare chiuso un Atto, per ciascun punto fisso affrontato individua la scena, cosa il giocatore poteva cambiare, quale esito deriva dal suo contributo e cosa ora può o non può più fare nel conflitto delle origini. Se resta solo un'azione altrui, conservala nel mondo autonomo e correggi la preparazione. Se manca un caso valutabile, lascia aperta la verifica. Nessun nuovo esperimento, voto automatico o resoconto riservato in chat.
 
 **Unico esperimento L-07 · Verifica del referente.** Nei passaggi ambigui risolvere internamente identità, fonte e ordine degli eventi prima di scrivere. Usare cognome, ruolo o riferimento temporale nel dialogo solo se necessario. Al consuntivo cercare esempi, errori rimasti e richieste di chiarimento causate dal Master. Valutare anche il rischio di dialoghi innaturali per eccesso di spiegazioni. Se mancano casi pertinenti, mantenere in verifica.
+
+## Consuntivo della Sessione 9 · Sei secondi
+
+**Feedback.** Il giocatore ha detto «direi che mi è piaciuta». Nessuna preferenza più specifica espressa al congedo. Distinguere il gradimento generale dalla verifica delle singole tecniche.
+
+**L-07 e SEM-06.** Il nuovo episodio raccontato da Paolo resta distinto da quello della colazione. Sara legge il foglio del 27 e conosce la ripresa del mercatino, non i fatti privati di Segrate. Nessuna richiesta di chiarimento sul referente. La verifica ha però prodotto avvisi tecnici ripetuti in momenti intimi. SEM-06 passa in verifica. Mantenere il controllo delle fonti dietro le quinte, senza sovraccaricare le battute.
+
+**Ritmo e voce.** L'amicizia ha sostenuto un dissenso senza cancellare la cura reciproca. Sara ha preso iniziative riconoscibili. Ho usato più volte rossore, risata, pausa e domanda come chiusura. Rischio di scambiare la tenerezza della scena per varietà di scrittura. Il montaggio richiesto per cena e film ha preservato il momento importante. SEM-01 e SEM-05 restano in verifica. SEM-04 resta in verifica anche per oscillazioni nei colori di Paolo e Sara. Riprendere la palette registrata.
+
+**SEM-02 e SEM-03.** I-A, la scelta della compagnia ha cambiato la notte e chi sa cosa. I-B, poteva rettificare, tacere o fornire altri elementi. L'osservazione sul riconoscimento del pericolo ha cambiato il calcolo di Ventresca. I-C, la prova scelta ha mostrato una possibilità reale e un limite fisico utilizzabile in seguito. I-D non valutabile come riuscito, alla telefonata di Paolo il pericolo era già passato. Progressi percepibili, Atto aperto. Non confondere un buon confronto telefonico con una scelta di intervento. Verificare anche la puntualità dei controlli sulle scadenze autonome.
+
+**Agency, conseguenze e dadi.** Ho anticipato qualche azione minore a tavola e talvolta ho dato per scontata la posizione di Nicolò. Descrivere il gesto del PNG lasciando libero quello del giocatore. S09-P01 ha avuto una complicazione materiale, senza caduta obbligata. Totale disponibile, facce mancanti, nessun rilancio. S09-I01 rispettato. [Prove](registri/TIRI.md).
+
+**Revisione S07–09.** Più spazio alle iniziative dei PNG e alle conseguenze delle confidenze. Persistono chiusure interrogative e frequenti passaggi per messaggio. Nessun consolidamento automatico, modifica alle regole o promozione d'Atto.
+
+## Scheda operativa attiva · Sessione 10
+
+1. **Scelte e ritmo.** Riprendere la battuta sospesa. Quando una possibilità di incidere è matura, mostrare chi è coinvolto, quale ostacolo c'è e quanto tempo resta. Fermarsi prima della scelta.
+2. **Continuità.** Separare chi ha visto, chi ha ricevuto un racconto e chi sta ipotizzando. Controllare scadenze prima di superarle e dati dei dadi appena comunicati. Ridurre gli avvisi tecnici in scena.
+3. **Voci e libertà.** Alternare gesti, affermazioni, silenzi e iniziative credibili. Non attribuire a Nicolò risposte o gesti di raccordo non dichiarati.
+
+**Unico esperimento L-02 · Pressione causale esterna.** Quando c'è una conseguenza già maturata, renderla percepibile nel contesto vissuto, lasciando tempo per incidere. Verificare a consuntivo cosa si poteva cambiare, se anche una rinuncia era praticabile e quale conseguenza è stata giocata. Evitare di fabbricare un'emergenza o di trasferirla altrove per ottenere una scena. Se manca un caso pertinente, lasciare in verifica.
 
 ## Modello di consuntivo (da duplicare e compilare)
 ### Sessione [N] — [titolo]

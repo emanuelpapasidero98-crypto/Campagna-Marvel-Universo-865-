@@ -58,7 +58,16 @@ Un segreto non deve essere rivelato solo perché è stato preparato. Le informaz
 
 ## 3. Stato della campagna
 
-### Ripresa della Sessione 9 · domenica 27 dicembre 2026, 14:47 circa
+### Ripresa della Sessione 10 · lunedì 28 dicembre 2026, 00:17
+
+[Stato](registri/STATO_ATTUALE.md) · [Sessione 9](sessioni/SESSIONE_09.md) · [E-097–E-107](registri/EVENTI_AUTONOMI.md) · [Tiri](registri/TIRI.md) · [Atto I](15_DOSSIER_SEI_ATTI_MASTER.md)
+
+- **Stacco.** Nicolò in bagno, fascia tolta, 14/20 HP. Sara al muro nel matrimoniale gli chiede da che parte dorme di solito. Nessuna azione implicita. Non saltare la risposta o la scelta della sveglia.
+- **Arco.** Preavviso escluso dal calcolo di Ventresca per il contributo di Nicolò. Separare valutazione e operatività. Verifica indipendente negata, scaduta E-091. Controllare le disponibilità prima di ipotizzare accessi. I-D non giocato. La via concreta più vicina e le alternative sono nel 15. Non riaprire il portone di Paolo.
+- **Informazioni.** [Conoscenze](registri/RELAZIONI.md) distinte di Martina, Sara e Paolo. Né le misure di Segrate né il sollievo di Paolo certificano l'origine dei poteri. [Indizi](registri/MISTERI_E_INDIZI.md). Nessuna somma dei progressi fuori scena equivale alla chiusura dell'Atto.
+- **Agenda.** Bassi 09:00 a Lambrate, Aurora e ricerca Vettori distinte. Tracciare dolore, sonno reale, aggiornamenti promessi ed eventuali riscontri clinici.
+
+### Ripresa storica della Sessione 9 · domenica 27 dicembre 2026, 14:47 circa
 
 [Stato](registri/STATO_ATTUALE.md) · [Sessione 8](sessioni/SESSIONE_08.md) · [E-086–E-096](registri/EVENTI_AUTONOMI.md) · [Tiri](registri/TIRI.md) · [Identità](registri/PNG.md) · [Dossier 15](15_DOSSIER_SEI_ATTI_MASTER.md)
 
@@ -141,7 +150,7 @@ Questa sezione distingue la storia che Nicolò sta vivendo dalle altre vicende c
 
 ### 4.1 Arco principale della campagna — le origini di Nicolò
 
-**Quadro storico al 27 dicembre, ore 10:12. Per la ripresa vale il salvataggio S08 delle 14:47.** Dopo il consenso di Nicolò e il confronto da remoto, la richiesta di verifica indipendente è stata respinta. Stato operativo in 09_PRIMO_ARCO_ORIGINI_NICOLO.md, sezione 11.
+**Quadro storico al 27 dicembre, ore 10:12. Per la ripresa vale lo stato aggiornato in apertura del § 3.** Dopo il consenso di Nicolò e il confronto da remoto, la richiesta di verifica indipendente è stata respinta. Stato operativo in 09_PRIMO_ARCO_ORIGINI_NICOLO.md, sezione 11.
 
 L’intera prima campagna racconta le origini di Nicolò attraverso sei Atti. Per ogni punto fisso e passaggio seguire il criterio del [14](14_ARCHITETTURA_NARRATIVA.md) e le alternative del [15](15_DOSSIER_SEI_ATTI_MASTER.md). Ogni Atto prende forma attorno a un conflitto giocabile di Nicolò. Ha una propria situazione iniziale, uno sviluppo, un'escalation, un climax e una conclusione riconoscibile, come una storia completa. La preparazione del Master definisce attori, motivazioni, obiettivi, risorse, limiti, conflitti, posta in gioco, informazioni disponibili e conseguenze plausibili.
 

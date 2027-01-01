@@ -177,3 +177,25 @@ Aggiornare solo con eventi avvenuti o confermati. Distinguere la data dell'event
 | 14:10–14:32 | Martina riscalda le lasagne. Nicolò integra gli appunti con la testimonianza, crea due fascicoli ed effettua gli invii. |
 | 14:32–14:47 circa | Pranzo e confidenze. 14:41 e-mail di Ventresca sull'acquisizione Vettori. Brindisi, terapia spalla, blister, prova sul bicchiere. |
 | **Stop** | Martina vede il vetro aderente ai polpastrelli e domanda come lo tenga. [Ripresa S09](STATO_ATTUALE.md). |
+
+## Sessione 9 · Sei secondi · 27–28 dicembre 2026
+
+| Ora locale | Evento |
+|---|---|
+| 27, 14:47–14:48 | Distacco del bicchiere integro, prove in bagno su dentifricio, tappo e spazzolino. Anche indice sinistro. |
+| 14:48–15:17 | Riordino, discussione con Martina, calo di fiducia e congedo anticipato. Bassi scrive alle 15:08, Sara invia un reel alle 14:58. |
+| 15:17–15:22 | Coperta e palmo. Prova al soffitto verso le 15:19, discesa alle 15:20. [S09-P01](TIRI.md). Paolo scrive alle 15:19. |
+| 15:23–16:08 | Risposte a Bassi, Ventresca e Sara. Reel. Pulizia e Netflix. Alle 15:38 Bassi fissa l'incontro per le 09:00 del 28. Ventresca risponde alle 15:51. |
+| 16:16–16:20 circa | Chiamata di Paolo, 3 min 21 s. Portone e famiglia. Inviato numero dello studio di Valenti alle 16:19. |
+| Entro le 16:43 | Doccia e fascia risistemata. Breve presa su piastrella bagnata. |
+| 16:51–17:13 | Visione rev02, confronto col primo spezzone. Alle 17:06 Ventresca precisa lo scopo. Bozza interrotta. Verifica dashcam diurna. |
+| 17:15–17:31 | Risposta e domanda sugli interrati. Alle 17:21 Ventresca esclude i sei secondi, alle 17:28 conferma la richiesta a Bassi. Nicolò evita conclusioni premature. |
+| 18:43–19:17 | Foto tiramisù. Avviso a Martina alle 18:45, risposta alle 18:46. Uscita a piedi e farmacia, −9,80 €. S09-I01. |
+| 19:22–19:32 | Nicolò chiede a Sara di fermarsi. Alle 19:28 invia il video del mercatino, parla del fianco. Pigiama preparato. |
+| 20:17–20:34 circa | Sara dalla metro, citofono alle 20:26, abbraccio, proposta iniziale di letti separati. Un solo ordine cinese, −33,99 €. |
+| Dopo l'ordine, prima delle 21:11 | Complimenti, interesse reciproco, primo bacio sulle labbra iniziato da Sara, ricambiato e altri baci. Aumento di affetto. |
+| 21:11–21:56 | Consegna, cena dalle 21:18, tiramisù e terapie per fianco e spalla. Messaggio Martina 21:47. |
+| 21:56–23:59 | *La mummia*. Paolo scrive alle 22:36. Titoli di coda alle 23:58. Permesso di leggere il foglio a Sara. Risposte a Martina e Paolo alle 23:59. |
+| 28, 00:01–00:12 | Sara chiede della visita neurologica. Nicolò nega il trauma cranico, la presenta come routine. Sara si cambia. |
+| 00:12–00:17 | Nicolò solleva Sara, la porta a letto e la lancia delicatamente sul materasso. Accetta la sua proposta di condividere il letto. In bagno si esamina senza fascia né maglietta. |
+| **Stop · 00:17** | Sara chiama dal lato del letto vicino al muro. [Ripresa S10](STATO_ATTUALE.md). |

@@ -344,6 +344,12 @@ Al prossimo controllo distinguere il tempo della copertura (due reperibili fino 
 
 Manifestazioni vissute, vibrazione e aderenza, prova del bicchiere sospesa. Causa esatta aperta. Al controllo successivo valutare la posizione di Rizzi e Bellini prima della scadenza delle 18 (S08-F01). Ventresca ha già elementi per rivedere la propria valutazione anche senza ulteriori ricerche di Nicolò. Non inventare l'acquirente per collegare piste. Conservare la possibilità di rettifica o dissenso.
 
+### 28 dicembre, 00:17 · Chiusura della Sessione 9
+
+[Eventi E-097–E-107](registri/EVENTI_AUTONOMI.md) · [Atto attivo](15_DOSSIER_SEI_ATTI_MASTER.md). La necessità di proteggere il personale è arrivata a Nicolò. Il suo confronto sulla dashcam cambia il calcolo di Ventresca, senza consegna del video della sera. Il margine non è più spendibile dal consulente. Resta da verificare che condizioni proporrà, chi accetterà di coprirne il costo e quali garanzie ci siano davvero per chi entra. E-091 scaduta, nessuna estensione presunta. Conservare limiti di accesso e consenso.
+
+La presa al soffitto e la forza sono vissute. Il portone di Paolo era già stato messo in sicurezza. Il conflitto con Martina e le confidenze selettive a Sara hanno conseguenze diverse. La richiesta sugli interrati ha modificato la preparazione del sopralluogo. Non stabilisce connessioni fra Aurora e Nadir. I-D aperto.
+
 ## Direttiva definitiva per l'Atto I (decisione del giocatore)
 
 La prima campagna è composta da **sei atti**; l'Atto I apre le origini, che abbracciano l'intera campagna. Conservare senza retcon tutta la continuità già giocata. Acquisizione dei poteri **il prima possibile**, con causalità coerente e senza forzare la prossima scena; successivamente predisporre **nell'Atto I** un'occasione reale per il primo intervento eroico significativo, senza prescrivere scelta, esito o successo del PG. Concedere spazio alle prime manifestazioni e conseguenze prima di chiudere l'atto. **Nell'Atto II**, non in questo atto come obbligo, predisporre una possibilità credibile per i lanciaragnatele artificiali. Il nome eroico può emergere da chiunque lo conii per primo in gioco. La durata di 3–5 sessioni è indicativa per gli atti futuri, non una scadenza retroattiva per questo atto. Comunicare il passaggio di atto spontaneamente, senza spoiler. Per il quadro completo vedi [14](14_ARCHITETTURA_NARRATIVA.md).

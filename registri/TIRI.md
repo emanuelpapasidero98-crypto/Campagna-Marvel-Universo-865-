@@ -166,3 +166,12 @@ Nessuna prova di Nicolò o contrapposta pendente. Nessun tiro di abilità per le
 | S08-F02 | 11:35–12:45 | Segrate, sonda dal varco laterale, +2 squadra e attrezzatura −2 detriti e angoli ciechi | 3 + 3 = 6 | 6 | Fallimento, gomito ostruito, disperso non localizzato |
 
 [Esiti e limiti di conoscenza](EVENTI_AUTONOMI.md).
+
+## Sessione 9 · 27–28 dicembre 2026
+
+| ID | Ora e posta | D1 | D2 | Mod. | Totale ed esito |
+|---|---|---|---|---|---|
+| S09-P01 | 27, 15:19 circa. Prova ordinaria di Nicolò, reggere il proprio peso con la destra dopo il saltello dalla sedia. Presa insufficiente e rischio di squilibrio in caso di fallimento. | — | — | +1 palmo e superficie, −1 prima presa sotto carico = 0 | **7**, successo parziale. Presa riuscita, distacco superficiale di pittura e rasante. |
+| S09-I01 | 27, 18:47–19:17 circa. Uscita a piedi per farmacia di turno, normale passaggio domenicale. Un solo contesto. | 2 | 4 | 0 | **6**, quiete. |
+
+S09-P01, il giocatore ha comunicato soltanto «ho fatto 7». Somma naturale e totale coincidono. Le facce individuali non sono disponibili. Resta valido, nessuna ricostruzione e nessun rilancio. Discesa con appoggio della sedia, nessun altro tiro. Nessun tiro sociale o di combattimento. Nessun tiro retroattivo per le azioni già risolte. **14/20 HP** all'apertura e allo stacco. Nessuna prova pendente.
